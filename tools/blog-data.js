@@ -150565,4 +150565,2518 @@ module.exports = [
 <p>Early signals usually appear within the first few weeks, but reliable lead or sales results typically take 3 to 6 months. That time is used to test audiences, creative and bids and move budget toward what works.</p>
 `,
   },
+  {
+    slug: 'construction-company-marketing-dubai',
+    seoTitle: 'Construction Company Marketing Dubai: Win More Tenders',
+    title: 'Construction Company Marketing in Dubai: Websites, SEO and Ads That Win Work',
+    description: 'Construction company marketing in Dubai blends a credible website, SEO, Google Ads and LinkedIn to win tenders and enquiries. See costs, timelines and tactics.',
+    date: '2026-12-06',
+    category: 'Sectors',
+    related: ['/services/seo-geo/', '/services/paid-media/', '/pricing/'],
+    body: `
+<p>Construction company marketing in Dubai means making sure developers, consultants, facilities managers and private clients find your firm, trust your track record and send an enquiry or tender invitation. The strongest approach combines a credible website, search engine optimisation, Google Ads for urgent work and LinkedIn Ads for decision makers in the wider industry.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio. We work remotely, we do not have an office in Dubai, and we run projects through video calls, shared documents and staging sites. This guide explains how contractors, fit-out firms, MEP specialists and maintenance companies in Dubai can build a steady flow of qualified enquiries online.</p>
+
+<h2>Why construction company marketing in Dubai is different</h2>
+<p>Dubai has one of the most active construction markets in the region, with villa communities, high-rise towers, hospitality projects, retail fit-outs and infrastructure work running side by side. That activity brings opportunity, but it also brings intense competition. Buyers can shortlist dozens of contractors, and many of those contractors look the same online: a stock photo of a crane, a vague list of services and a contact form.</p>
+<p>The firms that stand out make it easy for a buyer to answer three questions quickly. What exactly do you build or maintain? Have you done projects like mine before? Can I trust you with my budget and programme? Your digital marketing should answer those questions on every page, in every advert and in every search result.</p>
+<p>There are also several distinct audiences. A main contractor bidding for a tower project talks to developers and consultants. A villa renovation firm talks to homeowners. A fit-out specialist talks to retail brands, restaurant groups and office managers. A maintenance company talks to facilities managers and property owners. Each audience searches differently and needs a different message.</p>
+
+<h2>Start with a website that proves capability</h2>
+<p>Your website is the place every other channel sends people, so it must work hard. Our guide to <a href="/blog/construction-company-website-design-uk/">construction company website design</a> covers the detail, but for Dubai firms these elements matter most:</p>
+<ul>
+<li><strong>Clear service pages.</strong> One page each for fit-out, MEP, joinery, villa renovation, maintenance or whatever you actually deliver, so each can rank and convert on its own.</li>
+<li><strong>Project case pages.</strong> Photos, scope, sector, location type and the challenge you solved, written as factual descriptions rather than marketing claims.</li>
+<li><strong>Credentials in plain view.</strong> Trade licence details, approvals and safety standards you genuinely hold, presented clearly for procurement teams.</li>
+<li><strong>Fast mobile pages.</strong> Site managers and homeowners often browse on a phone, so heavy image galleries must be compressed and lazy loaded.</li>
+<li><strong>Simple enquiry routes.</strong> A short form, a WhatsApp button and a phone number on every page, plus a separate route for tender or prequalification documents.</li>
+</ul>
+<p>If you need a new site, our <a href="/blog/web-design-dubai/">web design for Dubai businesses</a> guide explains the process. A small site costs £1,000 to £2,000 and usually takes 3 to 5 weeks. Prism writes in English; if you want Arabic pages, your team or a translator supplies the copy and we build it in.</p>
+
+<h2>SEO for Dubai contractors</h2>
+<p>Search engine optimisation brings people who are already looking for what you do. For construction firms that usually means searches built around a service and a place, such as fit-out companies in a particular district, villa renovation contractors or MEP maintenance firms. Our <a href="/blog/seo-agency-dubai/">SEO agency Dubai</a> guide explains the wider market; for construction the priorities are:</p>
+<ul>
+<li>Service pages targeting the exact phrases buyers use, with clear headings and answer-first introductions.</li>
+<li>Project pages that describe the type of building, the community or area and the scope, which naturally capture long-tail searches.</li>
+<li>A complete Google Business Profile with accurate categories, service areas, photos and regular updates.</li>
+<li>Technical health: fast pages, clean structure, no duplicate content and a sitemap that search engines can read.</li>
+<li>Helpful guides that answer common buyer questions about timelines, approvals and the stages of a project, written in general terms.</li>
+</ul>
+<p>SEO typically takes 3 to 6 months to show meaningful movement. It suits firms that want a steady pipeline rather than a quick burst of leads. Our <a href="/services/seo-geo/">SEO and GEO service</a> also covers how your pages appear in AI answers, which more buyers now use to shortlist suppliers.</p>
+
+<h2>Google Ads for urgent and high-value enquiries</h2>
+<p>Some construction work is needed now: an urgent repair, a shop fit-out with a fixed opening date or a maintenance contract that has just come up. Google Ads puts you in front of those searches immediately. Our <a href="/blog/google-ads-agency-dubai/">Google Ads agency Dubai</a> guide goes deeper, but the core ideas for contractors are simple.</p>
+<p>Group your campaigns by service so each advert matches the search. Send each campaign to the matching service page rather than the home page. Use call extensions and lead forms, track every enquiry, and exclude searches from job seekers and students, which are common in construction. Ad spend is paid separately from our fees, and budgets in AED are quoted on request.</p>
+
+<h2>LinkedIn Ads for developers and consultants</h2>
+<p>Larger contracts are often won long before a tender is issued. Developers, project managers, cost consultants and architects decide which firms to invite based on reputation and familiarity. LinkedIn lets you reach those people by job title, industry and company size. Our <a href="/blog/linkedin-ads-agency-uae/">LinkedIn Ads agency UAE</a> guide covers the platform in detail.</p>
+<p>Good construction campaigns on LinkedIn promote capability documents, project stories and guides rather than asking for a sale straight away. They build recognition so that when a prequalification list is drawn up, your name is already familiar. This approach also fits the wider <a href="/sectors/b2b/">B2B marketing</a> principles we use for long sales cycles.</p>
+
+<h2>Comparing channels for construction firms</h2>
+<p>The right mix depends on your work type, budget and how quickly you need enquiries. This table summarises how each channel usually fits.</p>
+<table>
+<thead><tr><th>Channel</th><th>Best for</th><th>Speed</th><th>Main audience</th></tr></thead>
+<tbody>
+<tr><td>Website</td><td>Proving capability and converting visitors</td><td>3 to 5 weeks to build</td><td>Everyone</td></tr>
+<tr><td>SEO</td><td>Steady service and project enquiries</td><td>Typically 3 to 6 months</td><td>Homeowners, businesses, facilities managers</td></tr>
+<tr><td>Google Ads</td><td>Urgent repairs, fit-outs, maintenance</td><td>Days once live</td><td>People searching now</td></tr>
+<tr><td>LinkedIn Ads</td><td>Tender visibility and relationships</td><td>Builds over months</td><td>Developers, consultants, project managers</td></tr>
+<tr><td>Meta Ads</td><td>Villa renovation and residential work</td><td>Weeks to test</td><td>Homeowners</td></tr>
+</tbody>
+</table>
+
+<h2>Content that builds trust with buyers</h2>
+<p>Construction buyers are cautious because projects are expensive and mistakes are costly. Content that explains how you work reduces that risk in their minds. Useful topics include how a fit-out project runs from survey to handover, what to prepare before asking for a quote, how snagging works and how maintenance contracts are structured.</p>
+<p>Keep regulatory content general. Building approvals, permits and safety rules change, so point readers to the relevant authorities and their own consultants rather than giving specific legal advice. Never publish figures or project claims you cannot support with your own records.</p>
+<p>Many Dubai contractors also work with property developers, so your content can connect with the wider property market. Our guide to <a href="/blog/real-estate-marketing-dubai/">real estate marketing in Dubai</a> shows how developers think about marketing, which helps you speak their language.</p>
+
+<h2>Measuring what matters</h2>
+<p>Construction marketing should be judged on qualified enquiries and tender invitations, not clicks or likes. We set up tracking for form submissions, calls and WhatsApp taps, and we tag each enquiry by channel and service so you can see which work each channel brings in. A simple monthly report shows enquiries, cost per enquiry for paid channels, ranking movement and the next actions.</p>
+<p>It also helps to log what happens after the enquiry. If your team records which leads became site visits, quotes and contracts, you can see which channels bring profitable work rather than just volume. Feeding that information back into your Google Ads campaigns makes them smarter over time.</p>
+
+<h2>Common mistakes to avoid</h2>
+<ul>
+<li>A single services page that lists everything, which ranks for nothing in particular.</li>
+<li>Project galleries with no text, so search engines cannot understand them.</li>
+<li>Sending all ad traffic to the home page.</li>
+<li>Ignoring the mobile experience, especially image-heavy pages.</li>
+<li>Making claims about awards, approvals or results you cannot evidence.</li>
+<li>Stopping SEO after two months because rankings have not moved yet.</li>
+</ul>
+<p>Firms in neighbouring markets face similar issues; our guide to <a href="/blog/construction-company-marketing-riyadh/">construction company marketing in Riyadh</a> shows how the same principles apply in Saudi Arabia.</p>
+
+<h2>Costs and how we work with Dubai contractors</h2>
+<p>Our monthly retainers are Launch at £350, Growth at £750 and Scale at £1,500, with ad spend paid separately. A small website costs £1,000 to £2,000. Full details are on our <a href="/pricing/">pricing page</a>. We quote in pounds, and AED equivalents are available on request.</p>
+<p>Because we work remotely, onboarding happens through a discovery call, a shared brief and access to your existing accounts. We agree the services and project types to focus on first, fix the website foundations, then add SEO and paid campaigns in a sensible order.</p>
+
+<h2>FAQs</h2>
+<h3>What is construction company marketing in Dubai?</h3>
+<p>Construction company marketing in Dubai is the mix of website, SEO, paid ads and content that helps contractors win enquiries and tender invitations. It focuses on proving capability through clear service and project pages, then putting those pages in front of developers, consultants, businesses and homeowners.</p>
+<h3>Which channel works best for a Dubai fit-out company?</h3>
+<p>Google Ads usually works fastest for fit-out companies because buyers search when they have a deadline. SEO then builds a steadier pipeline over 3 to 6 months, and LinkedIn helps reach brand and property managers who plan fit-outs ahead.</p>
+<h3>Do you have an office in Dubai?</h3>
+<p>No, Prism Works Studio is UK-based and works remotely with no office in Dubai. We run projects through video calls, shared documents and staging sites, and we work in UK hours with sensible overlap for Gulf time zones.</p>
+<h3>How much does construction marketing cost?</h3>
+<p>Our retainers start at £350 a month, with Growth at £750 and Scale at £1,500, and ad spend paid separately. A small website costs £1,000 to £2,000, and AED quotes are available on request.</p>
+<h3>Can you build Arabic pages for our construction website?</h3>
+<p>Yes, we can build Arabic pages if your team or a translator provides the Arabic copy. Prism writes in English, and we handle the layout, right-to-left styling and technical SEO for both languages.</p>
+<h3>How long does SEO take for a construction company?</h3>
+<p>SEO for a construction company typically shows meaningful results in 3 to 6 months. Speed depends on your current site, competition for your services and how consistently new project and service content is added.</p>
+`,
+  },
+  {
+    slug: 'construction-company-marketing-jeddah',
+    seoTitle: 'Construction Company Marketing Jeddah: SEO, Ads and Web',
+    title: 'Construction Company Marketing in Jeddah: Winning Projects Online',
+    description: 'Construction company marketing in Jeddah uses a credible website, SEO, Google Ads and LinkedIn to reach developers and clients and win more projects. See costs.',
+    date: '2026-12-06',
+    category: 'Sectors',
+    related: ['/services/paid-media/', '/services/website-ecommerce-development/', '/pricing/'],
+    body: `
+<p>Construction company marketing in Jeddah helps contractors, fit-out firms, MEP specialists and maintenance companies get found by the developers, consultants, businesses and homeowners who need them. The most effective mix is a credible website, search engine optimisation, Google Ads for urgent work and LinkedIn Ads for decision makers who shape tender lists.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio. We work remotely, we do not have an office in Saudi Arabia, and we run projects through video calls, shared documents and staging sites. This guide explains how construction firms in Jeddah can turn online visibility into qualified enquiries.</p>
+
+<h2>Why construction company marketing in Jeddah matters now</h2>
+<p>Jeddah is the commercial gateway of the Red Sea coast, with ongoing residential, hospitality, retail and waterfront development alongside the steady work of renovation and maintenance. Saudi Arabia's wider investment programme has drawn more contractors into the market, and buyers now have more choice than ever.</p>
+<p>That choice raises the bar. Developers and consultants increasingly check a firm's website and online presence before inviting it to prequalify. Businesses planning a fit-out search online for contractors. Homeowners planning a villa renovation compare portfolios on their phones. If your firm is invisible or unconvincing online, you lose opportunities before you know they exist.</p>
+<p>Your audiences are also varied. A main contractor talks to developers and project managers. A fit-out firm talks to retail, hospitality and office tenants. A renovation company talks to families. A maintenance firm talks to facilities managers. Each needs its own message, pages and campaigns.</p>
+
+<h2>A website that earns trust</h2>
+<p>Every channel sends people to your website, so it must prove capability quickly. Our guide to <a href="/blog/construction-company-website-design-uk/">construction company website design</a> covers the detail. For Jeddah firms, focus on:</p>
+<ul>
+<li><strong>Separate service pages</strong> for each type of work you want more of, from fit-out to MEP to maintenance.</li>
+<li><strong>Factual project pages</strong> describing the building type, scope, area and challenges, with your own photos.</li>
+<li><strong>Visible credentials</strong> such as registrations, classifications and safety standards you genuinely hold.</li>
+<li><strong>Fast mobile performance</strong> with compressed images, because many visitors browse on phones.</li>
+<li><strong>Clear contact routes</strong> including WhatsApp, a short form and a dedicated route for prequalification requests.</li>
+</ul>
+<p>Our <a href="/blog/web-design-jeddah/">web design in Jeddah</a> guide explains how we build sites remotely. A small website costs £1,000 to £2,000 and takes 3 to 5 weeks. Prism writes in English; Arabic pages are supplied by your team or a translator, and we build bilingual, right-to-left layouts.</p>
+
+<h2>SEO for Jeddah contractors</h2>
+<p>SEO brings in people already searching for your services. In construction, that usually means searches combining a service with Jeddah or a district, such as fit-out contractors, villa renovation companies or building maintenance firms. Our <a href="/blog/seo-agency-jeddah/">SEO agency Jeddah</a> guide covers the local landscape. The construction-specific priorities are:</p>
+<ul>
+<li>Service pages targeting the exact phrases your buyers use, in English and, if you provide copy, Arabic.</li>
+<li>Project pages with written descriptions that capture long-tail searches.</li>
+<li>A complete Google Business Profile with accurate categories, service areas and real photos.</li>
+<li>Technical health: speed, mobile usability, clean structure and a working sitemap.</li>
+<li>Helpful guides on project stages and planning, kept general, with readers pointed to official guidance for approvals.</li>
+</ul>
+<p>SEO typically takes 3 to 6 months to show meaningful results. It is the channel that keeps bringing enquiries month after month once it is established.</p>
+
+<h2>Google Ads for urgent work</h2>
+<p>When a business needs a fit-out before an opening date, or a property owner needs urgent repairs, they search and call quickly. Google Ads puts you at the top of those searches. Our <a href="/blog/google-ads-agency-jeddah/">Google Ads agency Jeddah</a> guide covers set-up in detail.</p>
+<p>For construction, build campaigns around individual services, write ads that match the search, send clicks to the matching service page and track every call and form. Exclude job seekers, training searches and material suppliers, which often waste budget in this sector. Our <a href="/services/paid-media/">paid media service</a> manages this end to end. Ad spend is paid separately, and SAR budgets are quoted on request.</p>
+
+<h2>LinkedIn for developers and consultants</h2>
+<p>Bigger contracts depend on relationships and reputation. Developers, project managers and consultants decide who to invite to tender, and they are far more likely to invite firms they recognise. LinkedIn lets you reach them by job title, industry and seniority. Our <a href="/blog/linkedin-ads-agency-saudi-arabia/">LinkedIn Ads agency Saudi Arabia</a> guide explains the platform.</p>
+<p>Successful construction campaigns on LinkedIn share capability statements, project stories and practical insights rather than pushing for an immediate sale. Over months, they make your firm familiar to the people who matter.</p>
+
+<h2>Comparing channels</h2>
+<p>This table summarises how each channel typically fits construction firms in Jeddah.</p>
+<table>
+<thead><tr><th>Channel</th><th>Purpose</th><th>Timeframe</th><th>Who it reaches</th></tr></thead>
+<tbody>
+<tr><td>Website</td><td>Prove capability and convert</td><td>3 to 5 weeks to build</td><td>All buyers</td></tr>
+<tr><td>SEO</td><td>Steady inbound enquiries</td><td>Typically 3 to 6 months</td><td>Businesses, homeowners, facilities managers</td></tr>
+<tr><td>Google Ads</td><td>Capture urgent demand</td><td>Days once live</td><td>Active searchers</td></tr>
+<tr><td>LinkedIn Ads</td><td>Build recognition before tenders</td><td>Months</td><td>Developers, consultants, project managers</td></tr>
+<tr><td>Meta Ads</td><td>Residential renovation leads</td><td>Weeks to test</td><td>Homeowners</td></tr>
+</tbody>
+</table>
+
+<h2>Content and credibility</h2>
+<p>Construction is a high-risk purchase, so content that explains your process lowers the perceived risk. Topics such as how a fit-out project runs, how to prepare a brief, how handover and snagging work and how maintenance contracts are structured all help buyers feel confident.</p>
+<p>Keep regulatory notes general and point readers to the relevant authorities or their own consultants, because rules and requirements change. Never publish project figures, client names or claims you cannot support. Many contractors also work closely with developers, and our guide to <a href="/blog/real-estate-marketing-jeddah/">real estate marketing in Jeddah</a> helps you understand how they market their projects.</p>
+
+<h2>A practical first 90 days</h2>
+<p>Construction firms often ask where to start when budgets are limited. A sensible first quarter looks like this. In the first month, we audit your current website, Google Business Profile and any ad accounts, agree the two or three services you most want to grow and fix the biggest technical issues. In the second month, we publish or rewrite the key service pages, add several detailed project pages and launch a tightly focused Google Ads campaign for your most urgent service. In the third month, we review enquiry quality, refine keywords and negative keywords, and start a modest LinkedIn campaign if larger contracts are part of your plan.</p>
+<p>This order matters. Advertising before your pages are ready wastes money, and SEO without strong service pages has little to rank. Building the foundations first means every later channel performs better, and it gives your team time to gather the photos, project details and credentials that make the content convincing.</p>
+
+<h2>Tracking enquiries properly</h2>
+<p>Judge construction marketing on qualified enquiries, site visits, quotes and contracts. We track forms, calls and WhatsApp taps, label each by channel and service, and report monthly on enquiries, cost per enquiry for paid campaigns and search visibility. When your team records which enquiries turned into work, we can shift budget towards the most profitable channels.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>One catch-all services page that ranks for nothing specific.</li>
+<li>Photo galleries with no text for search engines to read.</li>
+<li>Paid traffic sent to the home page instead of a relevant service page.</li>
+<li>Slow, image-heavy pages on mobile.</li>
+<li>Unverifiable claims about awards, approvals or results.</li>
+</ul>
+<p>Contractors elsewhere in the Kingdom follow similar principles; see our guide to <a href="/blog/construction-company-marketing-riyadh/">construction company marketing in Riyadh</a> for the capital's perspective.</p>
+
+<h2>Costs and getting started</h2>
+<p>Our monthly retainers are Launch at £350, Growth at £750 and Scale at £1,500, with ad spend paid separately. A small website costs £1,000 to £2,000. See our <a href="/pricing/">pricing page</a> for details. We quote in pounds, and SAR equivalents are available on request.</p>
+<p>We start with a discovery call, agree the services and project types to prioritise, fix the website foundations and then add SEO and paid campaigns in the right order.</p>
+
+<h2>FAQs</h2>
+<h3>What is construction company marketing in Jeddah?</h3>
+<p>Construction company marketing in Jeddah is the combination of website, SEO, advertising and content that helps contractors win enquiries and tender invitations. It focuses on proving capability and reaching developers, consultants, businesses and homeowners at the right time.</p>
+<h3>Which marketing channel brings construction leads fastest?</h3>
+<p>Google Ads usually brings construction leads fastest because it reaches people searching right now. SEO and LinkedIn take longer but build a steadier, lower-cost pipeline over time.</p>
+<h3>Do you have an office in Jeddah?</h3>
+<p>No, Prism Works Studio is UK-based and works remotely with no office in Saudi Arabia. We run projects through video calls, shared documents and staging sites, with hours that overlap with Jeddah.</p>
+<h3>How much does construction marketing cost in Jeddah?</h3>
+<p>Our retainers start at £350 a month, with Growth at £750 and Scale at £1,500, and ad spend paid separately. A small website costs £1,000 to £2,000, and SAR quotes are available on request.</p>
+<h3>Can you write our website in Arabic?</h3>
+<p>No, Prism writes in English, but we can build Arabic pages using copy from your team or a translator. We handle right-to-left layouts, bilingual navigation and technical SEO for both languages.</p>
+<h3>Does LinkedIn work for construction companies?</h3>
+<p>Yes, LinkedIn works well for construction companies that want to reach developers, consultants and project managers. It is best used to build recognition over months rather than to generate instant leads.</p>
+`,
+  },
+  {
+    slug: 'google-ads-agency-anchorage',
+    seoTitle: 'Google Ads Agency Anchorage: PPC That Pays Back',
+    title: 'Google Ads Agency in Anchorage: Running Paid Search That Pays Back',
+    description: 'A Google Ads agency in Anchorage builds and manages search and Shopping campaigns that turn clicks into leads. See fees, setup steps and how we work remotely.',
+    date: '2026-12-06',
+    category: 'Paid Media',
+    related: ['/services/paid-media/', '/sectors/hospitality/', '/pricing/'],
+    body: `
+<p>A Google Ads agency in Anchorage plans, builds and manages paid search campaigns that put your business in front of people at the moment they search for what you offer. Done well, Google Ads brings in calls, bookings and sales quickly, while careful tracking shows exactly which keywords and ads pay for themselves.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We have no office in Anchorage or anywhere in the United States. We manage campaigns inside your own Google Ads account, share clear reports and book calls around Alaska Time. This guide explains what an Anchorage business should expect from a Google Ads agency, how campaigns are set up, what management costs and how to measure results.</p>
+
+<h2>Why Google Ads suits Anchorage businesses</h2>
+<p>Anchorage is Alaska's largest city and its main hub for business, healthcare, logistics, aviation and tourism. Many residents across the state depend on Anchorage for services and supplies, and visitors pass through on their way to cruises, fishing trips and national parks. That creates strong search demand, but it also creates a distinctive market.</p>
+<p>Seasonality is pronounced. Tourism, outdoor and hospitality searches surge in summer, while heating, vehicle and home services peak in the colder months. Google Ads lets you raise and lower spend in line with those cycles, test offers quickly and reach people searching from outside Alaska who are planning a trip. Organic SEO takes months to build; paid search can start delivering within days of launch.</p>
+
+<h2>What a Google Ads agency in Anchorage should do</h2>
+<p>Good paid search management is a cycle of planning, building, measuring and improving. A capable agency should cover each stage.</p>
+<ul>
+<li><strong>Research:</strong> keywords, competitor ads and realistic cost-per-click ranges for your services.</li>
+<li><strong>Structure:</strong> campaigns and ad groups organised by service, location and intent.</li>
+<li><strong>Ads:</strong> responsive search ads with clear offers, plus assets such as call, location and sitelink extensions.</li>
+<li><strong>Tracking:</strong> calls, forms and purchases recorded as conversions.</li>
+<li><strong>Landing pages:</strong> focused pages that match each ad and make the next step obvious.</li>
+<li><strong>Optimisation:</strong> negative keywords, bid strategy changes and budget shifts based on real results.</li>
+</ul>
+<p>Our <a href="/services/paid-media/">paid media service</a> covers each of these, and we apply the same process described in our guide to <a href="/blog/remote-ppc-agency-for-us-businesses/">working with a remote PPC agency</a>.</p>
+
+<h2>Location targeting in Alaska</h2>
+<p>Location settings matter more in Alaska than in most states. If you serve only the Anchorage Bowl, Eagle River and the Mat-Su Valley, targeting the whole state wastes budget on clicks you cannot serve. If you sell to visitors, you may want to target people searching from other states who show interest in Anchorage.</p>
+<p>We set up location targeting to match how you actually work. A home services firm might target a tight radius with bid adjustments for its busiest neighbourhoods. A tour operator might target travellers in key origin markets during the planning months before summer. Getting this right early prevents a lot of wasted spend.</p>
+
+<h2>Google Ads agency Anchorage: fees and budgets</h2>
+<p>We charge a monthly management retainer in pounds sterling. Prices in US dollars are quoted on request. Your ad spend is paid directly to Google and is separate from our fee. Full details are on our <a href="/pricing/">pricing page</a>.</p>
+<table>
+<thead><tr><th>Plan</th><th>Monthly fee</th><th>Best for</th><th>What is included</th></tr></thead>
+<tbody>
+<tr><td>Launch</td><td>£350</td><td>Single-service local firms</td><td>One focused campaign, tracking setup, monthly report</td></tr>
+<tr><td>Growth</td><td>£750</td><td>Multi-service or seasonal businesses</td><td>Several campaigns, landing page advice, regular testing</td></tr>
+<tr><td>Scale</td><td>£1,500</td><td>Ecommerce and larger accounts</td><td>Search, Shopping and Performance Max, deeper optimisation</td></tr>
+</tbody>
+</table>
+<p>Your ad budget depends on how competitive your keywords are and how many leads you need. We help you set a starting budget, then adjust it once real cost-per-lead data comes in.</p>
+
+<h2>Conversion tracking comes first</h2>
+<p>Without tracking, you cannot tell which clicks lead to customers. Before any campaign goes live, we set up conversion actions for phone calls from ads, calls from your website, form submissions and, for online stores, purchases with order values. Our guide to <a href="/blog/google-ads-conversion-tracking-setup/">Google Ads conversion tracking setup</a> explains each step.</p>
+<p>Accurate tracking also improves Google's automated bidding. When the system knows which clicks turn into leads, it can find more of them. Poor tracking teaches it to chase the wrong people.</p>
+
+<h2>Landing pages that convert</h2>
+<p>Sending ad traffic to a generic home page is one of the most common reasons campaigns underperform. Each main service should have a landing page that matches the search, states the offer clearly, shows trust signals and makes calling or booking simple on a phone. Our article on <a href="/blog/landing-page-design-uk/">landing page design</a> covers the essentials.</p>
+<p>If your site needs new pages or a rebuild, our <a href="/services/website-ecommerce-development/">website and ecommerce development</a> team can create them alongside your campaigns.</p>
+
+<h2>Sector examples in Anchorage</h2>
+<p>Different businesses use Google Ads in different ways. Hospitality and tour operators often focus on summer bookings and target travellers months ahead. Home services firms bid on urgent repair terms with call-focused ads. Healthcare and dental practices promote specific treatments with careful, compliant wording, and approval of regulated claims rests with the client. Retailers use Shopping campaigns to show products, prices and images directly in search results.</p>
+<p>For a wider view of how hotels and visitor businesses plan their marketing, see our <a href="/sectors/hospitality/">hospitality sector page</a>. For a comparable example from the Pacific Northwest, read our guide to working with a <a href="/blog/google-ads-agency-seattle/">Google Ads agency in Seattle</a>.</p>
+
+<h2>Search, Shopping and Performance Max</h2>
+<p>Google Ads offers several campaign types, and the right mix depends on what you sell. Search campaigns show text ads when people type specific queries, and they suit most service businesses because they capture clear intent. Shopping campaigns show product images and prices, which makes them the starting point for most online retailers. Performance Max uses automation to show ads across search, YouTube, Gmail, Maps and partner sites from a single campaign.</p>
+<p>For most Anchorage businesses, we start with tightly controlled Search campaigns so every pound or dollar can be traced to a keyword. Once tracking is reliable and there is enough conversion data, we test Shopping or Performance Max where they fit. Automated campaigns can work well, but they need good data and clear limits, or they spend money on low-quality placements.</p>
+
+<h2>Reporting and what to expect month by month</h2>
+<p>In the first month, the focus is setup: research, tracking, campaign build and launch. Early data then shows which keywords bring enquiries and which waste spend. In months two and three, we refine keywords, add negatives, test new ad copy and adjust bids and budgets. By around the third to sixth month, most accounts reach a stable cost per lead, and the work shifts to scaling what works.</p>
+<p>Every month you receive a short report showing spend, clicks, conversions, cost per conversion and the changes we made. We explain results in plain language and flag anything that needs a decision from you, such as raising budget during peak season or pausing a service you cannot take on.</p>
+<p>Many businesses also pair paid search with organic growth. Ads bring quick leads while SEO builds longer-term visibility, and the search term data from your campaigns shows which topics are worth targeting with content. Our <a href="/services/seo-geo/">SEO and GEO service</a> can run alongside your campaigns when the time is right.</p>
+
+<h2>Auditing an existing account</h2>
+<p>If you already run Google Ads, an audit is often the best first step. We review search terms, wasted spend, tracking, ad quality, location settings and bidding, then give you a prioritised list of fixes. Our <a href="/blog/ppc-audit-checklist/">PPC audit checklist</a> shows what we check.</p>
+<p>Common findings include broad keywords matching irrelevant searches, missing negative keywords, tracking that counts the same lead twice, ads running outside your service area and budgets spread too thinly across too many campaigns. Fixing these often improves results before any new spend is added, and it gives a cleaner base for future growth.</p>
+
+<h2>FAQs</h2>
+<h3>What does a Google Ads agency in Anchorage do?</h3>
+<p>A Google Ads agency in Anchorage researches keywords, builds campaigns, sets up tracking and improves results over time. The aim is more calls, bookings and sales at a cost that makes sense for your business.</p>
+<h3>How much does Google Ads management cost?</h3>
+<p>Our management retainers cost £350, £750 or £1,500 a month depending on account size. Ad spend is paid to Google separately, and US dollar pricing is quoted on request.</p>
+<h3>How quickly can Google Ads bring in leads?</h3>
+<p>Google Ads can bring in leads within days of launch once campaigns are approved. Results usually improve over the first few months as data builds and campaigns are refined.</p>
+<h3>Do you have an office in Anchorage?</h3>
+<p>No, we do not have an office in Anchorage or the USA. Prism Works Studio is UK-based and works remotely, with calls booked around Alaska Time.</p>
+<h3>Can you handle seasonal campaigns for tourism businesses?</h3>
+<p>Yes, we plan budgets and targeting around your busy and quiet seasons. Tourism campaigns often start targeting travellers in other states months before summer.</p>
+<h3>Will I own my Google Ads account?</h3>
+<p>Yes, you always own your Google Ads account and data. We work inside it with manager access, and you can remove that access at any time.</p>
+`,
+  },
+  {
+    slug: 'google-ads-agency-chichester',
+    seoTitle: 'Google Ads Agency Chichester: PPC for West Sussex Firms',
+    title: 'Google Ads Agency in Chichester: PPC That Pays for West Sussex Firms',
+    description: 'A Google Ads agency in Chichester sets up and manages PPC for West Sussex firms, from trades to marinas. See what it costs, how it works and mistakes to avoid.',
+    date: '2026-12-06',
+    category: 'Paid Media',
+    related: ['/services/paid-media/', '/services/seo-geo/', '/pricing/'],
+    body: `
+<p>A Google Ads agency in Chichester plans, builds and manages pay-per-click campaigns that put West Sussex businesses at the top of Google when people search for what they offer. Done well, Google Ads brings in calls, bookings and sales within days of launch, while you only pay when someone clicks.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We do not have an office in Chichester, but we manage Google Ads for businesses across the UK through shared dashboards, clear reports and regular calls. This guide explains how Google Ads works for a Chichester business, what it costs and how to avoid wasting budget.</p>
+
+<h2>Why Google Ads suits Chichester businesses</h2>
+<p>Chichester is a cathedral city in West Sussex, with a historic centre, a university, a well-known festival theatre and a large surrounding area that includes the harbour, the Witterings, Bosham and the edge of the South Downs. Local businesses include trades, professional firms, estate agents, independent shops, restaurants, marinas and sailing schools, wedding venues and visitor attractions, as well as larger events nearby at Goodwood.</p>
+<p>Many of these businesses rely on enquiries from a fairly tight area, or on visitors at specific times of year. Google Ads is well suited to both. You can target people within a set distance of Chichester, show ads only during your opening hours, raise budgets around busy weekends and pause campaigns when you are fully booked.</p>
+<p>It also works quickly. Where SEO typically takes 3 to 6 months to build, a well-set-up campaign can bring enquiries in its first week, which makes it useful for new businesses and seasonal offers.</p>
+
+<h2>What a Google Ads agency in Chichester should do</h2>
+<p>Running Google Ads well is more than choosing keywords. A good agency should cover the following.</p>
+<ul>
+<li><strong>Keyword research:</strong> finding the searches that signal real buying intent, and the ones to exclude.</li>
+<li><strong>Location targeting:</strong> setting the right radius or list of towns, and making sure ads reach people in or interested in those areas.</li>
+<li><strong>Ad copy:</strong> clear, specific ads that match the search and mention what makes you different.</li>
+<li><strong>Landing pages:</strong> sending clicks to a page that matches the ad, rather than a generic homepage.</li>
+<li><strong>Conversion tracking:</strong> recording calls, forms, bookings and sales so you know what each lead costs.</li>
+<li><strong>Ongoing optimisation:</strong> adding negative keywords, adjusting bids and testing new ads every month.</li>
+</ul>
+<p>Our <a href="/blog/ppc-audit-checklist/">PPC audit checklist</a> shows the checks we run on any account we take on.</p>
+
+<h2>Campaign types compared</h2>
+<table>
+<thead><tr><th>Campaign type</th><th>Best for</th><th>Things to watch</th></tr></thead>
+<tbody>
+<tr><td>Search</td><td>Trades, services and professional firms wanting enquiries</td><td>Needs careful keyword and negative keyword management</td></tr>
+<tr><td>Performance Max</td><td>E-commerce and businesses with good conversion data</td><td>Less visibility into where ads show, so tracking must be accurate</td></tr>
+<tr><td>Shopping</td><td>Retailers selling products online</td><td>Relies on a clean, well-structured product feed</td></tr>
+<tr><td>Local and call-focused ads</td><td>Businesses that want phone calls or visits</td><td>Google Business Profile must be accurate and linked</td></tr>
+<tr><td>YouTube</td><td>Building awareness for events, venues and new brands</td><td>Needs ready-made video, which we do not produce</td></tr>
+</tbody>
+</table>
+<p>If you sell online, our <a href="/blog/performance-max-guide-uk/">Performance Max guide</a> explains how that campaign type works and when to use it.</p>
+
+<h2>How much does a Google Ads agency in Chichester cost?</h2>
+<p>There are two parts to the cost: what you pay Google for clicks, and what you pay an agency to manage the account.</p>
+<table>
+<thead><tr><th>Cost</th><th>What it is</th><th>With Prism Works Studio</th></tr></thead>
+<tbody>
+<tr><td>Ad spend</td><td>Paid directly to Google for clicks</td><td>Set by you; paid separately</td></tr>
+<tr><td>Management</td><td>Setup, optimisation and reporting</td><td>From £350 a month (Launch), £750 (Growth), £1,500 (Scale)</td></tr>
+<tr><td>Landing pages or website</td><td>Pages that turn clicks into enquiries</td><td>Small business websites £1,000 to £2,000</td></tr>
+</tbody>
+</table>
+<p>Click costs vary a lot by sector. Emergency trades, legal services and property usually cost more per click than gift shops or cafes. Our guide to <a href="/blog/google-ads-cost-uk/">Google Ads costs in the UK</a> explains what drives click prices, and our <a href="/pricing/">pricing page</a> sets out what is included in each retainer.</p>
+
+<h2>Our Google Ads process</h2>
+<ol>
+<li><strong>Discovery:</strong> we learn about your services, margins, customers, service area and goals.</li>
+<li><strong>Audit or research:</strong> we review any existing account, or research keywords and competitors for a new one.</li>
+<li><strong>Tracking:</strong> we set up conversion tracking for calls, forms and bookings before spending anything.</li>
+<li><strong>Build:</strong> we create campaigns, ad groups, ads and extensions, and recommend landing page changes.</li>
+<li><strong>Launch and monitor:</strong> we watch the first weeks closely, adding negative keywords and fixing issues.</li>
+<li><strong>Optimise and report:</strong> each month we report on leads, cost per lead and next steps.</li>
+</ol>
+<p>You always own the Google Ads account and keep full access to it, even if you stop working with us.</p>
+
+<h2>Common Google Ads mistakes in local campaigns</h2>
+<ul>
+<li>Targeting all of West Sussex, or the whole UK, when you only serve a few towns.</li>
+<li>Using broad match keywords without a negative keyword list, so ads show for irrelevant searches.</li>
+<li>Sending every click to the homepage.</li>
+<li>No conversion tracking, or tracking that counts page views as leads.</li>
+<li>Letting Google's automatic recommendations change the account without review.</li>
+<li>Running ads when nobody is available to answer the phone.</li>
+</ul>
+<p>Each of these wastes money quietly. Our guide on <a href="/blog/google-ads-for-small-business-uk/">Google Ads for small businesses</a> covers how to avoid them on a modest budget.</p>
+
+<h2>Google Ads and SEO together</h2>
+<p>Google Ads and SEO work best side by side. Ads bring in enquiries straight away and show which searches convert. SEO builds visibility that does not stop when the budget does. Over time, many Chichester businesses reduce ad spend on searches where they rank well organically and focus it on the most competitive or seasonal terms.</p>
+<p>Our <a href="/services/paid-media/">paid media service</a> covers Google Ads alongside Meta, TikTok, YouTube and LinkedIn Ads, and our <a href="/services/seo-geo/">SEO and GEO service</a> builds the organic side. You can read more about choosing a partner in our <a href="/blog/google-ads-agency-uk/">Google Ads agency guide</a>.</p>
+
+<h2>Working with a remote Google Ads agency</h2>
+<p>Google Ads is managed entirely online, so a remote agency can do everything a local one can. What matters is how well the agency understands your area and customers. We ask detailed questions about the towns and villages you cover, your busiest periods and the jobs you most want, then build campaigns around those answers.</p>
+
+<h2>Seasonal campaigns around Chichester</h2>
+<p>Many Chichester businesses see clear peaks in demand. Sailing schools and harbour businesses are busiest in the warmer months, wedding venues see enquiries spike after the festive season, and hospitality businesses fill up around major local events and summer weekends on the coast. Trades often see their own patterns, such as heating engineers in autumn and landscapers in spring.</p>
+<p>Google Ads lets you match spend to those patterns. We plan budgets month by month, raise bids ahead of busy periods, write ads for specific seasonal offers and pause or reduce campaigns when you are fully booked. Scheduling also helps: for businesses that want phone calls, showing call-focused ads only when someone can answer avoids paying for missed opportunities.</p>
+<h2>What a monthly report should show</h2>
+<p>A good report is short and focused on business results. It should show how much you spent, how many leads or sales came in, what each lead cost, which searches and ads performed best, and what changes were made. It should also say what will happen next month and why. If a report only shows impressions and clicks, ask for more, because those numbers alone do not tell you whether the campaign is paying for itself.</p>
+
+<h2>Landing pages that turn clicks into enquiries</h2>
+<p>The page a click lands on often matters as much as the ad. A strong landing page repeats the promise in the ad, shows the service area clearly, explains prices or how quotes work, and offers a phone number and a short form near the top. It should load quickly on mobile, because most local searches happen on phones. Adding genuine trust signals, such as accreditations you really hold and real photos of your work, also helps visitors decide. We review landing pages before launch and suggest changes, and we can build new ones if your current site is holding campaigns back.</p>
+
+<h2>FAQs</h2>
+<h3>How much does a Google Ads agency in Chichester cost?</h3>
+<p>Google Ads management with Prism Works Studio costs from £350 a month, with Growth at £750 and Scale at £1,500. Your ad spend is paid separately and directly to Google.</p>
+<h3>Do you have an office in Chichester?</h3>
+<p>No, we do not have an office in Chichester. We are a UK-based studio that works remotely and manages campaigns through shared dashboards, reports and regular calls.</p>
+<h3>How quickly can Google Ads bring in enquiries?</h3>
+<p>Google Ads can bring in enquiries within days of launch once tracking and campaigns are set up. Campaigns usually become more efficient over 3 to 6 months as data builds up.</p>
+<h3>Can I target only Chichester and nearby villages?</h3>
+<p>Yes, you can target a radius around Chichester or a list of specific towns and postcodes. We also exclude areas you do not serve so budget is not wasted.</p>
+<h3>Who owns the Google Ads account?</h3>
+<p>You own the Google Ads account and keep full access at all times. If you stop working with us, the account, data and history stay with you.</p>
+<h3>Do I need a new website before running ads?</h3>
+<p>Not always, but ads perform better when clicks land on a fast, relevant page. If your site is slow or unclear, we may suggest landing pages or a small rebuild from £1,000 to £2,000.</p>
+`,
+  },
+  {
+    slug: 'google-ads-agency-seville',
+    seoTitle: 'Google Ads Agency Seville: PPC for Andalusian Businesses',
+    title: 'Google Ads Agency in Seville: Paid Search That Brings in Customers',
+    description: 'A Google Ads agency for Seville businesses: tight targeting, strong ads and clear tracking for tourism, retail and B2B firms. See costs and how we manage PPC.',
+    date: '2026-12-06',
+    category: 'Paid Media',
+    related: ['/services/paid-media/', '/sectors/hospitality/', '/pricing/'],
+    body: `
+<p>A Google Ads agency in Seville plans, builds and manages paid search campaigns so local businesses appear at the top of Google when customers are ready to buy, book or enquire. Done well, Google Ads brings in measurable leads within weeks rather than months.</p>
+<p>Prism Works Studio is a UK-based paid media and digital marketing studio that works remotely. We have no office in Seville or anywhere in Spain. We manage campaigns for European businesses through video calls, shared dashboards and monthly reports, and we write in English. Spanish ad copy and landing pages come from your team or a translator, and we build and test them inside the account. This guide explains how Google Ads works for Seville businesses, what it costs and how to choose an agency.</p>
+
+<h2>Why Google Ads suits Seville businesses</h2>
+<p>Seville is the capital of Andalusia and one of the most visited cities in Spain, with a large tourism and hospitality economy, a strong services sector, aerospace and engineering firms, agriculture and food businesses across the wider province and a growing number of digital start-ups. Demand swings with the seasons, the spring festivals and the summer heat.</p>
+<p>Google Ads suits that environment because it is flexible. You can raise budgets when demand peaks, pause campaigns when you are fully booked, target visitors searching from abroad before they travel and reach local customers searching nearby. Unlike SEO, which builds over months, paid search can put you in front of buyers as soon as campaigns are approved.</p>
+
+<h2>What a Google Ads agency in Seville should manage</h2>
+<p>A well-run account covers more than keywords and bids. We look after:</p>
+<ul>
+<li><strong>Account structure.</strong> Campaigns grouped by service, location and language, so budgets and reporting stay clear.</li>
+<li><strong>Keyword and search term control.</strong> Targeting buyer-intent searches and adding negative keywords to stop wasted spend.</li>
+<li><strong>Ad copy and assets.</strong> Headlines, descriptions, sitelinks, callouts and images that match each search.</li>
+<li><strong>Location and language targeting.</strong> Reaching locals in Seville, visitors searching from other countries, or both.</li>
+<li><strong>Conversion tracking.</strong> Measuring calls, forms, bookings and sales so decisions are based on real results. Our <a href="/blog/ga4-setup-uk/">GA4 setup guide</a> explains the basics.</li>
+<li><strong>Landing pages.</strong> Sending clicks to focused pages rather than a general home page. See our guide to <a href="/blog/landing-page-design-uk/">landing page design</a>.</li>
+</ul>
+<p>Our <a href="/services/paid-media/">paid media service</a> covers Google Ads alongside Meta, TikTok, YouTube and LinkedIn Ads, so campaigns can work together when that makes sense.</p>
+
+<h2>Google Ads costs for Seville businesses</h2>
+<p>There are two parts to the cost: the management fee you pay us and the ad spend you pay directly to Google. We publish our management prices in pounds; euro quotes are available on request.</p>
+<table>
+<thead><tr><th>Plan</th><th>Management fee</th><th>Suits</th><th>What is included</th></tr></thead>
+<tbody>
+<tr><td>Launch</td><td>£350 a month</td><td>Single-location businesses with one main service</td><td>Search campaigns, tracking setup, monthly report</td></tr>
+<tr><td>Growth</td><td>£750 a month</td><td>Hotels, clinics, retailers and firms with several services</td><td>Search plus Performance Max or Shopping, testing, landing page advice</td></tr>
+<tr><td>Scale</td><td>£1,500 a month</td><td>Ecommerce, multi-location and international accounts</td><td>Multiple campaigns and markets, deeper testing, wider channel mix</td></tr>
+</tbody>
+</table>
+<p>Ad spend is paid separately and is set by you. Clicks in competitive sectors cost more than in niche ones, so we recommend starting with a budget that buys enough clicks to learn from, then scaling what works. See our <a href="/pricing/">pricing page</a> for full details and our guide to <a href="/blog/google-ads-cost-uk/">Google Ads costs</a> for how click prices are set.</p>
+
+<h2>Google Ads for Seville tourism and hospitality</h2>
+<p>Hotels, apartments, tour operators, flamenco venues and restaurants compete for a share of visitor demand. Many visitors start planning weeks before they arrive, searching from their home countries in their own languages. Others search on the day from their phones in the city.</p>
+<p>That calls for two kinds of campaign. Pre-trip campaigns target searches from key source markets, in the right languages, sending clicks to pages built for direct booking. In-destination campaigns target people already in Seville, focusing on mobile, calls and directions. Booking platforms bid on many of the same terms, so a strong direct booking page with clear prices and policies is essential. Our <a href="/sectors/hospitality/">hospitality sector page</a> and guide to <a href="/blog/hotel-direct-bookings-uk/">hotel direct bookings</a> cover this in more depth.</p>
+
+<h2>Google Ads for Seville retailers and B2B firms</h2>
+<p>For online shops, Shopping and Performance Max campaigns show products with images and prices directly in search results. A clean product feed, accurate stock data and good product photos make the biggest difference. Our <a href="/blog/performance-max-guide-uk/">Performance Max guide</a> explains how these campaigns work and where they can waste money.</p>
+<p>For B2B firms in engineering, aerospace supply, agriculture and professional services, search volumes are smaller but each lead is worth more. These campaigns focus on specific technical terms, strong negative keyword lists and lead forms that qualify enquiries. Tracking offline outcomes, such as which leads became customers, helps Google find more of the right people.</p>
+
+<h2>Language and compliance notes</h2>
+<p>Most Seville campaigns run in Spanish, often with English and other languages for visitors. Each language should have its own campaigns, ads and landing pages rather than mixing languages in one ad group. We write in English, so Spanish and other non-English copy comes from your team or a translator; we then build it in and test it.</p>
+<p>Privacy and cookie rules across the EU affect how tracking works, and some sectors, such as healthcare, finance and alcohol, have extra advertising restrictions. We set up consent-aware tracking and follow Google's ad policies, but compliance approval rests with you, so please check official guidance or speak to your own adviser.</p>
+
+<h2>How we manage Google Ads remotely</h2>
+<ol>
+<li><strong>Audit or plan.</strong> We review any existing account or plan a new one around your goals and budget.</li>
+<li><strong>Tracking first.</strong> We set up conversion tracking before spending meaningful budget.</li>
+<li><strong>Build and launch.</strong> We create campaigns, ads and audiences and agree landing pages.</li>
+<li><strong>Optimise weekly.</strong> We review search terms, bids, budgets and ad tests.</li>
+<li><strong>Report monthly.</strong> You see spend, leads, cost per lead and next steps, followed by a video call.</li>
+</ol>
+<p>Spain is one hour ahead of the UK, so our working days overlap for most of the day. You keep ownership of the Google Ads account, so your data stays with you whatever happens. If you already run campaigns, our <a href="/blog/ppc-audit-checklist/">PPC audit checklist</a> is a good place to start.</p>
+
+<h2>How to choose a Google Ads agency in Seville</h2>
+<ul>
+<li>Will I own the Google Ads account and all its data?</li>
+<li>How is the management fee separate from ad spend?</li>
+<li>How will you track calls, forms and bookings?</li>
+<li>How often will you review search terms and budgets?</li>
+<li>What will the monthly report show?</li>
+<li>Is there a long minimum contract?</li>
+</ul>
+<p>Clear answers to these questions protect your budget and make it easy to judge performance.</p>
+
+<h2>Common Google Ads mistakes in Seville accounts</h2>
+<p>When we review existing accounts, the same problems appear again and again. Fixing them often improves results before any budget increase:</p>
+<ul>
+<li><strong>Broad targeting with no negative keywords.</strong> Ads show for job searches, free guides or unrelated services, wasting budget on clicks that never convert.</li>
+<li><strong>Mixed languages in one campaign.</strong> Spanish and English searches share ads and budgets, so neither performs well and reporting becomes unclear.</li>
+<li><strong>No conversion tracking.</strong> Without tracking calls, forms and bookings, Google cannot optimise and you cannot tell which keywords pay their way.</li>
+<li><strong>Every click sent to the home page.</strong> Visitors have to hunt for what they searched for, so many leave straight away.</li>
+<li><strong>Budgets left flat all year.</strong> Seville demand rises and falls with festivals, holidays and the summer heat, so budgets should follow the season.</li>
+<li><strong>Location settings left on default.</strong> Default settings can show ads to people merely interested in Seville rather than those in or travelling to it, which may or may not suit your business.</li>
+</ul>
+<p>An audit of these basics is often the quickest way to cut wasted spend. Once the account is clean, testing new ads, audiences and landing pages becomes far more reliable, because the data behind each decision can be trusted.</p>
+
+<h2>FAQs</h2>
+<h3>How much does a Google Ads agency in Seville cost?</h3>
+<p>Our Google Ads management costs £350, £750 or £1,500 a month depending on scope. Ad spend is paid separately to Google, and euro quotes are available on request.</p>
+<h3>Do you have an office in Seville?</h3>
+<p>No, we do not have an office in Seville or anywhere in Spain. Prism Works Studio is a UK-based studio that works remotely by video call and shared reporting.</p>
+<h3>Can you run Google Ads in Spanish?</h3>
+<p>Yes, we build and manage Spanish campaigns, but we write in English. Spanish ad copy and landing pages come from your team or a translator, and we handle the setup and testing.</p>
+<h3>How quickly will Google Ads bring results?</h3>
+<p>Google Ads can bring clicks as soon as campaigns are approved, often within days. Steady, efficient performance usually takes a few weeks of data and optimisation.</p>
+<h3>Can you target tourists before they arrive in Seville?</h3>
+<p>Yes, we can target searches from other countries in the right languages. These campaigns usually send visitors to direct booking pages built for each market.</p>
+<h3>Who owns the Google Ads account?</h3>
+<p>You own the Google Ads account and all its data. We work inside it with manager access, so you keep full control if you ever change provider.</p>
+`,
+  },
+  {
+    slug: 'gym-marketing-calgary',
+    seoTitle: 'Gym Marketing Calgary: Fill Classes and Win New Members',
+    title: 'Gym Marketing in Calgary: How Fitness Businesses Win and Keep Members',
+    description: 'Gym marketing in Calgary combines local SEO, paid ads and a fast website to win members for gyms and studios. See channels, costs and a simple monthly plan.',
+    date: '2026-12-06',
+    category: 'Sectors',
+    related: ['/services/seo-geo/', '/services/paid-media/', '/pricing/'],
+    body: `
+<p>Gym marketing in Calgary is the work of getting local people to find your gym or studio, book a trial and stay as paying members. It usually combines local SEO, paid ads on Google and social media, a fast mobile website and simple follow-up that turns trials into memberships.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We have no office in Calgary, and we work with clients through video calls, shared documents and dashboards. This guide explains how independent gyms, boutique studios and personal training businesses in Calgary can build a steady flow of new members without wasting budget.</p>
+
+<h2>The Calgary fitness market</h2>
+<p>Calgary is a young, active city with easy access to the Rockies, a strong outdoor culture and long winters that push many people indoors to train. Neighbourhoods such as the Beltline, Kensington, Inglewood and the fast-growing suburbs each have their own mix of residents, commuters and families.</p>
+<p>That creates room for many kinds of fitness business: large gyms, CrossFit-style boxes, yoga and Pilates studios, spin and HIIT studios, martial arts clubs and personal trainers. It also means competition. Large chains have big budgets and well-known names, so independent gyms need to be sharper about local search, clear offers and member experience.</p>
+<p>Demand is seasonal. Interest rises in January, again in late summer and early autumn, and often when the weather turns cold. Planning campaigns around those peaks makes a real difference to cost per member.</p>
+
+<h2>Gym marketing in Calgary: the core channels</h2>
+<p>Most successful gyms use a small number of channels well rather than trying everything at once.</p>
+<table>
+<thead><tr><th>Channel</th><th>What it does</th><th>Best used for</th></tr></thead>
+<tbody>
+<tr><td>Google Business Profile</td><td>Shows your gym in map results</td><td>"Gym near me" and neighbourhood searches</td></tr>
+<tr><td>Local SEO and website</td><td>Ranks pages for classes and areas</td><td>Steady, lower-cost enquiries over time</td></tr>
+<tr><td>Google Ads</td><td>Captures active search demand</td><td>Trial and membership sign-ups</td></tr>
+<tr><td>Meta Ads</td><td>Reaches people by area and interest</td><td>Offers, challenges and reopening classes</td></tr>
+<tr><td>TikTok Ads</td><td>Short vertical video reach</td><td>Younger audiences and studio culture</td></tr>
+<tr><td>Email and SMS</td><td>Follows up leads and members</td><td>Trial conversion and retention</td></tr>
+</tbody>
+</table>
+
+<h2>Local SEO for Calgary gyms</h2>
+<p>Most people search for a gym close to home or work. Your Google Business Profile is often the first thing they see, so it needs the right primary category, accurate hours, real photos of your space, class types listed as services and regular posts. Ask happy members for reviews and reply to every review politely.</p>
+<p>Your website should then back this up. Create clear pages for each main class type or service, such as strength training, group classes or personal training, and mention the neighbourhoods you serve in a natural way. Add your address, map and parking or transit details. Our guide to <a href="/blog/seo-agency-calgary/">SEO in Calgary</a> explains local ranking factors in more depth, and our <a href="/services/seo-geo/">SEO and GEO service</a> covers how we optimise for both Google and AI search tools.</p>
+
+<h2>Paid ads that bring in trials</h2>
+<p>Paid ads give faster results than SEO when you need to fill a new class or launch a challenge. Search ads catch people typing things like "gym in Beltline" or "yoga classes Calgary". Social ads reach people nearby who are not yet searching but might respond to the right offer.</p>
+<ul>
+<li><strong>Google Ads:</strong> focus on high-intent terms, use tight location settings and send clicks to a page with one clear offer. See our guide to <a href="/blog/google-ads-agency-calgary/">Google Ads in Calgary</a>.</li>
+<li><strong>Meta Ads:</strong> use real photos and short clips of your classes, target a sensible radius and test two or three offers. Our <a href="/blog/meta-ads-agency-calgary/">Meta Ads guide for Calgary</a> covers this.</li>
+<li><strong>TikTok Ads:</strong> work well for studios with a strong personality and lots of short-form content. See <a href="/blog/tiktok-ads-agency-calgary/">TikTok Ads in Calgary</a>.</li>
+</ul>
+<p>We manage the ads but do not film or edit video. Your coaches or a local content creator can supply clips, and we give feedback on what tends to work in ads.</p>
+
+<h2>A website that turns visitors into members</h2>
+<p>Your website is where interest becomes a booking. It should load quickly on phones, show your timetable clearly and make it easy to book a trial, buy a class pass or ask a question. Many gyms use a booking platform, and the website should link to it smoothly rather than sending people round in circles.</p>
+<p>Key pages usually include a home page with a clear offer, class or service pages, a timetable, pricing or membership options, coach profiles, a page for new members and a contact page. Our <a href="/blog/gym-website-design-uk/">gym website design guide</a> walks through the structure in detail, and our guide to <a href="/blog/web-design-calgary/">web design in Calgary</a> covers local build options.</p>
+
+<h2>Offers and follow-up</h2>
+<p>A clear first step lowers the barrier for new people. Common options include a free first class, a low-cost trial week, a starter course for beginners or a short challenge with a set end date. Pick one main offer at a time so your ads and website tell the same story.</p>
+<p>Follow-up is where many gyms lose members. A quick welcome message, a reminder before the first session and a check-in afterwards can make a big difference. If you send marketing emails or texts, make sure you have proper consent. Canada's anti-spam law sets rules for commercial electronic messages, so check the official government guidance or ask your own adviser.</p>
+
+<h2>Retention matters as much as acquisition</h2>
+<p>Winning a member costs time and money, so keeping them is just as important. Simple habits help: onboarding sessions, progress check-ins, community events, member-only content and quick responses to feedback. Reviews from long-standing members also feed your local SEO.</p>
+<p>Track a few basic numbers each month: new enquiries, trials booked, trials converted, and members who cancel. These tell you where to focus far better than likes or views. For more ideas, our <a href="/blog/gym-marketing-uk/">gym marketing guide</a> covers retention and pricing tactics that apply in any market, and our <a href="/blog/gym-marketing-toronto/">Toronto gym marketing guide</a> looks at another Canadian city.</p>
+
+<h2>Costs and timelines</h2>
+<p>Our pricing is simple and the same for every market. Fees are in pounds sterling, and Canadian dollar pricing is quoted on request.</p>
+<table>
+<thead><tr><th>Service</th><th>Price</th><th>Timeline</th></tr></thead>
+<tbody>
+<tr><td>Small gym website</td><td>£1,000 to £2,000</td><td>3 to 5 weeks</td></tr>
+<tr><td>Launch retainer</td><td>£350 a month</td><td>Ongoing, one main channel</td></tr>
+<tr><td>Growth retainer</td><td>£750 a month</td><td>SEO plus paid ads</td></tr>
+<tr><td>Scale retainer</td><td>£1,500 a month</td><td>Several channels or locations</td></tr>
+</tbody>
+</table>
+<p>Ad spend is paid separately to the platforms. SEO and paid campaigns typically take three to six months to show steady results, though ads can bring in early trials sooner. Full details are on our <a href="/pricing/">pricing page</a>.</p>
+
+<h2>Common gym marketing mistakes</h2>
+<p>When we review a gym's marketing, a few problems appear again and again. Fixing them often costs little and improves results quickly.</p>
+<ul>
+<li><strong>Too many offers at once:</strong> a free class, a discount and a challenge all promoted together confuse people. One clear offer works better.</li>
+<li><strong>Ads sent to the home page:</strong> visitors from an ad should land on a page that matches the offer, not a general home page.</li>
+<li><strong>Stock photos:</strong> generic images make a gym look like every other gym. Real photos of your space, coaches and members build trust.</li>
+<li><strong>Slow replies:</strong> an enquiry left for a day often goes cold. Quick responses, even automated ones, help keep interest alive.</li>
+<li><strong>No tracking:</strong> without knowing which channel brought each trial, it is impossible to move budget to what works.</li>
+<li><strong>Ignoring reviews:</strong> unanswered reviews, good or bad, look neglected to people comparing gyms nearby.</li>
+</ul>
+<p>Most of these can be fixed in the first few weeks, before more money goes into ads.</p>
+
+<h2>A simple 90-day plan</h2>
+<ol>
+<li><strong>Weeks 1 to 2:</strong> fix your Google Business Profile, set up tracking and agree one main offer.</li>
+<li><strong>Weeks 3 to 6:</strong> improve key website pages and launch search ads for trial sign-ups.</li>
+<li><strong>Weeks 7 to 10:</strong> add social ads with real class content and start a review request routine.</li>
+<li><strong>Weeks 11 to 13:</strong> review results, cut weak ads and plan the next season's campaign.</li>
+</ol>
+
+<h2>FAQs</h2>
+<h3>What is gym marketing in Calgary?</h3>
+<p>Gym marketing in Calgary is the mix of local SEO, paid ads, website work and follow-up that brings new members to a gym or studio. The aim is to turn local searches and social reach into trials and paying memberships.</p>
+<h3>Do you have a gym marketing office in Calgary?</h3>
+<p>No, we do not have a Calgary office. Prism Works Studio is UK-based and works remotely with clients through video calls and shared dashboards.</p>
+<h3>Which channel is best for a new Calgary gym?</h3>
+<p>For most new gyms, a strong Google Business Profile plus Google search ads is the best starting point. Social ads can then be added to promote offers and build awareness nearby.</p>
+<h3>How much does gym marketing cost?</h3>
+<p>Our retainers start at £350 a month, and a small gym website costs £1,000 to £2,000. Ad spend is paid separately, and Canadian dollar pricing is quoted on request.</p>
+<h3>Can you create video content for our gym?</h3>
+<p>No, we do not film or edit video. Your coaches or a content creator supply the clips, and we use them in ads and give feedback on what tends to perform well.</p>
+<h3>How long until we see new members?</h3>
+<p>Paid ads can bring trial bookings within the first few weeks. SEO and overall growth typically take three to six months to build steady results.</p>
+`,
+  },
+  {
+    slug: 'gym-marketing-montreal',
+    seoTitle: 'Gym Marketing Montreal: Bilingual Growth for Fitness Studios',
+    title: 'Gym Marketing in Montreal: Attracting Members in a Bilingual City',
+    description: 'Gym marketing in Montreal uses local search, bilingual ads and an easy booking site to bring members to gyms and studios. See channels, costs and a plan.',
+    date: '2026-12-06',
+    category: 'Sectors',
+    related: ['/services/paid-media/', '/services/seo-geo/', '/pricing/'],
+    body: `
+<p>Gym marketing in Montreal means helping people in the city find your gym or studio, try a class and become loyal members, in both French and English. The most reliable mix is local search, bilingual paid ads, a fast website with simple booking and steady follow-up after each trial.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We do not have an office in Montreal. We work with fitness businesses through video calls, shared plans and live dashboards. This guide sets out how independent gyms, boutique studios, climbing walls, martial arts clubs and personal trainers can grow in Montreal without overspending.</p>
+
+<h2>What makes the Montreal fitness scene different</h2>
+<p>Montreal has a dense urban core, lively neighbourhoods such as the Plateau, Mile End, Griffintown, Verdun and Rosemont, and a large student population around its universities. Many residents walk, cycle or use the metro, so convenience and location matter a great deal when choosing a gym.</p>
+<p>The city is also bilingual, with French as the main public language. Your Google listing, website, ads and signage all need to work for French speakers first, while still serving English speakers well. Quebec has specific rules about the use of French in business communication, so check the guidance from the Office québécois de la langue française or ask your own adviser. Compliance approval for your marketing rests with you.</p>
+<p>Winters are long and cold, which pushes training indoors and creates clear seasonal peaks. January, the end of summer and the first cold snap of autumn are often the busiest times for new sign-ups.</p>
+
+<h2>Gym marketing in Montreal: channels compared</h2>
+<table>
+<thead><tr><th>Channel</th><th>Strength</th><th>Watch out for</th></tr></thead>
+<tbody>
+<tr><td>Google Business Profile</td><td>Map visibility for nearby searches</td><td>Must be complete, accurate and updated in French and English</td></tr>
+<tr><td>Website and local SEO</td><td>Long-term enquiries at low cost</td><td>Needs separate language versions, not machine translation alone</td></tr>
+<tr><td>Google Ads</td><td>Reaches people searching right now</td><td>Tight location settings to avoid paying for distant clicks</td></tr>
+<tr><td>Meta Ads</td><td>Good for offers and community events</td><td>Creative fatigue if the same ad runs too long</td></tr>
+<tr><td>TikTok Ads</td><td>Reaches students and younger adults</td><td>Needs a steady supply of short clips</td></tr>
+<tr><td>Email and SMS</td><td>Converts trials and keeps members</td><td>Consent rules under Canadian anti-spam law</td></tr>
+</tbody>
+</table>
+
+<h2>Bilingual local SEO</h2>
+<p>Local search is where many members first find you. Start with your Google Business Profile: choose the most accurate category, add real photos of your space and coaches, list your classes as services, keep hours current and post updates regularly. Encourage members to leave reviews and reply to them in the language they used.</p>
+<p>On your website, build proper French and English versions of each key page, with matching structure and correct language tags. Create pages for your main class types and mention the neighbourhood and nearby metro station naturally. Prism writes in English, so French page text should come from your own team or a professional translator. We then set it up and optimise it. Our guide to <a href="/blog/seo-agency-montreal/">SEO in Montreal</a> explains bilingual search in more detail.</p>
+
+<h2>Paid ads to fill classes</h2>
+<p>When you need sign-ups quickly, paid ads are the fastest lever. We usually start with search ads for intent-rich terms, then add social ads to reach people nearby who are not yet searching.</p>
+<ul>
+<li><strong>Search ads:</strong> separate French and English campaigns, each linking to a landing page in the same language. Our <a href="/blog/google-ads-agency-montreal/">Google Ads guide for Montreal</a> explains the setup.</li>
+<li><strong>Facebook and Instagram:</strong> short clips of classes, a clear trial offer and a radius that matches how far people will travel. See our <a href="/blog/meta-ads-agency-montreal/">Meta Ads guide for Montreal</a>.</li>
+<li><strong>TikTok:</strong> useful for studios with a strong culture and coaches who enjoy being on camera. Our guide to <a href="/blog/tiktok-ads-agency-montreal/">TikTok Ads in Montreal</a> covers the basics.</li>
+</ul>
+<p>We plan, launch and optimise the ads, but we do not film or edit video. Coaches, members who agree to appear, or a local content creator can supply the footage. Our <a href="/services/paid-media/">paid media service</a> explains how we manage several platforms in one plan.</p>
+
+<h2>Your website and booking flow</h2>
+<p>A visitor from an ad or search result should be able to see your timetable, understand prices and book a trial in a few taps. If your booking system is clumsy or your site is slow on mobile, you lose people at the final step.</p>
+<p>Good gym sites usually include a clear home page offer, class pages, a timetable, membership options, coach profiles, a first-visit page answering common worries, and an easy language switcher. Our <a href="/blog/gym-website-design-uk/">gym website design guide</a> sets out the structure, and our guide to <a href="/blog/web-design-montreal/">web design in Montreal</a> covers bilingual builds.</p>
+
+<h2>Offers, follow-up and retention</h2>
+<p>A simple, low-risk first step works best. Options include a free first class, an intro week, a beginners' course or a time-limited challenge. Choose one main offer for each campaign so the ad, landing page and follow-up all match.</p>
+<p>After someone books, follow up quickly. A welcome message, a reminder the day before and a friendly check-in after the first session all help. For emails and texts, make sure you collect consent properly. Canada's anti-spam law and Quebec's privacy rules may apply, so check official guidance or speak to your adviser.</p>
+<p>Retention is the quiet engine of a profitable gym. Onboarding sessions, progress check-ins, member events and fast answers to feedback all keep people coming back. Each loyal member also becomes a source of reviews and referrals. Our wider <a href="/blog/gym-marketing-uk/">gym marketing guide</a> covers retention ideas that work in any city, and our <a href="/blog/gym-marketing-toronto/">Toronto gym marketing guide</a> compares another big Canadian market.</p>
+
+<h2>Planning around the Montreal seasons</h2>
+<p>A yearly calendar helps you spend at the right time rather than evenly all year. Many Montreal gyms find a pattern like this useful:</p>
+<ul>
+<li><strong>Late December to February:</strong> the biggest window for new members. Launch your main offer early and make sure your timetable has room for beginners.</li>
+<li><strong>Spring:</strong> people think about getting active outdoors again. Running clubs, outdoor sessions and short challenges can work well.</li>
+<li><strong>Summer:</strong> attendance often dips as people travel and enjoy the city's festivals and terraces. Focus on retention and flexible passes.</li>
+<li><strong>Late August and September:</strong> students return and routines restart. This is a strong second window for sign-ups, especially near campuses.</li>
+<li><strong>November:</strong> the first cold weeks push people indoors, which suits indoor classes and winter memberships.</li>
+</ul>
+<p>Prepare ads, landing pages and French and English copy a few weeks before each window so everything is approved and ready to go. That avoids rushed translations and last-minute campaign builds, which often waste budget. Review results after each window and carry the lessons into the next one, so every season starts from a stronger base than the last.</p>
+
+<h2>What to measure</h2>
+<p>Focus on numbers that connect to revenue rather than likes or views:</p>
+<ul>
+<li>New enquiries and trial bookings each week.</li>
+<li>Share of trials that become members.</li>
+<li>Cost per trial and cost per new member from ads.</li>
+<li>Monthly cancellations and the reasons given.</li>
+<li>Results split by language, so you know where each budget works.</li>
+</ul>
+
+<h2>Costs and timelines</h2>
+<p>Our pricing is the same for every market. Fees are in pounds sterling, and Canadian dollar pricing is quoted on request.</p>
+<table>
+<thead><tr><th>Service</th><th>Price</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Small website</td><td>£1,000 to £2,000</td><td>Usually 3 to 5 weeks to build</td></tr>
+<tr><td>Launch retainer</td><td>£350 a month</td><td>One main channel</td></tr>
+<tr><td>Growth retainer</td><td>£750 a month</td><td>SEO and paid ads together</td></tr>
+<tr><td>Scale retainer</td><td>£1,500 a month</td><td>Several channels, languages or sites</td></tr>
+</tbody>
+</table>
+<p>Ad spend is paid separately to each platform. Paid ads can bring trials within weeks, while SEO and overall growth typically take three to six months. See our <a href="/pricing/">pricing page</a> for more.</p>
+
+<h2>How we work with Montreal gyms</h2>
+<ol>
+<li><strong>Call:</strong> we learn about your gym, members, goals and current marketing.</li>
+<li><strong>Review:</strong> we audit your listing, website, ads and tracking.</li>
+<li><strong>Plan:</strong> we agree offers, channels, budgets and language split.</li>
+<li><strong>Launch:</strong> we build or improve pages and campaigns for your approval.</li>
+<li><strong>Improve:</strong> we optimise weekly and report monthly.</li>
+</ol>
+
+<h2>FAQs</h2>
+<h3>What is gym marketing in Montreal?</h3>
+<p>Gym marketing in Montreal is the mix of bilingual local SEO, paid ads, website work and follow-up that brings new members to a gym or studio. It turns local searches and social reach into trials and lasting memberships.</p>
+<h3>Do you have an office in Montreal?</h3>
+<p>No, we have no Montreal office. Prism Works Studio is UK-based and works remotely through video calls and shared dashboards.</p>
+<h3>Can you write our French content?</h3>
+<p>No, Prism writes in English only. French text should come from your team or a professional translator, and we set it up, optimise it and check it matches the English version.</p>
+<h3>Which ads work best for Montreal gyms?</h3>
+<p>Google search ads usually bring the highest-intent trial bookings. Meta and TikTok ads then help reach nearby people with offers and class content.</p>
+<h3>How much does gym marketing cost?</h3>
+<p>Our retainers are £350, £750 or £1,500 a month, and small websites cost £1,000 to £2,000. Ad spend is separate, and Canadian dollar pricing is quoted on request.</p>
+<h3>How quickly will we get new members?</h3>
+<p>Paid ads can bring trial bookings within the first few weeks. Steady growth from SEO and a full marketing plan typically takes three to six months.</p>
+`,
+  },
+  {
+    slug: 'interior-design-marketing-abu-dhabi',
+    seoTitle: 'Interior Design Marketing Abu Dhabi: Win Better Projects',
+    title: 'Interior Design Marketing in Abu Dhabi: Portfolio, SEO and Ads',
+    description: 'Interior design marketing in Abu Dhabi combines a portfolio website, SEO, Meta Ads and Google Ads to win villa, office and hospitality projects. See costs here.',
+    date: '2026-12-06',
+    category: 'Sectors',
+    related: ['/services/website-ecommerce-development/', '/services/paid-media/', '/pricing/'],
+    body: `
+<p>Interior design marketing in Abu Dhabi helps design studios and fit-out designers attract clients for villas, apartments, offices, restaurants and hotels. The approach that works best combines a portfolio-led website, search engine optimisation, Meta Ads for visual reach and Google Ads for clients who are ready to hire.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio. We work remotely, we do not have an office in the UAE, and we run projects through video calls, shared documents and staging sites. This guide explains how interior designers in Abu Dhabi can win better projects online.</p>
+
+<h2>Why interior design marketing in Abu Dhabi deserves its own plan</h2>
+<p>Abu Dhabi's interior design market is shaped by its mix of family villas, island communities such as Saadiyat, Yas and Al Reem, government and corporate offices, and a growing hospitality and cultural sector. Clients range from families furnishing a new home to companies fitting out headquarters and hotel groups refreshing their properties.</p>
+<p>Compared with Dubai, the market can feel more relationship-driven and less fast-moving, with many clients relying on recommendations. That makes your online presence even more important: when someone is recommended to you, they check your website and portfolio before calling. A weak online presence can quietly undo a good referral.</p>
+<p>Being specific helps. A studio known for calm, family-friendly villa interiors will attract different clients from one focused on corporate workplaces. Your marketing should make your speciality obvious from the first screen.</p>
+
+<h2>Build a portfolio site that converts</h2>
+<p>Your website is the portfolio you control. Our guide to <a href="/blog/interior-designer-website-design-uk/">interior designer website design</a> covers the principles, and for Abu Dhabi studios we prioritise:</p>
+<ul>
+<li><strong>Individual project pages</strong> with the property type, rooms, style, materials and brief described in words, not just images.</li>
+<li><strong>Project type filters</strong> so visitors jump straight to villas, apartments, offices or hospitality work.</li>
+<li><strong>Fast, optimised images</strong> that look sharp but load quickly on mobile.</li>
+<li><strong>A process page</strong> explaining consultation, concept, design development, procurement and installation.</li>
+<li><strong>Simple enquiries</strong> through WhatsApp, a short form and a visible phone number.</li>
+</ul>
+<p>Our <a href="/blog/web-design-abu-dhabi/">web design in Abu Dhabi</a> guide explains how we run projects remotely. A small website costs £1,000 to £2,000 and usually takes 3 to 5 weeks. Prism writes in English; Arabic copy comes from your team or a translator, and we build bilingual layouts when you need them.</p>
+
+<h2>SEO for Abu Dhabi interior designers</h2>
+<p>Clients search for phrases such as villa interior design, office fit-out design, majlis interior design or hotel interior designers, often with Abu Dhabi added. Our <a href="/blog/seo-agency-abu-dhabi/">SEO agency Abu Dhabi</a> guide covers the wider market. For interior studios, the most important SEO work is:</p>
+<ul>
+<li>Service pages for each project type you want to grow, with helpful, descriptive text.</li>
+<li>Written project descriptions and descriptive image alt text so search engines understand your work.</li>
+<li>An accurate Google Business Profile with regular project photo updates.</li>
+<li>Guides that answer client questions, such as how to plan a villa refurbishment or what a design fee usually covers.</li>
+<li>Strong technical foundations, especially page speed on image-heavy pages.</li>
+</ul>
+<p>SEO typically takes 3 to 6 months to deliver meaningful results, but it compounds over time as more project pages are added.</p>
+
+<h2>Meta Ads for visual reach</h2>
+<p>Interior design sells through images, which makes Instagram and Facebook natural channels. Meta Ads let you show your projects to people in Abu Dhabi based on interests, location and life events such as moving home. Our <a href="/blog/meta-ads-agency-uae/">Meta Ads agency UAE</a> guide explains how campaigns are structured.</p>
+<p>Carousel ads showing a single project from several angles work well, linked to the matching project page. Retargeting people who have viewed your portfolio is usually the most efficient spend. For more on the visual side, see our <a href="/blog/instagram-ads-agency-dubai/">Instagram Ads agency Dubai</a> guide, which applies equally to Abu Dhabi. Prism does not film or edit video, so we build campaigns around photos and clips your team or photographer supplies.</p>
+
+<h2>Google Ads for ready-to-hire clients</h2>
+<p>Some clients need a designer now: a company with a new lease, a family with keys to a new villa or a restaurant planning an opening. Google Ads reaches them at that moment. Our <a href="/blog/google-ads-agency-abu-dhabi/">Google Ads agency Abu Dhabi</a> guide covers the details.</p>
+<p>Keep campaigns focused on the project types you want, write ads that reflect your style and send clicks to matching portfolio pages. Exclude searches for furniture shops, design courses and jobs. Our <a href="/services/paid-media/">paid media service</a> handles set-up, tracking and optimisation. Ad spend is paid separately, and AED budgets are quoted on request.</p>
+
+<h2>Choosing your channel mix</h2>
+<p>This table shows how each channel typically fits interior design marketing in Abu Dhabi.</p>
+<table>
+<thead><tr><th>Channel</th><th>What it does</th><th>Timeframe</th><th>Strongest for</th></tr></thead>
+<tbody>
+<tr><td>Portfolio website</td><td>Showcases work and converts enquiries</td><td>3 to 5 weeks to build</td><td>All studios</td></tr>
+<tr><td>SEO</td><td>Steady enquiries from active searches</td><td>Typically 3 to 6 months</td><td>Residential and commercial design</td></tr>
+<tr><td>Meta Ads</td><td>Visual reach and retargeting</td><td>Weeks to test</td><td>Villa and apartment interiors</td></tr>
+<tr><td>Google Ads</td><td>Captures clients ready to hire</td><td>Days once live</td><td>Fit-out and commercial work</td></tr>
+<tr><td>LinkedIn Ads</td><td>Reaches corporate decision makers</td><td>Months</td><td>Office and workplace design</td></tr>
+</tbody>
+</table>
+
+<h2>Partnering with the property market</h2>
+<p>Many design projects in Abu Dhabi come through developers, agents and investors furnishing units for sale or rent. Marketing aimed at these professionals can bring repeat work. Our guide to <a href="/blog/real-estate-marketing-abu-dhabi/">real estate marketing in Abu Dhabi</a> explains how property firms market their projects, which helps you position your studio as a valuable partner.</p>
+
+<h2>Reviews, referrals and reputation</h2>
+<p>Because so much interior design work in Abu Dhabi comes through recommendations, your reputation online needs as much attention as your adverts. Ask happy clients for an honest Google review at handover, with a simple direct link. Reply courteously to every review, including any that raise concerns. Genuine reviews support your local search visibility and reassure the people who arrive through a referral.</p>
+<p>Partnerships help too. Architects, contractors, furniture suppliers and property agents often refer clients to designers they trust. A short, well-designed page explaining how you work with trade partners, plus a downloadable capability summary, makes it easy for them to recommend you.</p>
+
+<h2>A sensible first 90 days</h2>
+<p>If you are starting from scratch, keep the first quarter focused. Begin with an audit of your website, Google Business Profile and social accounts, then rebuild the most important project and service pages. Next, launch a small Meta retargeting campaign and a focused Google Ads campaign for your priority project type. Finally, review enquiry quality and adjust targeting, keywords and creative before increasing any budget.</p>
+
+<h2>Measuring results</h2>
+<p>We track consultations booked, form submissions, WhatsApp taps and calls, and tag each by channel and project type. Monthly reports show enquiries, cost per enquiry for paid channels and search visibility. If you record which consultations turned into signed projects, we can steer budget towards the channels that bring the most valuable clients.</p>
+
+<h2>Common mistakes to avoid</h2>
+<ul>
+<li>Relying entirely on Instagram, which you do not own.</li>
+<li>Huge, unoptimised images that slow the site to a crawl.</li>
+<li>Galleries with no written context for search engines.</li>
+<li>Targeting every possible client instead of your best-fit projects.</li>
+<li>Naming clients or awards without permission or evidence.</li>
+</ul>
+<p>For a comparison with the neighbouring emirate, our guide to <a href="/blog/interior-design-marketing-dubai/">interior design marketing in Dubai</a> shows how the same approach works in a faster, more crowded market.</p>
+
+<h2>Costs and getting started</h2>
+<p>Our monthly retainers are Launch at £350, Growth at £750 and Scale at £1,500, with ad spend paid separately. A small website costs £1,000 to £2,000. See our <a href="/pricing/">pricing page</a> for the full breakdown. We quote in pounds, and AED equivalents are available on request.</p>
+
+<h2>FAQs</h2>
+<h3>What is interior design marketing in Abu Dhabi?</h3>
+<p>Interior design marketing in Abu Dhabi is the mix of portfolio website, SEO and advertising that helps design studios win projects in the emirate. It focuses on showing relevant work to the right clients and making consultations easy to book.</p>
+<h3>Which channel works best for interior designers?</h3>
+<p>A strong portfolio website combined with SEO works best for most interior designers over time. Meta Ads add visual reach quickly, and Google Ads captures clients who are ready to hire right now.</p>
+<h3>Do you have an office in Abu Dhabi?</h3>
+<p>No, Prism Works Studio is UK-based and works remotely with no office in the UAE. We manage projects through video calls, shared documents and staging sites, with hours that overlap with Abu Dhabi.</p>
+<h3>How much does interior design marketing cost?</h3>
+<p>Our retainers start at £350 a month, with Growth at £750 and Scale at £1,500, plus ad spend paid separately. A small portfolio website costs £1,000 to £2,000, and AED quotes are available on request.</p>
+<h3>Can you produce photos or videos of our projects?</h3>
+<p>No, Prism does not film, edit video or run photo shoots. We build your website and campaigns around images and clips supplied by your team or a professional photographer.</p>
+<h3>How long does SEO take for an interior design studio?</h3>
+<p>SEO usually takes 3 to 6 months to bring meaningful enquiries for an interior design studio. Adding new project pages regularly and keeping the site fast helps results build faster.</p>
+`,
+  },
+  {
+    slug: 'interior-design-marketing-doha',
+    seoTitle: 'Interior Design Marketing Doha: Websites, SEO and Ads',
+    title: 'Interior Design Marketing in Doha: How Studios Win Better Projects',
+    description: 'Interior design marketing in Doha relies on a portfolio-led website, SEO, Instagram and Google Ads to win villa, office and hospitality briefs. See costs here.',
+    date: '2026-12-06',
+    category: 'Sectors',
+    related: ['/services/website-ecommerce-development/', '/services/seo-geo/', '/pricing/'],
+    body: `
+<p>Interior design marketing in Doha is about showing the right clients your best work and turning that interest into consultations. A portfolio-led website, search engine optimisation, Instagram and Facebook advertising and targeted Google Ads together help studios win villa, apartment, office and hospitality projects across Qatar.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio. We work remotely, we have no office in Qatar, and we run projects through video calls, shared documents and staging sites. This guide explains how interior design studios and fit-out designers in Doha can attract better briefs online.</p>
+
+<h2>Why interior design marketing in Doha needs a clear strategy</h2>
+<p>Doha has a strong appetite for quality interiors. Families commission villa designs, investors furnish apartments in developments such as The Pearl and Lusail, and businesses fit out offices, restaurants and showrooms. Many of these clients have high expectations and compare several studios before choosing one.</p>
+<p>Most compare studios on a phone, flicking through photos. If your portfolio is slow, poorly organised or hard to find, they move on. If your style, project types and process are obvious within a few seconds, you earn a consultation. Your marketing should make that first impression effortless and then give serious clients the detail they need.</p>
+<p>It also helps to be clear about who you serve. A studio that designs luxury residential interiors needs different messages, keywords and adverts from a commercial fit-out designer working with corporate tenants. Trying to speak to everyone usually means speaking clearly to no one.</p>
+
+<h2>Build a portfolio website that sells</h2>
+<p>Social media is useful, but your website is the asset you own and control. Our guide to <a href="/blog/interior-designer-website-design-uk/">interior designer website design</a> covers the principles in detail. For Doha studios we focus on:</p>
+<ul>
+<li><strong>Project pages, not just galleries.</strong> Each project gets its own page with the property type, rooms, style, materials and the client brief described in plain words.</li>
+<li><strong>Filters by project type.</strong> Villas, apartments, offices, restaurants and retail, so visitors find relevant work quickly.</li>
+<li><strong>Optimised images.</strong> Modern formats, sensible file sizes and lazy loading keep pages fast without losing visual quality.</li>
+<li><strong>A clear process page.</strong> Consultation, concept, design development, procurement and handover, explained simply.</li>
+<li><strong>Easy contact.</strong> WhatsApp, a short consultation form and a phone number visible on every page.</li>
+</ul>
+<p>Our <a href="/blog/web-design-qatar/">web design in Qatar</a> guide explains how we run builds remotely. A small website costs £1,000 to £2,000 and takes 3 to 5 weeks. Prism writes in English; Arabic copy comes from your team or a translator, and we build bilingual layouts when needed.</p>
+
+<h2>SEO for Doha interior designers</h2>
+<p>People search for interior designers with fairly specific phrases: villa interior design, office interior design, restaurant interior designers or interior fit-out companies, often with Doha or Qatar added. Our <a href="/blog/seo-agency-qatar/">SEO agency Qatar</a> guide covers the wider market. For interior studios, the key SEO tasks are:</p>
+<ul>
+<li>Service pages for each project type you want more of, with descriptive headings and useful text.</li>
+<li>Project pages with written descriptions and descriptive image alt text, so search engines understand the visuals.</li>
+<li>A well-maintained Google Business Profile with real project photos and accurate categories.</li>
+<li>Guides that answer client questions, such as how long a villa design project takes or how to brief a designer.</li>
+<li>Technical health, especially page speed, because image-heavy sites are often slow.</li>
+</ul>
+<p>SEO typically takes 3 to 6 months to show meaningful results. Our <a href="/services/seo-geo/">SEO and GEO service</a> also prepares your content to appear in AI-generated answers, which some clients now use to shortlist designers.</p>
+
+<h2>Instagram, Facebook and paid social</h2>
+<p>Interior design is visual, so paid social works well when the creative is strong. Meta Ads let you promote your best projects to people in Qatar based on interests, life events such as moving home, and behaviour. Our <a href="/blog/meta-ads-agency-qatar/">Meta Ads agency Qatar</a> guide explains the platform in more depth.</p>
+<p>We recommend carousel and collection ads that show a project from several angles, linked to the matching project page rather than a generic home page. Retargeting people who viewed your portfolio but did not enquire is often the most efficient part of the budget. We work with the photos and short clips you already have; Prism does not film or edit video, so moving content needs to come from your team or a photographer.</p>
+
+<h2>Google Ads for clients ready to hire</h2>
+<p>Some clients are ready to book a consultation today: a business that has just signed a lease, or a family that has received the keys to a new villa. Google Ads reaches them when they search. Our <a href="/blog/google-ads-agency-qatar/">Google Ads agency Qatar</a> guide covers set-up and tracking, but for interior designers the essentials are tight keyword themes, ads that mention the project type, and landing pages that show matching work.</p>
+<p>Exclude searches for cheap furniture, design courses and jobs, which waste budget. Ad spend is paid separately from our fees, and QAR budgets are quoted on request.</p>
+
+<h2>Choosing the right channel mix</h2>
+<p>Every studio has different goals, so the mix varies. This table shows how each channel usually fits interior design work in Doha.</p>
+<table>
+<thead><tr><th>Channel</th><th>Role</th><th>Timeframe</th><th>Best suited to</th></tr></thead>
+<tbody>
+<tr><td>Portfolio website</td><td>Showcase work and convert enquiries</td><td>3 to 5 weeks to build</td><td>Every studio</td></tr>
+<tr><td>SEO</td><td>Steady enquiries from active searches</td><td>Typically 3 to 6 months</td><td>Residential and commercial studios</td></tr>
+<tr><td>Meta Ads</td><td>Visual reach and retargeting</td><td>Weeks to test creative</td><td>Residential and hospitality design</td></tr>
+<tr><td>Google Ads</td><td>Capture ready-to-hire clients</td><td>Days once live</td><td>Fit-out and commercial projects</td></tr>
+<tr><td>LinkedIn Ads</td><td>Reach corporate decision makers</td><td>Builds over months</td><td>Office and workplace design</td></tr>
+</tbody>
+</table>
+
+<h2>Working with developers and property professionals</h2>
+<p>Many design projects in Doha come through the property market: developers who want show units, agents who need furnished listings and investors preparing apartments for rent. Content and advertising aimed at these professionals can bring repeat work. Our guide to <a href="/blog/real-estate-marketing-doha/">real estate marketing in Doha</a> explains how property firms market themselves, which helps you position your services as part of their sales process.</p>
+
+<h2>Reviews and referrals</h2>
+<p>Word of mouth still drives much of the interior design market in Doha. Ask satisfied clients to leave an honest Google review once a project is complete, and make it easy with a direct link. Respond politely to every review. Over time, a steady stream of genuine reviews supports both your local search visibility and the confidence of new clients who find you through a recommendation.</p>
+
+<h2>Measuring results</h2>
+<p>Interior design marketing should be judged on consultations booked and projects won. We track form submissions, WhatsApp clicks and calls, and tag each enquiry by channel and project type. Monthly reports show enquiries, cost per enquiry for paid channels, search visibility and recommended next steps. If you record which consultations become signed projects, we can steer budget towards the channels that bring the most valuable work.</p>
+
+<h2>Common mistakes Doha studios make</h2>
+<ul>
+<li>Relying only on Instagram, which you do not own and which is hard to search.</li>
+<li>Uploading huge image files that make the website painfully slow.</li>
+<li>Galleries with no written context, so search engines see nothing.</li>
+<li>Advertising every service to everyone instead of the projects you want most.</li>
+<li>Publishing claims about awards or client names without permission or evidence.</li>
+</ul>
+<p>Studios in other Gulf cities face similar challenges; our guide to <a href="/blog/interior-design-marketing-dubai/">interior design marketing in Dubai</a> shows how the approach adapts to a larger, more competitive market.</p>
+
+<h2>Costs and getting started</h2>
+<p>Our monthly retainers are Launch at £350, Growth at £750 and Scale at £1,500, with ad spend paid separately. Websites start at £1,000 to £2,000 for a small site. See our <a href="/pricing/">pricing page</a> for the full breakdown. We quote in pounds, and QAR equivalents are available on request.</p>
+<p>Getting started is simple: a discovery call, a short brief on your style and target projects, and access to your current website and ad accounts. We then fix the portfolio foundations and add SEO and paid campaigns in a sensible order.</p>
+
+<h2>FAQs</h2>
+<h3>What is interior design marketing in Doha?</h3>
+<p>Interior design marketing in Doha is the combination of a portfolio website, SEO, social and search advertising that helps studios win design projects in Qatar. It focuses on showcasing relevant work to the right clients and making it easy for them to book a consultation.</p>
+<h3>Is Instagram enough for an interior design studio?</h3>
+<p>No, Instagram alone is rarely enough for a growing interior design studio. It is great for inspiration, but a website you own ranks in search, explains your process and converts serious clients far more reliably.</p>
+<h3>Do you have an office in Qatar?</h3>
+<p>No, Prism Works Studio is UK-based and works remotely with no office in Qatar. We manage projects through video calls, shared documents and staging sites, with working hours that overlap with Doha.</p>
+<h3>How much does interior design marketing cost?</h3>
+<p>Our retainers start at £350 a month, with Growth at £750 and Scale at £1,500, plus ad spend paid separately. A small portfolio website costs £1,000 to £2,000, and QAR quotes are available on request.</p>
+<h3>Can you create video content for our ads?</h3>
+<p>No, Prism does not film or edit video. We build campaigns around the photos and clips your team or photographer provides, and we advise on the formats each platform needs.</p>
+<h3>How long until SEO brings design enquiries?</h3>
+<p>SEO usually brings meaningful enquiries within 3 to 6 months. Results depend on your current site, how competitive your project types are and how regularly you add new project pages.</p>
+`,
+  },
+  {
+    slug: 'real-estate-marketing-marseille',
+    seoTitle: 'Real Estate Marketing Marseille: Win More Property Leads',
+    title: 'Real Estate Marketing in Marseille: Websites, SEO and Ads for Property Firms',
+    description: 'Real estate marketing in Marseille for agencies and developers: websites, SEO and ads that bring buyer, seller and rental leads. See costs and how we work.',
+    date: '2026-12-06',
+    category: 'Sectors',
+    related: ['/services/paid-media/', '/services/seo-geo/', '/pricing/'],
+    body: `
+<p>Real estate marketing in Marseille is about reaching buyers, sellers, landlords and tenants at the moment they start their property search, then turning that interest into viewings, valuations and signed mandates. The strongest property firms combine a fast website, neighbourhood-level SEO and targeted ads, all feeding one clear enquiry process.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We have no office in Marseille or anywhere in France. We support property businesses across Europe through video calls, shared dashboards and monthly reports, and we write in English. French copy comes from your team or a translator, and we build it into pages, ads and campaigns. This guide explains how real estate marketing works in Marseille, what it costs and where to focus first.</p>
+
+<h2>The Marseille property market from a marketing view</h2>
+<p>Marseille is France's oldest city and one of its largest, with a busy port, a long coastline, distinct neighbourhoods from the Vieux-Port and Le Panier to the calanques-side districts in the south, and major regeneration around the Euroméditerranée area. Its buyers include local families, first-time buyers, investors, people relocating from other French cities and international buyers drawn by the Mediterranean lifestyle.</p>
+<p>That diversity is a marketing opportunity. Each audience searches differently and cares about different things: schools and transport for families, yields for investors, sea views and lifestyle for second-home buyers, and quick, fair valuations for sellers. A one-size message speaks to none of them well. Effective marketing segments these audiences and builds content, landing pages and ads for each.</p>
+
+<h2>Real estate marketing Marseille: the core channels</h2>
+<p>Most property firms in the city rely heavily on the big listing portals. They matter, but they also put every agency side by side and own the customer relationship. Your own channels let you win sellers and build a pipeline you control.</p>
+<table>
+<thead><tr><th>Channel</th><th>Main role</th><th>Best for</th><th>Time to results</th></tr></thead>
+<tbody>
+<tr><td>Agency website</td><td>Listings, valuations, trust and lead capture</td><td>Every property firm</td><td>3 to 5 weeks to build</td></tr>
+<tr><td>Local SEO</td><td>Ranking for "agency + neighbourhood" and valuation searches</td><td>Winning seller instructions</td><td>Typically 3 to 6 months</td></tr>
+<tr><td>Google Ads</td><td>Capturing high-intent valuation and buyer searches</td><td>Fast seller and buyer leads</td><td>Days to weeks</td></tr>
+<tr><td>Meta Ads</td><td>Showcasing developments and new listings to targeted audiences</td><td>New builds, open days, investor launches</td><td>Days to weeks</td></tr>
+<tr><td>LinkedIn Ads</td><td>Reaching professionals and investors</td><td>Commercial property and investment stock</td><td>Weeks</td></tr>
+</tbody>
+</table>
+<p>Our <a href="/blog/estate-agent-marketing-uk/">estate agent marketing guide</a> covers the same principles in more depth, and they apply equally to French agencies.</p>
+
+<h2>Building a property website that wins mandates</h2>
+<p>Your website is where sellers decide whether to trust you with their home. It needs to load fast, look professional on a phone and make the valuation request the easiest action on every page. Listings should be searchable by district, price, size and property type, with good photos, floor plans and the information buyers need.</p>
+<p>Neighbourhood guides are one of the most valuable features. A genuinely useful page for each arrondissement or quarter you cover, with notes on transport, schools, amenities and property types, helps buyers and earns search traffic. Our guide to <a href="/blog/estate-agent-website-design-uk/">estate agent website design</a> lists the features that matter most.</p>
+<p>Property advertising in France has specific disclosure requirements, such as energy performance information and fee display. Your team or adviser should confirm what each listing and ad must include; compliance approval rests with you.</p>
+
+<h2>SEO for Marseille estate agencies and developers</h2>
+<p>Search is where many sellers begin. They type phrases about valuations, selling a flat in a particular district or the best agency in their area. Ranking for these searches brings motivated sellers directly to you, without a portal in the middle.</p>
+<p>Local SEO starts with a complete Google Business Profile for each branch, consistent business details across directories, and regular reviews from clients. On the website, each neighbourhood and service needs its own page with real detail. Technical health matters too: large listing sites often create duplicate pages through filters, so careful crawl control keeps Google focused on the pages that count. Our <a href="/services/seo-geo/">SEO and GEO service</a> and <a href="/blog/local-seo-uk-guide/">local SEO guide</a> explain the approach.</p>
+
+<h2>Paid ads for Marseille property firms</h2>
+<p>Google Ads captures people actively searching for valuations, agencies or specific property types. Campaigns should target tight geographic areas, use strong negative keywords to filter out irrelevant searches, and send clicks to dedicated valuation or development landing pages rather than the home page.</p>
+<p>Meta Ads suit new developments, open days and investor launches, where strong visuals and clear details can build interest before buyers search. Housing ads on Meta fall under special ad category rules that limit some targeting options, so campaigns must be planned with that in mind. Our <a href="/services/paid-media/">paid media service</a> covers Google, Meta, TikTok, YouTube and LinkedIn Ads, and our guide to <a href="/blog/meta-ads-cost-uk/">Meta Ads costs</a> explains how budgets work.</p>
+
+<h2>Marketing new developments in Marseille</h2>
+<p>Developers in regeneration areas and along the coast need to build demand months before completion. A dedicated development website or landing page, a register-interest form, staged ad campaigns and email follow-up keep buyers engaged from launch to handover. Our guide to <a href="/blog/property-developer-marketing-uk/">property developer marketing</a> covers launch planning in detail.</p>
+<p>International buyers often research in English, so an English section of the site can widen reach. We write that English content; French pages come from your team or a translator.</p>
+
+<h2>Real estate marketing costs</h2>
+<p>We publish our prices in pounds; euro quotes are available on request. Websites cost £1,000 to £2,000 for a small site and take 3 to 5 weeks. Marketing retainers are Launch at £350 a month, Growth at £750 and Scale at £1,500. Ad spend is paid separately to the ad platforms. Property portal subscriptions, CRM software and listing feed tools are also separate. See our <a href="/pricing/">pricing page</a> for full details.</p>
+
+<h2>How we work with Marseille property firms</h2>
+<ol>
+<li><strong>Audit.</strong> We review your website, search visibility, ads and lead handling.</li>
+<li><strong>Plan.</strong> We agree target audiences, neighbourhoods and channels.</li>
+<li><strong>Build.</strong> We improve or rebuild the website and set up tracking.</li>
+<li><strong>Grow.</strong> We run SEO and ad campaigns and test landing pages.</li>
+<li><strong>Report.</strong> Monthly reports show leads by source and next steps.</li>
+</ol>
+<p>France is one hour ahead of the UK, so our working days overlap for most of the day. You keep ownership of your website, ad accounts and analytics throughout, so your data stays with you.</p>
+
+<h2>Lead handling: where property marketing succeeds or fails</h2>
+<p>Even the best campaigns fail if enquiries are handled slowly. Sellers who request a valuation often contact several agencies at once, and the first to respond with a clear, professional reply has a real advantage. Buyers who enquire about a listing expect a quick answer about availability and viewings.</p>
+<p>We help property firms set up simple systems that make fast responses easier:</p>
+<ul>
+<li>Instant email confirmations so enquirers know their request arrived.</li>
+<li>Lead routing so each enquiry reaches the right branch or negotiator.</li>
+<li>Tracking that shows which channel, page and campaign produced each lead.</li>
+<li>Follow-up emails for buyers who registered interest but have not booked a viewing.</li>
+<li>Clear forms that ask only for the details needed at each stage.</li>
+</ul>
+<p>Tracking leads through to valuations and signed mandates is the only way to know which marketing truly pays. Monthly reports then show cost per lead and cost per instruction by channel, so budget moves to what works.</p>
+
+<h2>Common mistakes in property marketing</h2>
+<p>Across Europe, property firms tend to repeat the same errors. Many depend entirely on portals and have no plan to win sellers directly. Others run websites where listings load slowly, photos are poor and the valuation form is hidden. Ads often target the whole city when the agency only covers a few districts, wasting budget on enquiries it cannot serve. Some firms publish thin neighbourhood pages with the district name swapped in, which helps neither buyers nor search rankings. Fixing these basics usually delivers better results than adding a new channel, so we start with an honest audit of what you already have. Our guide to <a href="/blog/real-estate-marketing-dubai/">real estate marketing in Dubai</a> shows how the same principles apply in a very different market.</p>
+
+<h2>FAQs</h2>
+<h3>What does real estate marketing in Marseille include?</h3>
+<p>Real estate marketing in Marseille includes a property website, local SEO, paid ads and lead tracking. Together they bring buyer, seller and rental enquiries without relying only on portals.</p>
+<h3>Do you have an office in Marseille?</h3>
+<p>No, we do not have an office in Marseille or anywhere in France. Prism Works Studio is a UK-based studio that works remotely by video call and shared reporting.</p>
+<h3>Can you create marketing in French?</h3>
+<p>Yes, we build French pages and campaigns, but we write in English. French copy comes from your team or a translator, and we handle setup, design and testing.</p>
+<h3>How much does real estate marketing cost?</h3>
+<p>Our retainers cost £350, £750 or £1,500 a month, and small websites cost £1,000 to £2,000. Ad spend is paid separately, and euro quotes are available on request.</p>
+<h3>How long until SEO brings property leads?</h3>
+<p>SEO results typically take 3 to 6 months. Google Ads can bring leads within days while SEO builds up in the background.</p>
+<h3>Can Meta Ads target property buyers by age or postcode?</h3>
+<p>No, not fully, because housing ads fall under Meta's special ad category rules. These limit age, gender and detailed location targeting, so we plan creative and audiences within those limits.</p>
+`,
+  },
+  {
+    slug: 'school-marketing-manama',
+    seoTitle: 'School Marketing Manama: Admissions, SEO and Ads Guide',
+    title: 'School Marketing in Manama: How Private Schools Grow Admissions Online',
+    description: 'School marketing in Manama uses a clear website, SEO, Google Ads and Meta Ads to reach parents and grow admissions at private schools in Bahrain. See costs.',
+    date: '2026-12-06',
+    category: 'Sectors',
+    related: ['/sectors/education/', '/services/seo-geo/', '/pricing/'],
+    body: `
+<p>School marketing in Manama is the work of helping parents discover your school, understand what makes it right for their child and take the next step: a tour, an open day or an application. For private and international schools in Bahrain, that means a clear website, search engine optimisation, Google Ads and Meta Ads working together around the admissions calendar.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio. We work remotely, we do not have an office in Bahrain, and we run projects through video calls, shared documents and staging sites. This guide explains how schools and nurseries in Manama and across Bahrain can attract more of the right families.</p>
+
+<h2>Why school marketing in Manama needs care</h2>
+<p>Bahrain has a large private and international school sector serving local families and expatriate communities. Schools offer British, American, International Baccalaureate, Indian and other curricula, and parents often compare several options before applying. Many families arriving from abroad start their research before they even move, relying entirely on what they can find online.</p>
+<p>Choosing a school is one of the most important decisions a family makes. Parents want honest, detailed information about curriculum, fees, facilities, pastoral care and the admissions process. Marketing that feels pushy or vague damages trust. The best school marketing is helpful first and promotional second.</p>
+<p>There are also several decision makers. One parent may start the research, another may make the final call, and the child's view matters too. Your marketing needs to give each of them what they look for, from academic detail to the feel of everyday school life.</p>
+
+<h2>Your website is your digital prospectus</h2>
+<p>For most parents, the school website is their first real look inside. Our guide to <a href="/blog/school-website-design-uk/">school website design</a> covers the detail, and the same principles apply in Manama:</p>
+<ul>
+<li><strong>Admissions information up front.</strong> How to apply, key dates, age ranges and what happens after an application.</li>
+<li><strong>Clear curriculum pages.</strong> What the curriculum is, how it is taught and which qualifications pupils work towards.</li>
+<li><strong>Fees and policies.</strong> Fee information or a clear route to request it, plus the policies parents expect to read.</li>
+<li><strong>Real school life.</strong> Your own photos of classrooms, sport, arts and events, with permission from families where needed.</li>
+<li><strong>Easy booking.</strong> A simple form to book a tour or open day, with confirmation emails and reminders.</li>
+</ul>
+<p>Our <a href="/blog/web-design-bahrain/">web design in Bahrain</a> guide explains how we run builds remotely. A small website costs £1,000 to £2,000 and takes 3 to 5 weeks. Prism writes in English; Arabic or other language versions come from your team or a translator, and we build them into the site.</p>
+
+<h2>SEO that answers parents' questions</h2>
+<p>Parents search for things like British schools in Manama, IB schools in Bahrain, nurseries near a particular area or school fees in Bahrain. Our <a href="/blog/seo-agency-bahrain/">SEO agency Bahrain</a> guide explains the wider market. For schools, effective SEO includes:</p>
+<ul>
+<li>Pages for each curriculum, phase and key programme, written clearly for parents.</li>
+<li>A complete Google Business Profile with accurate opening hours, photos and the right category.</li>
+<li>Guides on moving to Bahrain with children, starting school mid-year or choosing between curricula, kept general and factual.</li>
+<li>Strong technical foundations: fast mobile pages, clean structure and accessible design.</li>
+<li>Regular news and event updates that show an active, thriving school.</li>
+</ul>
+<p>SEO typically takes 3 to 6 months to show meaningful movement, so start well before your main admissions window. Our <a href="/services/seo-geo/">SEO and GEO service</a> also helps your information appear accurately in AI answers that parents increasingly use for research.</p>
+
+<h2>Paid ads around the admissions calendar</h2>
+<p>Paid advertising works best when it supports key moments: open days, application deadlines and the months when families relocate. Our <a href="/blog/google-ads-agency-bahrain/">Google Ads agency Bahrain</a> guide covers search campaigns in detail. For schools, Google Ads captures parents actively searching, while Meta Ads reach families who may not yet be searching but fit your audience.</p>
+<p>Our <a href="/blog/meta-ads-agency-bahrain/">Meta Ads agency Bahrain</a> guide explains how to build those campaigns. Keep advertising honest and respectful: avoid targeting children, follow platform rules for education advertising and focus on helpful messages such as open day invitations. Ad spend is paid separately from our fees, and BHD budgets are quoted on request.</p>
+
+<h2>Matching channels to the admissions journey</h2>
+<p>Parents move through stages, from early research to visiting and applying. This table shows how each channel supports that journey.</p>
+<table>
+<thead><tr><th>Stage</th><th>What parents need</th><th>Best channels</th></tr></thead>
+<tbody>
+<tr><td>Early research</td><td>Curriculum, location and general information</td><td>SEO, helpful guides, Google Business Profile</td></tr>
+<tr><td>Shortlisting</td><td>Comparisons, fees, facilities and school life</td><td>Website, Meta Ads, retargeting</td></tr>
+<tr><td>Visiting</td><td>Easy tour and open day booking</td><td>Google Ads, email reminders</td></tr>
+<tr><td>Applying</td><td>A clear, simple admissions process</td><td>Website forms, admissions team follow-up</td></tr>
+<tr><td>Enrolled</td><td>Reassurance and community</td><td>Newsletters, parent communications</td></tr>
+</tbody>
+</table>
+
+<h2>Content that builds trust</h2>
+<p>Schools have rich stories to tell, but they must be told carefully. Share real events, achievements your school is happy to publish and day-to-day life, always with appropriate permissions for any images of pupils. Avoid unverifiable claims and keep any regulatory or inspection references accurate and up to date, pointing parents to official sources where relevant.</p>
+<p>Helpful content also attracts families from abroad. Articles explaining how the admissions process works, what documents are needed and how to settle a child into a new school answer real questions. Our <a href="/blog/school-marketing-uk/">school marketing UK</a> guide has more ideas that translate well to Bahrain.</p>
+
+<h2>Open days, tours and follow-up</h2>
+<p>Open days and tours are where most admissions decisions are really made, so your digital marketing should lead smoothly into them. Create a dedicated page for each open day with the date, time, what families will see and a short registration form. Send an automatic confirmation, a reminder the day before and a thank-you message afterwards with clear next steps for applying.</p>
+<p>Follow-up is often where schools lose families. A parent who visited but did not apply may simply need a little more information, such as fee details, transport options or a chance to speak with the admissions team. A short, friendly email sequence answers those questions without pressure. Retargeting adverts on Meta and Google can also remind visiting families of upcoming deadlines.</p>
+<p>Relocating families need extra care. Many cannot attend in person, so offer virtual tours using your own photos, a video call with the admissions team and clear guidance on documents needed from abroad.</p>
+
+<h2>Measuring admissions marketing</h2>
+<p>The goal is enquiries, tours and applications, not just website traffic. We track tour bookings, open day registrations, enquiry forms and calls, and tag each by channel. Monthly reports show how many families each channel brought, what it cost for paid campaigns and which pages parents read before enquiring.</p>
+<p>If your admissions team records which enquiries became enrolments, we can show which channels bring families who actually join. That helps you plan budgets around the admissions cycle rather than spending evenly all year.</p>
+
+<h2>Common mistakes schools make</h2>
+<ul>
+<li>Hiding admissions and fee information behind several clicks.</li>
+<li>Using stock photos instead of real images of the school.</li>
+<li>Starting advertising only weeks before the deadline.</li>
+<li>Slow, outdated websites that do not work well on phones.</li>
+<li>Generic messaging that could describe any school in Bahrain.</li>
+</ul>
+<p>Schools elsewhere in the Gulf face similar challenges; our guide to <a href="/blog/school-marketing-dubai/">school marketing in Dubai</a> shows how a busier market approaches admissions.</p>
+
+<h2>Costs and how we work</h2>
+<p>Our monthly retainers are Launch at £350, Growth at £750 and Scale at £1,500, with ad spend paid separately. A small website costs £1,000 to £2,000. You can see the full detail on our <a href="/pricing/">pricing page</a> and read more about our <a href="/sectors/education/">education marketing</a> work. We quote in pounds, with BHD equivalents on request.</p>
+
+<h2>FAQs</h2>
+<h3>What is school marketing in Manama?</h3>
+<p>School marketing in Manama is the use of websites, SEO and advertising to help private and international schools in Bahrain reach parents and grow admissions. It focuses on giving families clear, honest information and making it easy to book a visit or apply.</p>
+<h3>When should a school start marketing for admissions?</h3>
+<p>A school should start marketing at least 3 to 6 months before its main admissions window. SEO needs time to build, and paid campaigns work best when they support open days that parents already know about.</p>
+<h3>Do you have an office in Bahrain?</h3>
+<p>No, Prism Works Studio is UK-based and works remotely with no office in Bahrain. We run projects through video calls, shared documents and staging sites, with hours that overlap with Manama.</p>
+<h3>How much does school marketing cost?</h3>
+<p>Our retainers start at £350 a month, with Growth at £750 and Scale at £1,500, plus ad spend paid separately. A small school website costs £1,000 to £2,000, and BHD quotes are available on request.</p>
+<h3>Can you build a bilingual school website?</h3>
+<p>Yes, we can build a bilingual school website if your team or a translator supplies the second-language copy. Prism writes in English and handles the design, right-to-left layouts and technical set-up.</p>
+<h3>Is it safe to advertise schools on social media?</h3>
+<p>Yes, it is safe when campaigns target parents rather than children and follow each platform's rules. Use respectful messages, real images with permission and helpful offers such as open day invitations.</p>
+`,
+  },
+  {
+    slug: 'seo-agency-barnstaple',
+    seoTitle: 'SEO Agency Barnstaple: Local SEO for North Devon Firms',
+    title: 'SEO Agency in Barnstaple: Getting North Devon Businesses Found',
+    description: 'An SEO agency in Barnstaple helps North Devon firms rank in Google Maps and search, from trades to holiday lets. See what SEO covers, costs and timelines.',
+    date: '2026-12-06',
+    category: 'SEO',
+    related: ['/services/seo-geo/', '/sectors/hospitality/', '/pricing/'],
+    body: `
+<p>An SEO agency in Barnstaple helps North Devon businesses appear when people search for what they sell, in both the Google map results and the normal listings below them. For most local firms that means fixing the website's foundations, building out useful service and area pages, and strengthening the Google Business Profile and reviews.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We do not have an office in Barnstaple, but we run SEO for businesses across the UK through video calls, shared reports and clear monthly plans. This guide explains how SEO works for a North Devon business, what it costs and how to judge whether it is working.</p>
+
+<h2>Why SEO in Barnstaple is different</h2>
+<p>Barnstaple is the largest town in North Devon, with a historic Pannier Market, a busy retail centre and a role as the service hub for a wide rural area. Within a short drive you have Bideford, Braunton, Ilfracombe, South Molton and the surf beaches around Croyde, Saunton and Woolacombe.</p>
+<p>That creates two very different types of search. The first is local residents looking for trades, professional services, healthcare, shops and restaurants. The second is visitors planning trips to the coast and Exmoor, who search for places to stay, things to do and where to eat, often weeks before they arrive.</p>
+<p>A good SEO plan in Barnstaple picks its battles. A roofer does not need to rank across Devon; it needs to win the map results in the towns and villages it covers. A holiday park or surf school, on the other hand, competes with national booking sites and needs content that answers planning questions well.</p>
+
+<h2>What an SEO agency in Barnstaple should do</h2>
+<p>SEO is not one task but a set of connected jobs. For a typical North Devon business, the work falls into five areas.</p>
+<table>
+<thead><tr><th>Area</th><th>What it covers</th><th>Why it matters locally</th></tr></thead>
+<tbody>
+<tr><td>Technical SEO</td><td>Speed, mobile layout, crawlability, indexing and site structure</td><td>Slow or broken sites lose visitors on weak rural signal</td></tr>
+<tr><td>On-page SEO</td><td>Titles, headings, service pages and internal links</td><td>Tells Google exactly what you do and where</td></tr>
+<tr><td>Google Business Profile</td><td>Categories, services, photos, posts and opening hours</td><td>Drives map results for searches near Barnstaple</td></tr>
+<tr><td>Reviews and citations</td><td>Consistent business details and a steady flow of genuine reviews</td><td>Builds trust with both Google and customers</td></tr>
+<tr><td>Content and links</td><td>Guides, FAQs and local mentions from relevant websites</td><td>Earns visibility for planning and comparison searches</td></tr>
+</tbody>
+</table>
+<p>Our <a href="/blog/technical-seo-audit-checklist/">technical SEO audit checklist</a> shows the checks we run first, because content and links only work well on a sound site.</p>
+
+<h2>Local SEO: winning the map results</h2>
+<p>For trades and local services, the map pack is often where enquiries come from. Google ranks those results on relevance, distance and prominence. You cannot change where your premises are, but you can control the rest.</p>
+<ul>
+<li>Choose the most accurate primary category and add relevant secondary ones.</li>
+<li>List every service you offer, with short, plain descriptions.</li>
+<li>Keep your name, address and phone number identical everywhere they appear online.</li>
+<li>Add real photos of your work, team vehicles or premises, updated regularly.</li>
+<li>Ask happy customers for reviews and reply to every review, good or bad.</li>
+<li>Link your profile to a page on your site that matches the main service.</li>
+</ul>
+<p>If you are a service-area business working from home, you can hide your address and set the towns you cover instead, such as Barnstaple, Bideford and Braunton. Our <a href="/blog/local-seo-uk-guide/">local SEO guide</a> covers this in more depth.</p>
+
+<h2>SEO for tourism and hospitality in North Devon</h2>
+<p>Visitor businesses face strong competition from booking platforms and travel publishers. The way through is usually to own the specific, helpful searches those big sites cover thinly: dog-friendly stays near a particular beach, accessible walks on the Tarka Trail, wet-weather activities for families, or where to eat after a day at Saunton.</p>
+<p>Good guide content, honest and written from real knowledge, can rank for these searches and link to your booking pages. It is also the kind of content AI tools are more likely to cite when people ask for recommendations. Our <a href="/services/seo-geo/">SEO and GEO service</a> covers both traditional rankings and visibility in AI answers, and our <a href="/sectors/hospitality/">hospitality marketing</a> page explains how we support hotels, holiday lets and attractions.</p>
+<p>Seasonality matters too. Planning searches for summer start early in the year, so content should be published and indexed well before the season begins.</p>
+
+<h2>How much does an SEO agency in Barnstaple cost?</h2>
+<p>We price SEO the same way for every UK client, through monthly retainers.</p>
+<table>
+<thead><tr><th>Retainer</th><th>Monthly fee</th><th>Typical fit</th></tr></thead>
+<tbody>
+<tr><td>Launch</td><td>£350</td><td>Single-location trades and small service firms</td></tr>
+<tr><td>Growth</td><td>£750</td><td>Firms covering several towns or with busier markets</td></tr>
+<tr><td>Scale</td><td>£1,500</td><td>Multi-site businesses, e-commerce or high-competition sectors</td></tr>
+</tbody>
+</table>
+<p>If your website needs rebuilding before SEO can work, a small business site costs £1,000 to £2,000. You can see everything on our <a href="/pricing/">pricing page</a>, and our guide to <a href="/blog/how-much-does-seo-cost-uk/">how much SEO costs in the UK</a> explains what affects price across the market.</p>
+
+<h2>How long does SEO take?</h2>
+<p>SEO results typically show within 3 to 6 months. Quick wins, such as fixing a Google Business Profile or a broken page title, can help sooner. Competitive searches, or a brand-new website with no history, take longer.</p>
+<p>The timeline also depends on how much you can contribute. Businesses that send photos, answer questions about their services and ask customers for reviews tend to see progress faster, because SEO relies on real information that only you have.</p>
+
+<h2>Our process for Barnstaple SEO clients</h2>
+<ol>
+<li><strong>Audit:</strong> we review your website, Google Business Profile, competitors and current rankings.</li>
+<li><strong>Plan:</strong> we agree priorities for the first three months, focused on the searches most likely to bring enquiries.</li>
+<li><strong>Fix foundations:</strong> technical issues, titles, page structure and tracking.</li>
+<li><strong>Build:</strong> new or improved service pages, area content and helpful guides.</li>
+<li><strong>Grow:</strong> reviews, citations and relevant local links.</li>
+<li><strong>Report:</strong> a monthly summary of what we did, what changed and what comes next.</li>
+</ol>
+<p>We measure success by enquiries, calls and bookings, not just rankings. That means setting up analytics and conversion tracking properly at the start.</p>
+
+<h2>Red flags when hiring an SEO agency</h2>
+<p>Whoever you choose, be cautious of promises that sound too good. No honest agency can guarantee the top spot on Google. Watch out for:</p>
+<ul>
+<li>Guaranteed rankings or results by a fixed date.</li>
+<li>Large numbers of cheap backlinks from unrelated websites.</li>
+<li>Dozens of near-identical town pages with only the place name changed.</li>
+<li>Long contracts with no clear deliverables or reports.</li>
+<li>Refusal to give you access to your own analytics or Google Business Profile.</li>
+</ul>
+<p>Our guide on <a href="/blog/seo-for-small-business-uk/">SEO for small businesses</a> has more advice on judging proposals and getting value from a small budget.</p>
+
+<h2>Combining SEO with paid ads</h2>
+<p>SEO builds lasting visibility, but it takes time. Some Barnstaple businesses run Google Ads alongside it to bring in enquiries while organic rankings grow, or to cover peak season. Our <a href="/services/paid-media/">paid media service</a> handles Google, Meta, TikTok, YouTube and LinkedIn campaigns, with ad spend paid separately. The data from ads can also show which searches convert best, which helps focus the SEO plan.</p>
+
+<h2>Measuring SEO progress in North Devon</h2>
+<p>It helps to agree early what success looks like. For a trade, that might be more calls from the map results in Barnstaple and Bideford. For a holiday let, it might be more direct booking enquiries outside the summer peak. We track the measures that tie back to those goals, including calls, form enquiries, bookings and the searches that bring people to the site, and we explain them in plain English each month.</p>
+
+<h2>Content ideas for Barnstaple businesses</h2>
+<p>Useful content gives Google and AI tools more reasons to show your business. A builder might publish a guide to planning permission basics in North Devon, pointing readers to the council and official guidance for the detail. An accountant might explain key tax dates for local sole traders. A cafe might share its seasonal menu and nearby walks. The best topics come from the questions customers already ask you on the phone or in person.</p>
+
+<h2>FAQs</h2>
+<h3>How much does an SEO agency in Barnstaple cost?</h3>
+<p>SEO with Prism Works Studio costs from £350 a month on our Launch retainer, with Growth at £750 and Scale at £1,500. The right level depends on how many areas you cover and how competitive your market is.</p>
+<h3>Do you have an office in Barnstaple?</h3>
+<p>No, we do not have an office in Barnstaple. We are a UK-based studio that works remotely and runs SEO through video calls, shared reports and monthly plans.</p>
+<h3>How long until SEO works for a North Devon business?</h3>
+<p>SEO results typically show within 3 to 6 months. Some fixes, such as improving a Google Business Profile, can help sooner, while competitive searches take longer.</p>
+<h3>Can you guarantee first place on Google?</h3>
+<p>No, no honest agency can guarantee rankings because Google controls the results. We focus on the work that makes strong rankings more likely and report clearly on progress.</p>
+<h3>Is local SEO worth it for a holiday let near Barnstaple?</h3>
+<p>Yes, it is usually worth it if you want more direct bookings. Helpful content about your area and a strong profile can win searches that booking platforms cover only briefly.</p>
+<h3>Do I need a new website before starting SEO?</h3>
+<p>Not always, since many sites can be improved rather than replaced. If the site is very slow, hard to edit or poorly structured, a rebuild costing £1,000 to £2,000 may be the better first step.</p>
+`,
+  },
+  {
+    slug: 'seo-agency-boise',
+    seoTitle: 'SEO Agency Boise: Rank Higher on Google and in AI',
+    title: 'SEO Agency in Boise: A Practical Guide to Growing Organic Search',
+    description: 'An SEO agency in Boise helps you rank on Google, in the map pack and in AI answers with technical fixes and useful content. See costs, timelines and process.',
+    date: '2026-12-06',
+    category: 'SEO',
+    related: ['/services/seo-geo/', '/sectors/saas/', '/pricing/'],
+    body: `
+<p>An SEO agency in Boise improves how often your business appears when people search on Google, in the map pack and in AI-generated answers. The work combines technical fixes, local SEO, strong service pages and helpful content, and most businesses see meaningful growth within three to six months.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We have no office in Boise or anywhere in the United States. We run SEO through your own Google accounts, shared monthly reports and video calls booked around Mountain Time. This guide explains what Boise businesses should expect from an SEO agency, how the work is planned, what it costs and how to judge whether it is working.</p>
+
+<h2>Why SEO matters in Boise</h2>
+<p>Boise is the capital of Idaho and the centre of the Treasure Valley, which also includes Meridian, Nampa, Eagle and Caldwell. The area has grown quickly, attracting new residents, technology firms, healthcare providers, construction companies and a lively food and outdoor scene along the Boise River.</p>
+<p>Growth brings competition. New businesses open, established firms expand into nearby towns and national brands move into the market. People who have recently moved to the area rely heavily on search to find everything from dentists and builders to software partners. If your business does not appear when they search, they will find someone who does. SEO is the most durable way to earn that visibility because, unlike paid ads, rankings keep working when you stop paying for each click.</p>
+
+<h2>What an SEO agency in Boise should do</h2>
+<p>SEO is a set of connected jobs. A capable agency should cover each area and explain the reasoning behind its priorities.</p>
+<ul>
+<li><strong>Technical SEO:</strong> indexing, site speed, mobile usability, structured data and clean site architecture.</li>
+<li><strong>Local SEO:</strong> Google Business Profile, accurate business details, reviews and genuine area pages.</li>
+<li><strong>On-page SEO:</strong> titles, headings, internal links and service pages matched to search intent.</li>
+<li><strong>Content:</strong> guides, comparisons and answers to the questions buyers really ask.</li>
+<li><strong>Off-page SEO:</strong> earning relevant mentions and links from local and industry sources.</li>
+<li><strong>AI search:</strong> pages structured so AI Overviews and assistants can understand and quote them.</li>
+</ul>
+<p>Our <a href="/services/seo-geo/">SEO and GEO service</a> covers each of these, weighted to your goals and the current state of your site.</p>
+
+<h2>Local SEO across the Treasure Valley</h2>
+<p>Many Boise businesses serve customers across several towns. The map pack shows results based on relevance, distance and prominence, so a business in downtown Boise may struggle to appear for searches in Nampa or Caldwell without the right signals. A strong Google Business Profile, consistent details across directories, steady reviews and useful pages for each genuine service area all help.</p>
+<p>Category choice is one of the most overlooked factors. Our guide to <a href="/blog/google-business-profile-categories/">Google Business Profile categories</a> explains how to choose them well. Area pages should add real value, such as local coverage details, typical projects and response times, rather than repeating the same text with a different town name.</p>
+<p>Home services firms, from roofers and HVAC companies to landscapers, often get the most from local SEO. Our guide to <a href="/blog/home-services-marketing-usa/">home services marketing in the USA</a> shows how local SEO fits with ads and reviews.</p>
+
+<h2>Technical SEO and site performance</h2>
+<p>Technical problems hold many sites back without anyone noticing. Typical issues include pages excluded from Google by mistake, slow mobile load times, duplicate content, broken links and missing redirects from an old site. A good audit identifies these, ranks them by impact and explains who needs to fix each one.</p>
+<p>If your website is slow or hard to update, a rebuild may be the better route. Our <a href="/services/website-ecommerce-development/">website and ecommerce development</a> team can rebuild with SEO in mind from day one. If you are planning a new site, our post on <a href="/blog/web-design-boise/">web design in Boise</a> explains what to look for.</p>
+
+<h2>SEO agency Boise: content that earns rankings</h2>
+<p>Content is where you show expertise. We plan topics around real search queries and the questions your sales team hears every week. A Boise builder might explain permit steps and project timelines. A software company might compare approaches to a problem its product solves. A healthcare practice might explain treatments in plain language, with compliance approval resting with the practice.</p>
+<p>Each piece should have a clear purpose and link to the relevant service page, so readers have an obvious next step. For technology and software firms, our <a href="/sectors/saas/">SaaS sector page</a> explains how we plan content for longer buying cycles.</p>
+
+<h2>Visibility in AI answers</h2>
+<p>AI Overviews and chat assistants increasingly answer questions directly. To be cited, your pages need short, direct answers near the top of each section, clear headings, accurate facts and structured data that explains who you are. These habits also help traditional rankings, so the work supports both.</p>
+<p>Our guide to <a href="/blog/ai-overviews-seo-uk/">AI Overviews and SEO</a> covers the practical steps. We track where your brand appears in AI answers alongside normal rankings so you can see progress in both.</p>
+
+<h2>SEO costs and plans</h2>
+<p>We price SEO in pounds sterling on monthly retainers. Prices in US dollars are quoted on request. Ad spend, if you also run paid campaigns, is paid separately. See our <a href="/pricing/">pricing page</a> for full details.</p>
+<table>
+<thead><tr><th>Plan</th><th>Monthly fee</th><th>Best for</th><th>Typical focus</th></tr></thead>
+<tbody>
+<tr><td>Launch</td><td>£350</td><td>Small local businesses</td><td>Google Business Profile, priority fixes, key service pages</td></tr>
+<tr><td>Growth</td><td>£750</td><td>Growing firms across the Treasure Valley</td><td>Technical work, monthly content, local and regional terms</td></tr>
+<tr><td>Scale</td><td>£1,500</td><td>Multi-location or national businesses</td><td>Larger content plans, digital PR, AI search visibility</td></tr>
+</tbody>
+</table>
+<p>If you are comparing providers, our guide to choosing an <a href="/blog/seo-company-for-small-business-usa/">SEO company for a small business in the USA</a> lists the questions to ask.</p>
+
+<h2>How long SEO takes and how to measure it</h2>
+<p>Most businesses see early movement, such as better indexing and rankings for longer phrases, in the first two months. Clear growth in enquiries typically takes three to six months. Competitive terms and new websites can take longer.</p>
+<p>We measure progress with data from your own Google Search Console and Google Analytics: impressions, clicks, rankings for priority terms, map pack visibility and, most importantly, enquiries and sales from organic search. Each month you get a short report showing what we did, what changed and what we plan next.</p>
+
+<h2>Off-page SEO and earning links</h2>
+<p>Links and mentions from other trusted websites still help Google judge which businesses deserve to rank. For a Boise business, the most useful links usually come from genuine relationships: local business associations, suppliers and partners, industry directories that people actually use, community events you support and local news coverage of real stories.</p>
+<p>We avoid paid link schemes and bulk directory submissions, which can do more harm than good. Instead, we look for content worth citing, such as clear guides, useful local resources or helpful data from your own work, and we reach out where there is a real reason for another site to link to you. This is slower than buying links, but the results last and carry no risk of penalties.</p>
+
+<h2>Common SEO mistakes we see</h2>
+<p>Several patterns come up often when we review Treasure Valley websites. Service pages are combined into one long page, so none of them ranks well. Location pages copy the same text with a different town name. Old URLs are deleted during a redesign without redirects, losing years of rankings overnight. Google Business Profiles have the wrong primary category or out-of-date hours. Fixing these issues is often the quickest win in the first month.</p>
+
+<h2>Working with a remote SEO agency</h2>
+<p>Because we work remotely, transparency is built in. You own every account, we work with access you can remove at any time and most updates come in writing. Calls are booked around Mountain Time. For a look at how a similar plan works elsewhere in the region, read our guide to <a href="/blog/seo-agency-spokane/">SEO in Spokane</a>.</p>
+
+<h2>FAQs</h2>
+<h3>What does an SEO agency in Boise do?</h3>
+<p>An SEO agency in Boise helps your business rank higher on Google, in the map pack and in AI answers. The work covers technical fixes, local SEO, service pages, content and earning relevant links.</p>
+<h3>How much does SEO cost in Boise?</h3>
+<p>Our SEO retainers cost £350, £750 or £1,500 a month depending on scope. US dollar pricing is quoted on request, and ad spend is paid separately.</p>
+<h3>How long does SEO take to work?</h3>
+<p>SEO typically takes three to six months to deliver meaningful growth. Early gains, such as better indexing and long-tail rankings, often appear in the first two months.</p>
+<h3>Do you have an office in Boise?</h3>
+<p>No, we do not have an office in Boise or the USA. Prism Works Studio is UK-based and works remotely, with calls booked around Mountain Time.</p>
+<h3>Can you help us rank in Meridian and Nampa?</h3>
+<p>Yes, we can target nearby towns where you genuinely serve customers. We use accurate business details, reviews and useful area pages rather than thin copies.</p>
+<h3>Is SEO better than Google Ads for a Boise business?</h3>
+<p>Neither is always better; they do different jobs. Ads bring quick leads while SEO builds lasting visibility, so many businesses use both.</p>
+`,
+  },
+  {
+    slug: 'seo-agency-fargo',
+    seoTitle: 'SEO Agency Fargo: Local and Organic Search Growth',
+    title: 'SEO Agency in Fargo: How to Win More Customers From Search',
+    description: 'An SEO agency in Fargo improves your rankings on Google and in AI answers with technical fixes, local SEO and useful content. See costs, timelines and process.',
+    date: '2026-12-06',
+    category: 'SEO',
+    related: ['/services/seo-geo/', '/sectors/b2b/', '/pricing/'],
+    body: `
+<p>An SEO agency in Fargo helps your business appear when people in the Red River Valley search for what you sell, on Google, in the map pack and in AI-generated answers. The work combines technical fixes, local SEO and content that answers real customer questions, and it usually shows clear movement within three to six months.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We have no office in Fargo or anywhere in the United States. We run SEO projects through shared reports, your own Google accounts and video calls booked around Central Time. This guide explains what Fargo businesses should expect from an SEO agency, how the work is structured, what it costs and how to judge progress.</p>
+
+<h2>Why search matters for Fargo businesses</h2>
+<p>Fargo is the largest city in North Dakota and sits on the Red River, facing Moorhead, Minnesota, across the state line. Together with West Fargo and the surrounding towns, it forms a metro area that serves a wide rural region for healthcare, education, retail, agriculture technology and professional services. North Dakota State University adds a steady flow of students and young professionals.</p>
+<p>That mix creates a search landscape with two layers. Local customers search for services near them, often on a phone. Regional and national buyers search for suppliers, software and specialist firms without caring where they are based. A good Fargo SEO plan covers both, and it also accounts for the fact that many searches cross the state line, so a business in Fargo may also want to rank for Moorhead and West Fargo terms.</p>
+
+<h2>What an SEO agency in Fargo should do</h2>
+<p>SEO is not a single task. It is a set of connected jobs that make your site easier to find, easier to understand and more useful than the alternatives. A capable agency should handle each of these areas and explain the reason behind every change.</p>
+<ul>
+<li><strong>Technical SEO:</strong> crawlability, indexing, site speed, mobile layout, structured data and clean redirects.</li>
+<li><strong>Local SEO:</strong> Google Business Profile, consistent business details, reviews and location pages.</li>
+<li><strong>On-page SEO:</strong> titles, headings, internal links and service pages built around how people search.</li>
+<li><strong>Content:</strong> guides and answers that match buyer questions at each stage.</li>
+<li><strong>Off-page SEO:</strong> earning genuine mentions and links from relevant local and industry sources.</li>
+<li><strong>AI search visibility:</strong> clear, well-structured pages that AI Overviews and chat assistants can quote.</li>
+</ul>
+<p>Our <a href="/services/seo-geo/">SEO and GEO service</a> covers all of these, with the mix adjusted to your goals and the strength of your current site.</p>
+
+<h2>Local SEO in Fargo and the Red River Valley</h2>
+<p>For service businesses, the map pack is often where the first click happens. Your Google Business Profile needs the right primary category, accurate hours, real photos, a clear service list and a steady flow of reviews. Choosing categories carefully matters more than many owners realise, and our guide to <a href="/blog/google-business-profile-categories/">Google Business Profile categories</a> explains how to pick them.</p>
+<p>Beyond the profile, your website should have a clear page for each core service and, where it is genuinely useful, a page for each area you serve. A plumber covering Fargo, West Fargo and Moorhead might have one strong service page per trade plus area pages that explain response times and coverage. Thin pages that only swap the city name tend to hurt rather than help.</p>
+<p>If you are deciding whether to focus locally or nationally, our article on <a href="/blog/local-seo-vs-national-seo/">local SEO versus national SEO</a> sets out the trade-offs. Many Fargo firms need a blend: local terms for walk-in or call-out work and national terms for products or specialist services.</p>
+
+<h2>Technical SEO and site health</h2>
+<p>Technical problems quietly cap your rankings. Common issues we find include pages blocked from indexing by mistake, slow mobile load times, duplicate pages created by filters or tags, broken internal links and missing structured data. Fixing these rarely makes headlines, but it often unlocks progress that content alone cannot.</p>
+<p>A technical audit should produce a short, prioritised list, not a hundred-page export. Each item should state what is wrong, why it matters and who will fix it. If your site needs deeper changes, such as a new template or a rebuild, our <a href="/services/website-ecommerce-development/">website and ecommerce development</a> team can handle that alongside the SEO work.</p>
+
+<h2>Content that wins Fargo searches</h2>
+<p>Strong content starts with the questions your customers already ask. For a Fargo accountant, that might be how farm income is handled, or what changes when a business grows past a certain size. For a home services firm, it could be how winter affects roofing, heating or plumbing work. Answering these clearly, with real detail, builds both rankings and trust.</p>
+<p>We plan content around search intent: guides for people researching, comparison pages for those weighing options and service pages for those ready to buy. If you run a trades business, our guide to <a href="/blog/home-services-marketing-usa/">home services marketing in the USA</a> shows how these pieces fit together.</p>
+
+<h2>SEO for Fargo: AI search and answer engines</h2>
+<p>More searches now end with an AI summary rather than a list of links. To appear in those answers, your pages need direct, factual statements near the top, clear headings and questions answered in a sentence or two before any detail. Structured data and a clean site help assistants understand who you are and what you do.</p>
+<p>This is often called generative engine optimisation, and it builds on good SEO rather than replacing it. Our guide to <a href="/blog/ai-overviews-seo-uk/">AI Overviews and SEO</a> explains how to make pages easier for these systems to cite.</p>
+
+<h2>Typical SEO plans and costs</h2>
+<p>We price SEO in pounds sterling on monthly retainers. Prices in US dollars are quoted on request. Ad spend, if you also run paid campaigns, is paid separately. Full details are on our <a href="/pricing/">pricing page</a>.</p>
+<table>
+<thead><tr><th>Plan</th><th>Monthly fee</th><th>Best for</th><th>Typical focus</th></tr></thead>
+<tbody>
+<tr><td>Launch</td><td>£350</td><td>Small local firms</td><td>Google Business Profile, core fixes, a few key pages</td></tr>
+<tr><td>Growth</td><td>£750</td><td>Growing service businesses</td><td>Technical work, content each month, local and regional terms</td></tr>
+<tr><td>Scale</td><td>£1,500</td><td>Multi-location or national sellers</td><td>Larger content plans, digital PR, AI search visibility</td></tr>
+</tbody>
+</table>
+<p>If you are comparing options, our article on choosing an <a href="/blog/seo-company-for-small-business-usa/">SEO company for a small business in the USA</a> covers the questions to ask any provider.</p>
+
+<h2>How long SEO takes in Fargo</h2>
+<p>Most businesses see early signs, such as more pages indexed and better positions for long-tail terms, within the first two months. Meaningful growth in enquiries typically takes three to six months. Competitive national terms can take longer, while quick technical fixes on an established site can show results sooner.</p>
+<p>The timeline depends on your starting point, your competitors and how quickly changes go live. We share a simple monthly report so you can see what was done, what moved and what comes next.</p>
+
+<h2>Working with a remote SEO agency</h2>
+<p>Because we work remotely, everything runs through tools you can access. We work inside your Google Search Console, Google Analytics and Google Business Profile, and you keep ownership of every account. Calls are booked at times that suit Central Time, and most updates happen in writing so you have a clear record.</p>
+<p>Some Fargo firms also run paid search alongside SEO. If that is you, our guide to working with a <a href="/blog/remote-ppc-agency-for-us-businesses/">remote PPC agency for US businesses</a> explains how we keep both channels aligned. You can also see how a similar plan works in another northern city in our post on <a href="/blog/seo-agency-omaha/">SEO in Omaha</a>.</p>
+
+<h2>Choosing the right SEO partner</h2>
+<p>Look for an agency that explains its work in plain language, gives you access to every account and sets realistic expectations. Be wary of guaranteed rankings, very cheap link packages or reports full of vanity metrics. Good SEO is steady and transparent: you should always know what is being done and why.</p>
+<p>When you are ready to talk, share your website, your main services and the areas you want to reach. We will review where you stand and suggest a plan that fits your budget.</p>
+
+<h2>FAQs</h2>
+<h3>What does an SEO agency in Fargo do?</h3>
+<p>An SEO agency in Fargo improves how often your business appears in Google search, the map pack and AI answers. That covers technical fixes, Google Business Profile work, service pages, helpful content and earning relevant links.</p>
+<h3>How much does SEO cost for a Fargo business?</h3>
+<p>Our SEO retainers cost £350, £750 or £1,500 a month depending on scope. US dollar pricing is quoted on request, and any ad spend is paid separately.</p>
+<h3>How long does it take to see SEO results?</h3>
+<p>Most businesses see meaningful results in three to six months. Early improvements, such as better indexing and long-tail rankings, often appear sooner.</p>
+<h3>Do you have an office in Fargo?</h3>
+<p>No, we do not have an office in Fargo or the USA. Prism Works Studio is UK-based and works remotely, with calls booked around Central Time.</p>
+<h3>Can you help us rank in Moorhead and West Fargo too?</h3>
+<p>Yes, we can target nearby areas where you genuinely serve customers. We do this with useful area pages, accurate business details and content that reflects real coverage.</p>
+<h3>Does SEO help with AI search tools?</h3>
+<p>Yes, good SEO is the foundation for visibility in AI answers. Clear headings, direct answers and structured data make your pages easier for assistants to understand and cite.</p>
+`,
+  },
+  {
+    slug: 'seo-agency-limerick',
+    seoTitle: 'SEO Agency Limerick: Rank Higher in Ireland and Beyond',
+    title: 'SEO Agency in Limerick: Practical SEO for Mid-West Irish Businesses',
+    description: 'An SEO agency for Limerick firms: technical fixes, content and local SEO to win more search traffic in Ireland and beyond. See costs, timelines and how we work.',
+    date: '2026-12-06',
+    category: 'SEO',
+    related: ['/services/seo-geo/', '/sectors/b2b/', '/pricing/'],
+    body: `
+<p>An SEO agency in Limerick helps local businesses appear higher in Google for the searches their customers actually make, from "solicitor Limerick" to national product and service queries. Good SEO combines a technically healthy website, genuinely useful content, strong local signals and credible links.</p>
+<p>Prism Works Studio is a UK-based SEO and digital marketing studio that works remotely. We do not have an office in Limerick or anywhere in Ireland. We work with Irish businesses by video call and shared reporting, and because Ireland and the UK share a time zone, our working hours line up exactly. This guide explains what SEO involves for a Limerick business, what it costs and how to judge an agency.</p>
+
+<h2>Why SEO matters for Limerick businesses</h2>
+<p>Limerick is the main city of the Mid-West region, with a university, a technological university, a growing technology and life sciences base, a large manufacturing sector and Shannon Airport close by. Its business community ranges from global employers to family-run shops, trades, hospitality venues and professional firms.</p>
+<p>That variety means search competition looks very different from one firm to the next. A plumber competes with a handful of local rivals in the map results. A software company competes with firms across Europe for national and international keywords. A hotel competes with booking platforms. A good SEO plan starts by working out which searches matter for your business and who you are really up against.</p>
+
+<h2>What an SEO agency in Limerick should do</h2>
+<p>A sound SEO programme has four parts, and none of them works well on its own:</p>
+<ul>
+<li><strong>Technical SEO.</strong> Making sure Google can crawl and index your site, pages load quickly and there are no broken links, duplicate pages or redirect chains. Our <a href="/blog/technical-seo-audit-checklist/">technical SEO audit checklist</a> shows what we look at.</li>
+<li><strong>Keyword research and content.</strong> Finding the searches your customers use and creating pages that answer them better than competitors. See our <a href="/blog/keyword-research-guide-uk/">keyword research guide</a>.</li>
+<li><strong>Local SEO.</strong> Optimising your Google Business Profile, building consistent business details across directories and earning reviews. Our <a href="/blog/local-seo-uk-guide/">local SEO guide</a> covers the essentials.</li>
+<li><strong>Authority and links.</strong> Earning mentions and links from relevant, trusted websites through content and outreach, not paid link schemes.</li>
+</ul>
+<p>We also prepare sites for AI search tools, which increasingly summarise answers rather than listing links. Clear, answer-first content and accurate structured data help your business get cited. Our <a href="/services/seo-geo/">SEO and GEO service</a> explains this in more detail.</p>
+
+<h2>SEO costs for Limerick businesses</h2>
+<p>We publish our retainer prices so you can compare them easily. All prices are in pounds; if you prefer a quote in euros, we provide one on request.</p>
+<table>
+<thead><tr><th>Plan</th><th>Monthly price</th><th>Best for</th><th>Typical focus</th></tr></thead>
+<tbody>
+<tr><td>Launch</td><td>£350</td><td>Local service firms and small businesses</td><td>Technical fixes, Google Business Profile, core pages</td></tr>
+<tr><td>Growth</td><td>£750</td><td>Established firms targeting the Mid-West and national searches</td><td>Content plan, on-page work, local and national keywords</td></tr>
+<tr><td>Scale</td><td>£1,500</td><td>Ecommerce, B2B and multi-location businesses</td><td>Larger content programmes, digital PR, technical depth</td></tr>
+</tbody>
+</table>
+<p>SEO results typically take 3 to 6 months to show, depending on your starting point and how competitive your searches are. Full details are on our <a href="/pricing/">pricing page</a>, and our guide to <a href="/blog/how-much-does-seo-cost-uk/">how much SEO costs</a> explains what affects the budget.</p>
+
+<h2>Local SEO in Limerick</h2>
+<p>For businesses that serve customers in person, the map results are often the most valuable spot on the page. Google decides who appears there based on relevance, distance and prominence. You cannot change distance, but you can improve the other two.</p>
+<p>Start with a complete Google Business Profile: the right primary category, accurate opening hours, real photos, services listed in full and regular updates. Then make sure your business name, address and phone number match exactly across your website and the main Irish and international directories. Reviews matter too, so ask happy customers to leave one and reply to every review, positive or negative. Our guide to <a href="/blog/google-business-profile-uk/">Google Business Profile</a> walks through each setting.</p>
+<p>If you serve several towns across Clare, Tipperary and Limerick county, create a useful page for each area you genuinely cover, with real detail rather than copied text with the town name swapped in.</p>
+
+<h2>SEO for Limerick B2B, tech and manufacturing firms</h2>
+<p>Many Limerick companies sell to other businesses rather than consumers. Their buyers research carefully, often over weeks, and search with specific technical terms. SEO for these firms focuses on detailed service and product pages, case-style explainers without invented results, comparison content and answers to the questions procurement teams ask.</p>
+<p>These firms often target customers across Ireland, the UK and Europe, so the site structure needs to handle different markets cleanly. If you run separate pages for different countries or languages, each needs its own URL and correct language tags. We write in English; content in other languages comes from your team or a translator. Our <a href="/sectors/b2b/">B2B sector page</a> covers lead generation for these businesses in more depth.</p>
+
+<h2>How we work with Limerick clients remotely</h2>
+<p>A remote SEO relationship works well when communication is regular and reporting is clear. Our process looks like this:</p>
+<ol>
+<li><strong>Audit.</strong> We review your site, search data, competitors and Google Business Profile.</li>
+<li><strong>Plan.</strong> We agree priorities and a 3 to 6 month roadmap tied to your goals.</li>
+<li><strong>Delivery.</strong> We fix technical issues, improve key pages and publish new content each month.</li>
+<li><strong>Reporting.</strong> You get a clear monthly report showing rankings, traffic and enquiries, plus what we did and what comes next.</li>
+<li><strong>Review.</strong> We meet by video to adjust the plan as data comes in.</li>
+</ol>
+<p>Because Ireland and the UK share a time zone, calls and replies happen within normal working hours. You get access to your own Google Search Console and analytics data throughout, so nothing is hidden behind an agency login.</p>
+
+<h2>How to choose an SEO agency in Limerick</h2>
+<p>Whether you hire a local firm or work remotely, ask these questions before signing:</p>
+<ul>
+<li>What exactly will you do each month, and how will I see it?</li>
+<li>Will I own all content, accounts and data if we stop working together?</li>
+<li>How do you build links, and do you ever buy them?</li>
+<li>Who will work on my account day to day?</li>
+<li>How long is the minimum contract?</li>
+<li>How will you measure success beyond rankings?</li>
+</ul>
+<p>Be wary of anyone who promises a guaranteed first position or instant results. No agency controls Google, and honest providers explain the realistic timeline up front. If you are comparing options in other Irish cities, our page on working with an <a href="/blog/seo-agency-cork/">SEO agency in Cork</a> covers similar ground for the south.</p>
+
+<h2>Quick SEO wins for Limerick websites</h2>
+<p>Before you commit to a retainer, there are steps you can take yourself:</p>
+<ul>
+<li>Write a unique title and meta description for every important page.</li>
+<li>Add your full business details to the footer and contact page.</li>
+<li>Compress large images so pages load faster on mobile.</li>
+<li>Link your service pages to each other where it helps visitors.</li>
+<li>Answer common customer questions in plain language on the relevant pages.</li>
+<li>Set up Google Search Console so you can see which searches already find you.</li>
+</ul>
+<p>These steps will not replace a full SEO programme, but they give any agency a stronger starting point.</p>
+
+<h2>How SEO and other channels work together</h2>
+<p>SEO rarely works best in isolation. Many Limerick businesses run Google Ads while organic rankings build, then reduce paid spend on keywords where they rank well. Search data from ads also shows which phrases convert, which helps shape the SEO content plan. Your website itself plays a big part: a slow, confusing site will struggle to rank and convert however much content you publish.</p>
+<p>We look at the whole picture during the audit, so the plan fixes the weakest link first. Sometimes that is a technical problem, sometimes thin service pages and sometimes a Google Business Profile that has never been filled in. Starting with the biggest blocker gives the fastest return on your budget and builds a stronger base for everything that follows.</p>
+
+<h2>FAQs</h2>
+<h3>How much does an SEO agency in Limerick cost?</h3>
+<p>Our SEO retainers cost £350, £750 or £1,500 a month depending on scope. Euro quotes are available on request, and there are no hidden setup fees beyond what is agreed in writing.</p>
+<h3>Do you have an office in Limerick?</h3>
+<p>No, we do not have an office in Limerick or anywhere in Ireland. Prism Works Studio is a UK-based studio that works remotely, in the same time zone as Irish clients.</p>
+<h3>How long does SEO take to work in Limerick?</h3>
+<p>SEO results typically take 3 to 6 months to show. Local businesses with less competition can see earlier movement, while national and international keywords usually take longer.</p>
+<h3>Can you help my business appear in the Google map results?</h3>
+<p>Yes, local SEO is part of our work. We optimise your Google Business Profile, align your business details across directories and help you build a steady flow of genuine reviews.</p>
+<h3>Do you guarantee first-page rankings?</h3>
+<p>No, we never guarantee rankings because no agency controls Google. We commit to clear work each month, honest reporting and a plan based on your real search data.</p>
+<h3>Can you do SEO for Irish-language pages?</h3>
+<p>Yes, we can optimise the structure and technical setup of Irish-language pages. We write in English, so Irish-language copy comes from your team or a translator.</p>
+`,
+  },
+  {
+    slug: 'shopify-agency-billings',
+    seoTitle: 'Shopify Agency Billings: Store Builds and Growth',
+    title: 'Shopify Agency in Billings: Building a Store That Sells Beyond Montana',
+    description: 'A Shopify agency in Billings designs, builds and grows stores that load fast and convert. See store costs, timelines and how our remote Shopify work runs.',
+    date: '2026-12-06',
+    category: 'Ecommerce',
+    related: ['/services/website-ecommerce-development/', '/sectors/ecommerce/', '/pricing/'],
+    body: `
+<p>A Shopify agency in Billings plans, designs and builds online stores that help Montana businesses sell to customers across the state and the rest of the country. The best Shopify work combines a fast theme, clear product pages, sensible shipping settings and marketing that brings in buyers after launch.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We have no office in Billings or anywhere in the United States. We build stores through shared previews, your own Shopify admin and video calls booked around Mountain Time. This guide explains what a Billings business should expect from a Shopify agency, what a store costs, how long it takes and how to grow sales once you are live.</p>
+
+<h2>Why Billings businesses choose Shopify</h2>
+<p>Billings is the largest city in Montana and sits on the Yellowstone River, serving a wide region that stretches into Wyoming and the Dakotas. Its economy draws on energy, agriculture, healthcare, retail and tourism, and it is home to a strong base of independent makers and specialist retailers, from Western wear and outdoor gear to food producers and craft goods.</p>
+<p>Many of these businesses already have loyal local customers. The opportunity lies in reaching buyers who will never visit in person. Shopify makes that practical because it handles hosting, security, payments and checkout in one platform. It also connects to marketplaces, social channels and point-of-sale hardware if you sell in a shop, at markets or at events.</p>
+
+<h2>What a Shopify agency in Billings should handle</h2>
+<p>A store build is more than a theme and a logo. A good agency should cover each of these areas and explain how they affect sales.</p>
+<ul>
+<li><strong>Store planning:</strong> product structure, collections, navigation and the pages buyers need before they trust you.</li>
+<li><strong>Design:</strong> a theme customised to your brand that stays fast on mobile.</li>
+<li><strong>Setup:</strong> payments, taxes, shipping zones, rates and order notifications.</li>
+<li><strong>Apps:</strong> only the ones you need, chosen for speed and support.</li>
+<li><strong>Tracking:</strong> analytics and conversion events in place before launch.</li>
+<li><strong>SEO foundations:</strong> clean URLs, titles, structured data and collection pages that can rank.</li>
+</ul>
+<p>Our <a href="/services/website-ecommerce-development/">website and ecommerce development</a> service covers all of these, and we follow the same approach we describe in our guide to <a href="/blog/ecommerce-web-design-agency-usa/">ecommerce web design for US businesses</a>.</p>
+
+<h2>Shipping and logistics from Montana</h2>
+<p>Shipping is often the hardest part of selling online from Billings. Distances to major population centres are long, and heavy or bulky goods can be costly to send. Your store needs shipping rules that protect your margins without scaring buyers away at checkout.</p>
+<p>Common approaches include flat rates by region, free shipping above an order threshold, local pickup for Billings customers and calculated carrier rates for heavier items. The right mix depends on your products and average order value. We set these rules up carefully and test them with real addresses before launch, so customers see accurate costs and you avoid surprises.</p>
+<p>Taxes also need care. Montana has no general state sales tax, but you may still need to collect tax when you sell into other states. Rules vary and change, so we configure Shopify based on your decisions and recommend you confirm your obligations with your own accountant or tax adviser.</p>
+
+<h2>Shopify agency Billings: store costs and timelines</h2>
+<p>We price in pounds sterling. Prices in US dollars are quoted on request. Full details are on our <a href="/pricing/">pricing page</a>.</p>
+<table>
+<thead><tr><th>Project</th><th>Typical cost</th><th>Typical timeline</th><th>Best for</th></tr></thead>
+<tbody>
+<tr><td>Ecommerce store build</td><td>£1,500 to £3,500</td><td>5 to 12 weeks</td><td>New stores or full rebuilds</td></tr>
+<tr><td>Small brochure website</td><td>£1,000 to £2,000</td><td>3 to 5 weeks</td><td>Businesses not yet selling online</td></tr>
+<tr><td>Growth retainer</td><td>£350 to £1,500 a month</td><td>Ongoing</td><td>SEO, ads and store improvements after launch</td></tr>
+</tbody>
+</table>
+<p>A simple store with a small catalogue sits at the lower end of the range. Larger catalogues, custom features, migrations from another platform and complex shipping push it higher. Ad spend for any campaigns is paid separately.</p>
+
+<h2>Design that converts</h2>
+<p>Good design makes buying easy. That means clear product photos, honest descriptions, visible shipping and returns information, and a checkout with as few steps as possible. Trust matters even more when buyers cannot visit your shop, so we give space to your story, your policies and real contact details.</p>
+<p>Speed is part of design. Heavy themes and too many apps slow a store down, especially on mobile. Our guide to <a href="/blog/shopify-speed-optimisation/">Shopify speed optimisation</a> explains the main fixes, and we apply them during the build rather than afterwards.</p>
+
+<h2>Product pages and collections</h2>
+<p>Product pages do most of the selling in an online store. Each one should answer the questions a buyer would ask in person: what it is made of, how it fits or works, how it is used, how long it lasts and what happens if it is not right. Good photos from several angles, a short summary near the top and fuller detail lower down help both shoppers and search engines.</p>
+<p>Collections group products in the way customers think about them. A Western wear retailer might organise by product type, by brand and by occasion, while a food producer might group by gift sets, pantry items and seasonal ranges. Clear collections make navigation easier and give you pages that can rank for broader searches, such as a style of boot or a type of gift box. We plan this structure before the build so it does not need reworking later.</p>
+<p>Variants also need care. Sizes, colours and materials should be set up so stock levels stay accurate and buyers can see quickly what is available. Where products have many options, we keep the selection simple on mobile and make sure the right image appears for each choice.</p>
+
+<h2>Common mistakes to avoid</h2>
+<p>Several problems come up again and again when Montana businesses launch online stores. Installing too many apps slows the site and adds monthly costs. Leaving shipping rules untested leads to undercharging on heavy orders or putting buyers off with high fees. Launching without analytics means you cannot tell which channels bring sales. Copying manufacturer descriptions word for word makes product pages weaker in search.</p>
+<p>We build a launch checklist that covers each of these points, test orders end to end and review the store on real phones before it goes live. After launch, we keep an eye on speed, checkout completion and search visibility so small issues are caught early.</p>
+
+<h2>Growing sales after launch</h2>
+<p>A store that nobody finds will not sell. Once your Billings store is live, the next step is bringing in the right visitors. Most stores use a mix of channels.</p>
+<ul>
+<li><strong>SEO:</strong> collection and product pages that rank for what buyers search, supported by our <a href="/services/seo-geo/">SEO and GEO service</a>.</li>
+<li><strong>Google Ads and Shopping:</strong> product listings that appear when people are ready to buy.</li>
+<li><strong>Meta, TikTok and YouTube Ads:</strong> reaching new buyers with your products and brand story.</li>
+<li><strong>Marketplaces:</strong> selling on Amazon or Walmart alongside your own store.</li>
+<li><strong>Email:</strong> turning first-time buyers into repeat customers.</li>
+</ul>
+<p>If marketplaces are part of your plan, our guides to <a href="/blog/amazon-seo-for-us-sellers/">Amazon SEO for US sellers</a> and <a href="/blog/walmart-marketplace-seo/">Walmart marketplace SEO</a> explain how listings rank and how they fit with your own store.</p>
+
+<h2>Moving to Shopify from another platform</h2>
+<p>Many Billings businesses start on a simpler website builder or an older WooCommerce setup and outgrow it. A migration moves your products, customers and order history to Shopify while protecting the search rankings you already have. The key steps are mapping old URLs to new ones, setting redirects, checking that product data transfers cleanly and testing checkout before switching over.</p>
+<p>Larger brands may look at Shopify Plus for extra checkout control and automation. Our post on choosing a <a href="/blog/shopify-plus-agency-usa/">Shopify Plus agency in the USA</a> explains when that step makes sense.</p>
+
+<h2>Working with a remote Shopify agency</h2>
+<p>We work entirely online. You give us staff access to your Shopify store, and we share previews so you can review progress at each stage. Calls are booked around Mountain Time, and most updates come in writing so decisions are easy to track. You keep full ownership of your store, domain and data.</p>
+<p>If you would like to see how a similar build works in another Mountain West city, read our guide to working with a <a href="/blog/shopify-agency-denver/">Shopify agency in Denver</a>.</p>
+
+<h2>FAQs</h2>
+<h3>What does a Shopify agency in Billings do?</h3>
+<p>A Shopify agency in Billings plans, designs, builds and grows online stores. That includes theme design, product setup, payments, shipping, tracking and the SEO and ads that bring buyers in.</p>
+<h3>How much does a Shopify store cost?</h3>
+<p>Our Shopify store builds cost £1,500 to £3,500 depending on catalogue size and features. US dollar pricing is quoted on request.</p>
+<h3>How long does a Shopify build take?</h3>
+<p>Most Shopify stores take 5 to 12 weeks from planning to launch. Smaller catalogues and quick content approval shorten the timeline.</p>
+<h3>Do you have an office in Billings?</h3>
+<p>No, we do not have an office in Billings or the USA. Prism Works Studio is UK-based and works remotely, with calls booked around Mountain Time.</p>
+<h3>Can you set up shipping for heavy or bulky products?</h3>
+<p>Yes, we can configure flat, threshold, local pickup and calculated carrier rates in Shopify. We test each rule with real addresses before launch so buyers see accurate costs.</p>
+<h3>Can you migrate our existing store to Shopify?</h3>
+<p>Yes, we migrate products, customers and orders and set redirects to protect your rankings. We test checkout and key pages before the switch goes live.</p>
+`,
+  },
+  {
+    slug: 'shopify-agency-kettering',
+    seoTitle: 'Shopify Agency Kettering: Stores for Northamptonshire',
+    title: 'Shopify Agency in Kettering: Online Stores for Northamptonshire Brands',
+    description: 'A Shopify agency in Kettering builds and improves online stores for Northamptonshire brands, from footwear to food. See costs, timelines and how we work.',
+    date: '2026-12-06',
+    category: 'Ecommerce',
+    related: ['/services/website-ecommerce-development/', '/sectors/ecommerce/', '/pricing/'],
+    body: `
+<p>A Shopify agency in Kettering designs, builds and improves Shopify stores for local brands, from a first online shop to a migration from another platform. The goal is a store that loads fast, makes products easy to buy and is set up properly for UK shipping, VAT and payments.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We do not have an office in Kettering, but we build and grow Shopify stores for businesses across the UK through video calls, shared documents and a preview theme you can check at every stage. This guide explains what a Kettering retailer should expect from a Shopify partner, what it costs and how to grow sales after launch.</p>
+
+<h2>Why Shopify suits Kettering businesses</h2>
+<p>Kettering sits in North Northamptonshire, close to the A14 and the Midland Main Line, with Corby, Wellingborough and Market Harborough nearby. The county has a long tradition of shoe and boot making, and today the area also has a large logistics and distribution sector, food producers, independent retailers and growing direct-to-consumer brands.</p>
+<p>For many of these businesses Shopify is a practical choice. It handles hosting, security and checkout, so you are not managing servers. It works with the main UK carriers and payment options, including card payments, PayPal and buy now, pay later services such as Klarna and Clearpay. It also scales well, from a few dozen products to thousands.</p>
+<p>Shopify is not always the right answer. Service businesses usually do better on WordPress, and very complex B2B catalogues may need extra work. A good agency will tell you if Shopify does not fit.</p>
+
+<h2>What a Shopify agency in Kettering should deliver</h2>
+<p>Whether you are launching or rebuilding, a well-run Shopify project should cover these areas.</p>
+<ul>
+<li><strong>Theme setup or customisation:</strong> a fast, well-supported theme adapted to your brand, rather than a heavy theme loaded with features you will never use.</li>
+<li><strong>Product structure:</strong> collections, variants, filters and product pages that match how customers browse and search.</li>
+<li><strong>UK settings:</strong> shipping zones and rates, VAT settings, returns policy and legal pages, reviewed with your accountant where needed.</li>
+<li><strong>Payments:</strong> Shopify Payments, PayPal and, if you want them, buy now, pay later options.</li>
+<li><strong>Apps:</strong> only the apps you need, such as reviews, subscriptions or email signup.</li>
+<li><strong>SEO foundations:</strong> clean URLs, titles, descriptions, structured data and redirects from any old site.</li>
+<li><strong>Tracking:</strong> analytics and ad platform tracking set up correctly from day one.</li>
+</ul>
+<p>Our guide to <a href="/blog/shopify-store-setup-uk/">Shopify store setup in the UK</a> walks through these settings in more detail.</p>
+
+<h2>Shopify options compared</h2>
+<table>
+<thead><tr><th>Approach</th><th>Best for</th><th>Trade-offs</th></tr></thead>
+<tbody>
+<tr><td>Free or paid theme, light customisation</td><td>New stores and small catalogues</td><td>Fast and affordable, less unique design</td></tr>
+<tr><td>Theme with custom sections</td><td>Growing brands wanting a distinctive look</td><td>More design time, still easy to manage</td></tr>
+<tr><td>Migration from WooCommerce or another platform</td><td>Established shops outgrowing their current setup</td><td>Needs careful redirects and data checks to protect rankings</td></tr>
+<tr><td>Shopify Plus</td><td>High-volume brands needing advanced checkout and automation</td><td>Higher monthly platform fees</td></tr>
+</tbody>
+</table>
+<p>If you are weighing up platforms, our comparison of <a href="/blog/shopify-vs-woocommerce-uk/">Shopify vs WooCommerce</a> sets out the pros and cons for UK sellers.</p>
+
+<h2>How much does a Shopify agency in Kettering cost?</h2>
+<p>Our prices are the same across the UK, because we work remotely without a local office.</p>
+<table>
+<thead><tr><th>Project</th><th>Typical cost</th><th>Typical timeline</th></tr></thead>
+<tbody>
+<tr><td>Shopify store build</td><td>£1,500 to £3,500</td><td>5 to 12 weeks</td></tr>
+<tr><td>SEO or ads retainer</td><td>From £350 a month (Launch), £750 (Growth), £1,500 (Scale)</td><td>Ongoing; results typically in 3 to 6 months</td></tr>
+</tbody>
+</table>
+<p>The price depends on the number of products, the design work, data migration and any custom features. Shopify's own subscription, apps and transaction fees are separate. You can see full details on our <a href="/pricing/">pricing page</a>, and our guide to <a href="/blog/shopify-website-cost-uk/">Shopify website costs</a> covers running costs too.</p>
+
+<h2>Our Shopify build process</h2>
+<ol>
+<li><strong>Discovery:</strong> we learn about your products, customers, margins, fulfilment and goals.</li>
+<li><strong>Plan:</strong> we agree the store structure, theme, apps and scope.</li>
+<li><strong>Design:</strong> we design the homepage, collection and product templates on a preview theme.</li>
+<li><strong>Build:</strong> we configure the store, add or import products and set up shipping, tax and payments.</li>
+<li><strong>Test:</strong> we place test orders, check emails, mobile layouts, speed and tracking.</li>
+<li><strong>Launch:</strong> we connect your domain, set up redirects and submit the sitemap to Google.</li>
+<li><strong>Handover:</strong> we train your team to manage products, orders and discounts.</li>
+</ol>
+<p>Product photography and copy are often the slowest parts. We can write or edit product descriptions, but we do not offer photography or video production, so plan those early.</p>
+
+<h2>Getting traffic to your Kettering Shopify store</h2>
+<p>A new store needs visitors. Most of our Shopify clients use a mix of three channels.</p>
+<p><strong>SEO:</strong> well-structured collection pages, helpful product descriptions and buying guides help you rank for searches your customers make. Our <a href="/blog/shopify-seo-uk/">Shopify SEO guide</a> explains the main levers, and our <a href="/services/seo-geo/">SEO and GEO service</a> also covers visibility in AI shopping answers.</p>
+<p><strong>Paid ads:</strong> Google Shopping and Performance Max put your products in front of people ready to buy, while Meta and TikTok Ads help new brands build demand. Our <a href="/services/paid-media/">paid media service</a> runs these campaigns, with ad spend paid separately.</p>
+<p><strong>Marketplaces:</strong> some Northamptonshire brands also sell on Amazon or eBay. We offer marketplace listing SEO to improve how those listings rank, alongside your own store.</p>
+
+<h2>Common Shopify mistakes</h2>
+<ul>
+<li>Installing too many apps, each adding scripts that slow the store down.</li>
+<li>Thin or copied product descriptions that do not rank or persuade.</li>
+<li>Shipping rates that surprise customers at checkout.</li>
+<li>No redirects after a migration, losing rankings built on the old site.</li>
+<li>Missing or broken conversion tracking, so ad spend cannot be judged.</li>
+</ul>
+<p>If your store already exists but feels slow, our guide to <a href="/blog/shopify-speed-optimisation/">Shopify speed optimisation</a> covers the fixes that make the biggest difference.</p>
+
+<h2>Working with a remote Shopify agency</h2>
+<p>Shopify is a cloud platform, so remote working fits it naturally. You can watch progress on a preview theme, leave feedback in shared documents and join short video calls at key stages. You keep ownership of your Shopify account, domain and data throughout.</p>
+<p>Whichever agency you choose, ask who will build your store, how they handle migrations and redirects, which apps they plan to use and why, and what support looks like after launch. Our <a href="/sectors/ecommerce/">e-commerce marketing</a> page explains how we support online retailers once the store is live.</p>
+
+<h2>Selling to trade buyers as well as consumers</h2>
+<p>Some Northamptonshire manufacturers and wholesalers want to sell to trade customers as well as the public. Shopify can support this with separate price lists, customer accounts and minimum order rules, either through apps or through Shopify Plus features for larger operations. The right setup depends on how many trade accounts you have and how complex your pricing is, so we map this out in discovery before recommending a route.</p>
+<p>Fulfilment is the other big question. Some brands pick and pack themselves, while others use a third-party warehouse, and Kettering's position in the logistics corridor gives plenty of choice. Whichever you use, the store should show accurate delivery times and costs, send clear order emails and make returns simple. These details shape whether a first-time buyer comes back.</p>
+<h2>Planning the launch and the first months</h2>
+<p>A store launch works best with a short plan for the first few months. That might include an email to existing customers, a small Google Shopping budget to gather data, a simple discount for first orders and a schedule for adding new collections and buying guides. We review sales, traffic and conversion data each month and adjust the plan based on what customers actually do, rather than guesses.</p>
+
+<h2>Keeping the store fast as it grows</h2>
+<p>Stores often start fast and slow down over time as apps, tracking scripts and large images pile up. We review apps each quarter, remove those no longer used, compress images and check speed on mobile, so the store keeps converting as the catalogue grows.</p>
+
+<h2>FAQs</h2>
+<h3>How much does a Shopify agency in Kettering cost?</h3>
+<p>A Shopify store build with Prism Works Studio costs £1,500 to £3,500. Shopify's subscription, apps and transaction fees are paid separately to Shopify.</p>
+<h3>Do you have an office in Kettering?</h3>
+<p>No, we do not have an office in Kettering. We are a UK-based studio that works remotely, using video calls, shared documents and a preview theme you can review at any time.</p>
+<h3>How long does a Shopify store take to build?</h3>
+<p>Most Shopify stores take 5 to 12 weeks. Smaller catalogues on a lightly customised theme are at the shorter end, while migrations and custom designs take longer.</p>
+<h3>Can you move my store from WooCommerce to Shopify?</h3>
+<p>Yes, we migrate products, customers and content and set up redirects so existing rankings are protected. We test the new store thoroughly before switching the domain.</p>
+<h3>Will Shopify handle UK VAT?</h3>
+<p>Yes, Shopify has UK tax settings that can charge and show VAT correctly. We set them up with you, but your accountant should confirm the right approach for your business.</p>
+<h3>Can you help my store get more sales after launch?</h3>
+<p>Yes, we offer Shopify SEO, Google Shopping, Meta Ads and TikTok Ads from £350 a month. Ad spend is paid separately, and results typically build over 3 to 6 months.</p>
+`,
+  },
+  {
+    slug: 'shopify-agency-porto',
+    seoTitle: 'Shopify Agency Porto: Online Stores for Portuguese Brands',
+    title: 'Shopify Agency in Porto: Online Stores That Sell Across Europe',
+    description: 'A Shopify agency for Porto brands: store design, setup, migrations and growth for wine, fashion, cork and homeware sellers. See costs, timelines and process.',
+    date: '2026-12-06',
+    category: 'Ecommerce',
+    related: ['/services/website-ecommerce-development/', '/sectors/ecommerce/', '/pricing/'],
+    body: `
+<p>A Shopify agency in Porto designs, builds and grows online stores for Portuguese brands that want to sell at home and across Europe. The goal is a fast, trustworthy store that shows products clearly, handles several currencies and languages, and turns visitors into repeat customers.</p>
+<p>Prism Works Studio is a UK-based ecommerce and digital marketing studio that works remotely. We have no office in Porto or anywhere in Portugal. We build Shopify stores for European brands through video calls, shared design files and a password-protected preview store, and we write in English. Portuguese product copy comes from your team or a translator, and we build it into the store. This guide covers what a Porto brand should expect from a Shopify project, what it costs and how to choose a partner.</p>
+
+<h2>Why Porto brands choose Shopify</h2>
+<p>Porto and the wider north of Portugal have deep roots in wine, textiles, footwear, cork, ceramics, furniture and food. Many family firms and newer brands now sell directly to consumers online, often to buyers in Spain, France, Germany, the UK and further afield. The city also has a lively start-up and creative scene that launches new direct-to-consumer brands every year.</p>
+<p>Shopify suits these businesses because it handles the hard parts of ecommerce reliably: hosting, security, payments, checkout and updates. Teams can add products, run promotions and manage orders without a developer. It also supports multiple markets, currencies and languages from one store, which matters for brands that sell across borders. Our comparison of <a href="/blog/shopify-vs-woocommerce-uk/">Shopify and WooCommerce</a> explains when each platform makes more sense.</p>
+
+<h2>What a Shopify agency in Porto should deliver</h2>
+<p>A good Shopify project covers more than picking a theme. We focus on:</p>
+<ul>
+<li><strong>Store structure.</strong> Collections, filters and navigation that help shoppers find products quickly.</li>
+<li><strong>Theme design and customisation.</strong> A fast, well-supported theme adapted to your brand. See our guide to <a href="/blog/shopify-theme-customisation/">Shopify theme customisation</a>.</li>
+<li><strong>Product pages.</strong> Clear photos, honest descriptions, sizing or tasting notes, stock status and delivery information.</li>
+<li><strong>Markets setup.</strong> Currencies, languages, tax settings and shipping zones for each country you sell to.</li>
+<li><strong>Payments.</strong> The payment methods your customers expect, which vary by country, set up through Shopify's supported providers.</li>
+<li><strong>Apps.</strong> Only the apps you need, chosen carefully so they do not slow the store down.</li>
+<li><strong>Search foundations.</strong> Clean URLs, titles, structured data and internal links so products can rank.</li>
+</ul>
+
+<h2>Shopify costs for Porto brands</h2>
+<p>We publish our prices in pounds so you can compare easily. If you prefer a quote in euros, we provide one on request.</p>
+<table>
+<thead><tr><th>Project</th><th>Price</th><th>Timeline</th><th>Typical scope</th></tr></thead>
+<tbody>
+<tr><td>Shopify store build</td><td>£1,500 to £3,500</td><td>5 to 12 weeks</td><td>Theme setup and customisation, collections, product templates, markets, payments, launch</td></tr>
+<tr><td>Migration to Shopify</td><td>Within the £1,500 to £3,500 range, depending on catalogue size</td><td>5 to 12 weeks</td><td>Products, customers, orders, redirects and search protection</td></tr>
+<tr><td>Growth retainer</td><td>From £350 a month</td><td>Ongoing; results typically 3 to 6 months</td><td>SEO, CRO, updates, ads and reporting</td></tr>
+</tbody>
+</table>
+<p>Shopify subscription fees, paid themes, apps and payment fees are paid separately. Ad spend is also paid separately. See our <a href="/pricing/">pricing page</a> for full details and our guide to <a href="/blog/shopify-website-cost-uk/">Shopify website costs</a> for what affects the price.</p>
+
+<h2>Selling Porto products across Europe</h2>
+<p>Cross-border selling is where many Portuguese stores win or lose. Shoppers abroad need to trust a brand they may not know, so the store has to answer their questions before they ask. That means prices in their currency, delivery times and costs shown clearly, a simple returns process and product pages in a language they understand.</p>
+<p>Shopify Markets lets you set different currencies, languages, prices and shipping rules for each country from one store. Each language version gets its own URL so search engines can index it properly. Our guide to <a href="/blog/selling-internationally-uk-online-store/">selling internationally from an online store</a> explains the decisions involved.</p>
+<p>Some products bring extra rules. Wine, port and food have labelling, alcohol and age-verification requirements that vary by destination, and VAT on cross-border sales has its own EU rules. We set up the store to support these needs, but we keep our notes general: please check official guidance or speak to your own adviser, as compliance approval rests with you.</p>
+
+<h2>Shopify for wine, fashion, cork and homeware brands</h2>
+<p>Different product types need different store features:</p>
+<ul>
+<li><strong>Wine and port.</strong> Age confirmation, tasting notes, food pairings, case discounts and careful shipping rules by country. Our guide to <a href="/blog/food-and-drink-ecommerce-uk/">food and drink ecommerce</a> covers the essentials.</li>
+<li><strong>Fashion and footwear.</strong> Size guides, variant images, clear returns and stock by size. Clear fit notes reduce returns across borders.</li>
+<li><strong>Cork, ceramics and homeware.</strong> Strong photography, material and care details, and bundles or gift sets that raise order value.</li>
+<li><strong>Coffee, tinned fish and pantry goods.</strong> Subscriptions, gift boxes and storytelling about origin and craft.</li>
+</ul>
+
+<h2>Moving your Porto store to Shopify</h2>
+<p>Many Portuguese brands start on WooCommerce, PrestaShop or a marketplace and later move to Shopify. A migration must protect your search rankings and customer data. We map every old URL to its new home, move products, customers and order history where possible, set up redirects and test everything on a preview store before launch.</p>
+<p>The biggest risk in any migration is losing traffic because old URLs break. Careful redirect mapping and a post-launch check in Google Search Console prevent most problems. Our guide to <a href="/blog/woocommerce-to-shopify-migration/">WooCommerce to Shopify migration</a> walks through the steps.</p>
+
+<h2>How we work with Porto brands remotely</h2>
+<ol>
+<li><strong>Discovery.</strong> We agree goals, markets, product types, apps and budget on a video call.</li>
+<li><strong>Plan.</strong> We map collections, templates, markets and content needs.</li>
+<li><strong>Design.</strong> We design key templates and refine them with your feedback.</li>
+<li><strong>Build.</strong> We build on a preview store, load products and connect payments and shipping.</li>
+<li><strong>Test and launch.</strong> We test orders, emails and mobile layouts, then launch and train your team.</li>
+</ol>
+<p>Portugal shares a time zone with the UK, so our working hours line up exactly. After launch, our <a href="/services/website-ecommerce-development/">website and ecommerce development service</a> can continue with updates, speed work and conversion improvements.</p>
+
+<h2>How to choose a Shopify agency in Porto</h2>
+<ul>
+<li>Will I own the store, theme customisations and all data?</li>
+<li>Which theme and apps will you use, and what do they cost each month?</li>
+<li>How will you handle languages, currencies and shipping zones?</li>
+<li>How will you protect search rankings during a migration?</li>
+<li>Can my team edit products and pages without help?</li>
+<li>What support do you offer after launch?</li>
+</ul>
+<p>A good partner answers these in writing and explains the monthly running costs of the store, not just the build price.</p>
+
+<h2>Growing your Shopify store after launch</h2>
+<p>Launch is the start, not the finish. Most stores grow through steady improvements over the first year. The main levers are:</p>
+<ul>
+<li><strong>Search visibility.</strong> Optimised collection pages, helpful product content and clean technical setup bring in organic traffic from each market you sell to.</li>
+<li><strong>Conversion rate.</strong> Small changes to product pages, trust signals, delivery messaging and checkout can lift sales without extra traffic. Our guide to <a href="/blog/shopify-conversion-rate-optimisation/">Shopify conversion rate optimisation</a> lists the most common wins.</li>
+<li><strong>Paid ads.</strong> Google Shopping, Meta and TikTok Ads can bring new customers quickly, especially for visual products such as fashion, ceramics and homeware.</li>
+<li><strong>Email and retention.</strong> Welcome flows, abandoned basket reminders and post-purchase emails turn first orders into repeat custom.</li>
+<li><strong>Marketplaces.</strong> Some Porto brands also list on Amazon or other European marketplaces. We can help with marketplace listing SEO alongside the Shopify store.</li>
+</ul>
+<p>Our <a href="/sectors/ecommerce/">ecommerce sector page</a> explains how these channels fit together. Growth retainers start from £350 a month, and results from SEO and paid work typically show within 3 to 6 months.</p>
+
+<h2>Common Shopify mistakes to avoid</h2>
+<p>Many new stores slow themselves down with too many apps, launch without delivery and returns pages, or use automatic translation instead of proper language versions. Others forget to set up analytics before launch, so early data is lost. Planning these details at the start saves time and money later.</p>
+
+<h2>FAQs</h2>
+<h3>How much does a Shopify agency in Porto cost?</h3>
+<p>A Shopify store from Prism Works Studio costs £1,500 to £3,500, with growth retainers from £350 a month. Euro quotes are available on request, and Shopify fees, apps and ad spend are paid separately.</p>
+<h3>Do you have an office in Porto?</h3>
+<p>No, we do not have an office in Porto or anywhere in Portugal. Prism Works Studio is a UK-based studio that works remotely, in the same time zone as Portuguese clients.</p>
+<h3>Can you build a Shopify store in Portuguese?</h3>
+<p>Yes, we can build Portuguese and multilingual Shopify stores, but we write in English. Portuguese copy comes from your team or a translator, and we set up each language version correctly.</p>
+<h3>How long does a Shopify build take?</h3>
+<p>A Shopify store usually takes 5 to 12 weeks. Smaller catalogues with content ready launch faster, while large catalogues, migrations and multiple markets take longer.</p>
+<h3>Can I sell wine online from Porto with Shopify?</h3>
+<p>Yes, Shopify can support wine sales with age confirmation and country-specific shipping rules. Alcohol rules vary by destination, so please check official guidance or ask your own adviser.</p>
+<h3>Will moving to Shopify hurt my search rankings?</h3>
+<p>No, a careful migration should not hurt rankings. We map old URLs to new ones, set up redirects and check Google Search Console after launch to catch any issues early.</p>
+`,
+  },
+  {
+    slug: 'tiktok-ads-agency-winnipeg',
+    seoTitle: 'TikTok Ads Agency Winnipeg: Reach Local Buyers on TikTok',
+    title: 'TikTok Ads Agency in Winnipeg: Short Video Campaigns for Manitoba',
+    description: 'A TikTok Ads agency in Winnipeg sets up targeting, tracking and testing so your short videos reach Manitoba buyers. See formats, costs and how we work.',
+    date: '2026-12-06',
+    category: 'Paid Media',
+    related: ['/services/paid-media/', '/sectors/hospitality/', '/pricing/'],
+    body: `
+<p>A TikTok Ads agency in Winnipeg plans, launches and manages paid campaigns on TikTok so your short videos reach people across the city and Manitoba. It handles audience targeting, the TikTok Pixel, bidding, creative testing and reporting, so your budget is spent on views and clicks that lead to real customers.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We have no office in Winnipeg and work with clients through video calls, shared dashboards and written plans. We do not film or edit video. Your team, a local creator or a producer you choose supplies the clips, and we turn them into well-run campaigns.</p>
+
+<h2>Why TikTok Ads can work in Winnipeg</h2>
+<p>Winnipeg is the largest city in Manitoba, with a strong mix of manufacturing, transport and logistics, agriculture-related business, insurance and finance, education, healthcare and a lively food and arts scene. It has a large student population and many young families, which makes it a good fit for a platform that has grown well beyond teenagers.</p>
+<p>TikTok rewards content that feels natural and fun to watch. Local restaurants, cafes, gyms, salons, retailers, attractions and event organisers can show what they do in a few seconds. Service businesses can share quick tips or behind-the-scenes clips. Paid ads take those ideas and put them in front of people who match your audience, rather than hoping a post goes viral.</p>
+<p>Advertising on TikTok is also often less crowded than on older platforms in a mid-sized city. That can make it a useful testing ground for new offers.</p>
+
+<h2>What a TikTok Ads agency in Winnipeg does</h2>
+<ul>
+<li><strong>Account and Pixel setup:</strong> creating or reviewing your TikTok Ads Manager account and installing the TikTok Pixel and events so actions on your site are tracked.</li>
+<li><strong>Audience planning:</strong> choosing locations, ages, interests and behaviours, and building custom and lookalike audiences where consent allows.</li>
+<li><strong>Campaign structure:</strong> separating goals such as reach, traffic, leads and sales so each campaign is easy to read.</li>
+<li><strong>Creative guidance:</strong> written feedback on hooks, captions, sound, length and calls to action, without editing the videos ourselves.</li>
+<li><strong>Testing:</strong> rotating new clips and offers regularly to beat creative fatigue.</li>
+<li><strong>Reporting:</strong> a clear monthly report and call covering spend, results and next steps.</li>
+</ul>
+
+<h2>TikTok ad options compared</h2>
+<table>
+<thead><tr><th>Option</th><th>What it is</th><th>Good for</th></tr></thead>
+<tbody>
+<tr><td>In-feed ads</td><td>Ads that appear in the For You feed</td><td>Most goals, from traffic to sales</td></tr>
+<tr><td>Spark Ads</td><td>Boosting existing organic posts from your account or a creator's</td><td>Social proof and natural-looking ads</td></tr>
+<tr><td>Lead generation ads</td><td>Instant forms inside TikTok</td><td>Enquiries for services and events</td></tr>
+<tr><td>Website conversion campaigns</td><td>Optimised for Pixel events on your site</td><td>Bookings and online sales</td></tr>
+<tr><td>Reach and video view campaigns</td><td>Maximise views at low cost</td><td>Launches and building awareness</td></tr>
+</tbody>
+</table>
+<p>If you are deciding between platforms, our comparison of <a href="/blog/tiktok-ads-vs-meta-ads-uk/">TikTok Ads and Meta Ads</a> explains the trade-offs in plain terms.</p>
+
+<h2>Targeting Winnipeg and Manitoba</h2>
+<p>Start with geography. Some businesses only serve Winnipeg, while others serve the whole province or ship across Canada. We set locations to match where you can deliver and keep age and interest settings broad enough for TikTok's system to find the right viewers. Very narrow targeting on TikTok often drives up costs without improving results.</p>
+<p>Custom audiences built from website visitors and people who engaged with your videos are often the most efficient. Customer lists can be used too, but only with the right consent. Canada has federal privacy law and anti-spam rules, so check the guidance from the Office of the Privacy Commissioner of Canada or ask your own adviser before uploading any data.</p>
+
+<h2>Creative that fits TikTok</h2>
+<p>On TikTok, the video matters more than almost any setting. Ads that look like polished television commercials tend to struggle. Clips that look like normal TikTok posts usually do better. Since we do not make videos, we give your team or creator clear, practical notes. The patterns that tend to work are:</p>
+<ul>
+<li>A strong hook in the first one or two seconds.</li>
+<li>Vertical, full-screen video with on-screen text.</li>
+<li>Real people, real places and real products.</li>
+<li>Trending sounds or clear voiceover, used within TikTok's music rules.</li>
+<li>One simple call to action, such as "book now" or "visit this weekend".</li>
+</ul>
+<p>Plan to supply new clips every few weeks. Even good ads lose impact as the same people see them again and again.</p>
+
+<h2>Landing pages and tracking</h2>
+<p>Most TikTok users are on phones, so your landing page must load quickly and work perfectly on mobile. It should repeat the offer from the ad and make the next step obvious. If your site needs work, our guide to <a href="/blog/web-design-winnipeg/">web design in Winnipeg</a> explains what a good local site looks like.</p>
+<p>Tracking needs to be in place before launch. We check that the TikTok Pixel fires correctly for key actions such as bookings, form submissions or purchases. Without that, the platform cannot optimise for results and reporting becomes guesswork.</p>
+
+<h2>Sectors that suit TikTok in Winnipeg</h2>
+<p>Hospitality and food businesses are natural fits, because dishes, drinks and atmosphere look great in short clips. Our <a href="/blog/restaurant-marketing-winnipeg/">restaurant marketing guide for Winnipeg</a> covers that sector in detail, and our <a href="/sectors/hospitality/">hospitality marketing page</a> explains how we work with venues. Other good fits include fitness studios, beauty and wellness, retail, events, education and consumer brands selling online.</p>
+<p>For B2B companies, TikTok can support brand awareness and recruitment, but it is rarely the main lead source. Search and LinkedIn usually do more of the heavy lifting there.</p>
+
+<h2>Mistakes to avoid on TikTok</h2>
+<p>Many businesses try TikTok Ads once, see weak results and give up. Usually the platform is not the problem. These are the most common causes we see:</p>
+<ul>
+<li><strong>Reusing TV-style ads:</strong> polished, horizontal commercials rarely hold attention on TikTok.</li>
+<li><strong>Running one clip for months:</strong> performance drops as the same audience sees it repeatedly.</li>
+<li><strong>Targeting too narrowly:</strong> small audiences limit delivery and push up costs.</li>
+<li><strong>No Pixel events:</strong> without tracking, campaigns cannot optimise for bookings or sales.</li>
+<li><strong>Judging too early:</strong> switching campaigns off after a few days, before the system has learned.</li>
+<li><strong>Weak landing pages:</strong> slow or confusing mobile pages waste good clicks.</li>
+</ul>
+<p>We set clear testing rules before launch, such as how long each ad runs and what result counts as a success, so decisions are based on data rather than gut feeling. Seasonal timing helps too. Winnipeg winters are long, so indoor activities, food, events and online shopping often get more attention in the colder months, while summer suits festivals, patios and outdoor experiences.</p>
+
+<h2>Costs for TikTok Ads management</h2>
+<p>You pay our management fee and, separately, your ad spend to TikTok. Our fees are the same in every market.</p>
+<table>
+<thead><tr><th>Plan</th><th>Monthly fee</th><th>Typical scope</th></tr></thead>
+<tbody>
+<tr><td>Launch</td><td>£350 a month</td><td>TikTok as a single channel with simple campaigns</td></tr>
+<tr><td>Growth</td><td>£750 a month</td><td>TikTok plus Meta or Google, with regular tests</td></tr>
+<tr><td>Scale</td><td>£1,500 a month</td><td>Several channels and larger budgets</td></tr>
+</tbody>
+</table>
+<p>Fees are in pounds sterling, and Canadian dollar pricing is quoted on request. See our <a href="/pricing/">pricing page</a>. Early results often show within weeks, but steady performance from paid campaigns typically takes three to six months of testing.</p>
+
+<h2>Using TikTok with other channels</h2>
+<p>TikTok works well as one part of a joined-up plan. People who see your video may search for you on Google later, so strong search ads and rankings help capture that interest. Our guides to <a href="/blog/google-ads-agency-winnipeg/">Google Ads in Winnipeg</a> and <a href="/blog/seo-agency-winnipeg/">SEO in Winnipeg</a> cover those channels. You can often reuse the same clips on Instagram Reels and Facebook, as explained in our <a href="/blog/meta-ads-agency-winnipeg/">Meta Ads guide for Winnipeg</a>.</p>
+<p>For national campaigns, see our <a href="/blog/tiktok-ads-agency-canada/">TikTok Ads guide for Canada</a>, and our <a href="/services/paid-media/">paid media service</a> explains how we manage several platforms together.</p>
+
+<h2>How we work</h2>
+<ol>
+<li><strong>Intro call:</strong> we learn about your business, audience and goals.</li>
+<li><strong>Review:</strong> we check your account, Pixel, website and existing content.</li>
+<li><strong>Plan:</strong> we agree audiences, offers, budgets and a creative brief for your team.</li>
+<li><strong>Launch:</strong> campaigns go live after your approval.</li>
+<li><strong>Optimise:</strong> we test weekly and report monthly on a video call.</li>
+</ol>
+
+<h2>FAQs</h2>
+<h3>What does a TikTok Ads agency in Winnipeg do?</h3>
+<p>A TikTok Ads agency in Winnipeg sets up and manages paid TikTok campaigns that reach local and Manitoba buyers. That includes Pixel tracking, targeting, creative testing, optimisation and monthly reporting.</p>
+<h3>Are you based in Winnipeg?</h3>
+<p>No, we are not based in Winnipeg. Prism Works Studio is UK-based, works remotely and has no local office.</p>
+<h3>Do you make TikTok videos?</h3>
+<p>No, we do not film or edit video. Your team or a creator supplies the clips, and we give feedback on hooks, captions and calls to action.</p>
+<h3>Is TikTok only for young audiences?</h3>
+<p>No, TikTok reaches a wide range of adult age groups today. Younger adults are still heavy users, but many brands reach parents, homeowners and professionals there too.</p>
+<h3>How much does TikTok Ads management cost?</h3>
+<p>Our management fees are £350, £750 or £1,500 a month depending on scope. Ad spend is paid separately to TikTok, and Canadian dollar pricing is quoted on request.</p>
+<h3>How soon will TikTok Ads bring results?</h3>
+<p>Early views and clicks usually come within days of launch. Reliable leads or sales typically take three to six months of testing audiences and creative.</p>
+`,
+  },
+  {
+    slug: 'web-design-hexham',
+    seoTitle: 'Web Design Hexham: Websites for Tynedale Businesses',
+    title: 'Web Design in Hexham: Fast, Clear Websites for Tynedale Firms',
+    description: 'Web design in Hexham for Tynedale shops, trades, visitor businesses and rural firms: what a good site needs, what it costs, timelines and how we work remotely.',
+    date: '2026-12-06',
+    category: 'Guides',
+    related: ['/services/website-ecommerce-development/', '/services/seo-geo/', '/pricing/'],
+    body: `
+<p>Web design in Hexham means building a website that helps local people and visitors find you, trust you and get in touch, whether you run a shop on Fore Street, a trade covering Tynedale or a holiday let near Hadrian's Wall. The best Hexham sites are fast on patchy rural signal, simple to update and set up for local search from day one.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We do not have an office in Hexham, but we design and build websites for businesses across the UK through video calls, shared documents and a private staging site you can review at any time. This guide covers what a Hexham business should expect from a new website, what it costs and how to make it work hard after launch.</p>
+
+<h2>Why web design in Hexham needs a local angle</h2>
+<p>Hexham is a busy market town in the Tyne Valley in Northumberland, with an abbey, a weekly market, independent shops and a strong food and drink scene. It sits on the rail line between Newcastle and Carlisle and acts as a hub for surrounding villages across Tynedale. Around it you find farms, estates, outdoor activity providers, wedding venues, cafes, B&amp;Bs and a wide range of trades.</p>
+<p>That mix shapes what a website has to do. A plumber needs calls from people within a set radius. A gift shop needs footfall and perhaps some online sales. A holiday cottage needs direct bookings from people who may live hundreds of miles away and have never visited. A professional firm needs to look established and trustworthy to clients in Newcastle as well as locally.</p>
+<p>Generic templates rarely handle this well. A good Hexham website names the places you serve, answers the questions customers really ask and makes the next step obvious, without pretending to be a big-city brand.</p>
+
+<h2>What a good Hexham website includes</h2>
+<p>Most small business sites we build share the same core structure, adjusted to your goals.</p>
+<ul>
+<li><strong>A clear homepage:</strong> what you do, where you do it and how to get in touch, visible without scrolling on a phone.</li>
+<li><strong>Service or product pages:</strong> one page per main service, written around what people type into Google.</li>
+<li><strong>Area information:</strong> honest coverage of the towns and villages you serve, such as Corbridge, Prudhoe, Haltwhistle or Allendale, without thin copy-and-paste pages.</li>
+<li><strong>Trust content:</strong> your story, how you work, accreditations you genuinely hold, and real photos where possible.</li>
+<li><strong>Simple enquiry routes:</strong> tap-to-call buttons, short forms and, where useful, a booking link.</li>
+<li><strong>Technical basics:</strong> fast hosting, an SSL certificate, a cookie banner that respects UK GDPR and PECR, and analytics set up correctly.</li>
+</ul>
+<p>Speed matters more than many people expect. Visitors browsing on a train through the Tyne Valley or on a weak signal in the hills will leave a slow site. Our guide to <a href="/blog/website-speed-optimisation-uk/">website speed optimisation</a> explains the main fixes, and we build them in from the start.</p>
+
+<h2>Choosing the right platform</h2>
+<p>The platform should follow your needs, not the other way round. Here is how the common options compare for a typical Hexham business.</p>
+<table>
+<thead><tr><th>Platform</th><th>Best for</th><th>Watch out for</th></tr></thead>
+<tbody>
+<tr><td>WordPress</td><td>Service businesses, trades, venues and firms that publish news or guides</td><td>Needs updates and decent hosting to stay fast and secure</td></tr>
+<tr><td>Shopify</td><td>Shops selling products online, including local food, crafts and gifts</td><td>Monthly fees and app costs add up if not planned</td></tr>
+<tr><td>Website builders</td><td>Very small sites with a tight budget</td><td>Limited control over speed, SEO and design as you grow</td></tr>
+<tr><td>Custom build</td><td>Unusual booking flows or integrations</td><td>Higher cost and more reliance on a developer</td></tr>
+</tbody>
+</table>
+<p>For most local service firms we recommend WordPress, and our <a href="/blog/wordpress-agency-uk/">WordPress agency guide</a> explains why. Retailers wanting to sell online usually do better on Shopify, which we cover in our <a href="/blog/shopify-agency-uk/">Shopify agency guide</a>.</p>
+
+<h2>How much does web design in Hexham cost?</h2>
+<p>Our prices are the same wherever you are based, because we work remotely and do not carry the cost of a local office.</p>
+<table>
+<thead><tr><th>Project</th><th>Typical cost</th><th>Typical timeline</th></tr></thead>
+<tbody>
+<tr><td>Small business website</td><td>£1,000 to £2,000</td><td>3 to 5 weeks</td></tr>
+<tr><td>E-commerce website</td><td>£1,500 to £3,500</td><td>5 to 12 weeks</td></tr>
+<tr><td>SEO and growth retainers</td><td>From £350 a month (Launch), £750 (Growth), £1,500 (Scale)</td><td>Ongoing; results typically in 3 to 6 months</td></tr>
+</tbody>
+</table>
+<p>The final price depends on the number of pages, how much copy we write, any booking or shop features and the integrations you need. You can see full details on our <a href="/pricing/">pricing page</a>, and our guide to <a href="/blog/website-design-cost-small-business-uk/">website design costs for small businesses</a> breaks down where the money goes.</p>
+
+<h2>Getting found: local SEO for Hexham</h2>
+<p>A beautiful website does little if nobody finds it. For most Hexham businesses the biggest wins come from local search: the map results and the organic listings people see when they search for a service plus a place.</p>
+<p>That means a complete and accurate Google Business Profile, consistent business details across directories, service pages that mention the areas you cover naturally, and reviews from real customers. It also means a site that Google can crawl easily, with sensible titles, headings and internal links.</p>
+<p>Visitor businesses have an extra layer. People planning a trip search for things like walks, cafes, places to stay and activities near Hadrian's Wall or Kielder. Helpful, honest guide content can attract that traffic and send it towards your booking page. Our <a href="/blog/local-seo-uk-guide/">local SEO guide</a> covers the basics, and our <a href="/services/seo-geo/">SEO and GEO service</a> also prepares your content to be cited in AI answers from tools such as ChatGPT and Google's AI Overviews.</p>
+
+<h2>Our process for Hexham web design projects</h2>
+<p>Because we work remotely, our process is built around clear stages and regular check-ins.</p>
+<ol>
+<li><strong>Discovery call:</strong> we learn about your business, customers, competitors and goals, and agree a scope and price.</li>
+<li><strong>Structure and content:</strong> we plan the pages and either write the copy or edit what you supply.</li>
+<li><strong>Design:</strong> we design the key pages on a staging site so you can see them on your own phone and laptop.</li>
+<li><strong>Build and test:</strong> we build the full site, test forms, speed and mobile layouts, and set up analytics.</li>
+<li><strong>Launch:</strong> we move the site live, handle redirects from any old pages and submit it to Google.</li>
+<li><strong>Training and support:</strong> we show you how to update pages, and can look after the site on a monthly plan.</li>
+</ol>
+<p>Most small sites go live within 3 to 5 weeks, assuming feedback and content arrive on time. Photography is usually the slowest part, so it helps to plan it early. We do not offer photography or video production ourselves, but we can advise on the shots you need.</p>
+
+<h2>Common mistakes we see on local sites</h2>
+<p>When we review existing websites for small towns and rural areas, the same problems come up again and again.</p>
+<ul>
+<li>No phone number or address visible on mobile without hunting through menus.</li>
+<li>Huge image files that make pages load slowly.</li>
+<li>One long page trying to describe every service, so none of them rank.</li>
+<li>Out-of-date opening hours, prices or seasonal information.</li>
+<li>Contact forms that silently fail or send enquiries to an old inbox.</li>
+<li>No analytics, so the owner cannot tell where enquiries come from.</li>
+</ul>
+<p>Each of these is fixable, often quickly. If you already have a site and are not sure whether to rebuild or repair it, a short review usually makes the answer clear.</p>
+
+<h2>Looking after the site after launch</h2>
+<p>A website is not finished on launch day. Plugins and themes need updating, backups need checking and content needs refreshing as your business changes. Seasonal businesses in Tynedale, from wedding venues to outdoor centres, also benefit from updating offers and availability ahead of each season.</p>
+<p>We offer care and growth retainers that combine maintenance with SEO and content work, starting at £350 a month. Our guide to <a href="/blog/website-maintenance-uk/">website maintenance</a> explains what good care looks like, whether you use us or someone else.</p>
+<p>If you also want to reach people beyond organic search, our <a href="/services/paid-media/">paid media service</a> runs Google Ads and Meta Ads campaigns, with ad spend paid separately. For visitor businesses, we can tie those campaigns to booking pages so you see which ads lead to stays and tickets.</p>
+
+<h2>Is a remote web design studio right for you?</h2>
+<p>Some Hexham owners prefer to sit across a table from their web designer, and that is a fair choice. Others find that video calls, a shared staging site and clear written updates are quicker and more convenient, especially when the working day is busy. Everything we do, from discovery to training, works well remotely, and you always own your domain, content and site.</p>
+<p>When you speak to any agency, local or remote, ask who will build your site, what is included in the price, how long it will take, who owns the finished site and what support looks like after launch. Clear answers to those questions matter more than postcode.</p>
+
+<h2>FAQs</h2>
+<h3>How much does web design in Hexham cost?</h3>
+<p>A small business website from Prism Works Studio costs £1,000 to £2,000, and an e-commerce site costs £1,500 to £3,500. The exact price depends on pages, copywriting, booking or shop features and integrations.</p>
+<h3>Do you have an office in Hexham?</h3>
+<p>No, we do not have an office in Hexham. We are a UK-based studio that works remotely, running projects through video calls, shared documents and a staging site you can review at any time.</p>
+<h3>How long does a new website take?</h3>
+<p>Most small business websites take 3 to 5 weeks from discovery to launch. E-commerce sites usually take 5 to 12 weeks, depending on the number of products and integrations.</p>
+<h3>Can you help my Hexham business rank on Google?</h3>
+<p>Yes, every site we build is set up for SEO, and we offer ongoing local SEO from £350 a month. Results typically start to show within 3 to 6 months, depending on competition and your starting point.</p>
+<h3>Should a visitor business in Tynedale take direct bookings on its website?</h3>
+<p>Yes, in most cases a clear direct booking route is worth having alongside any listing sites you use. It gives you more control over the guest relationship and the way your rooms or experiences are presented.</p>
+<h3>Will I be able to update the website myself?</h3>
+<p>Yes, we build on platforms such as WordPress and Shopify and show you how to edit pages, posts and products. You own the site and content, and can ask us for help whenever you need it.</p>
+`,
+  },
+  {
+    slug: 'web-design-naples',
+    seoTitle: 'Web Design Naples: Fast Sites for Neapolitan Businesses',
+    title: 'Web Design in Naples: Fast, Mobile-First Websites for Neapolitan Businesses',
+    description: 'Web design in Naples for hotels, restaurants, retailers and exporters: fast, mobile-first sites built remotely by a UK studio. See costs, timelines and process.',
+    date: '2026-12-06',
+    category: 'Guides',
+    related: ['/services/website-ecommerce-development/', '/sectors/hospitality/', '/pricing/'],
+    body: `
+<p>Web design in Naples means building a website that works for two audiences at once: local customers searching on their phones and visitors or overseas buyers who find you from abroad. The best Neapolitan sites load quickly, show what you offer in the first screen and make it easy to book, order or get in touch.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We have no office in Naples or anywhere in Italy. We design and build sites for European businesses through video calls, shared design files and a private staging site, and we write in English. If you need Italian pages, your own team or a translator supplies that copy and we build it into the site. This guide covers what a Naples business should expect from a web design project, what it costs and how to choose a partner.</p>
+
+<h2>Why web design in Naples needs a different brief</h2>
+<p>Naples is one of the largest cities in southern Italy, with a busy port, a historic centre that draws visitors all year and a strong base of food producers, family firms, hospitality businesses and craft workshops. Many companies here sell to three groups: residents, tourists heading to the city, Pompeii, Sorrento and the islands, and buyers in other countries who want Neapolitan products.</p>
+<p>That mix shapes the brief. A pizzeria needs a menu, opening hours, a map and a booking button that work on a small screen in bright sunlight. A boutique hotel needs room pages, clear policies and a booking engine. A food exporter needs product pages, trade enquiry forms and content that explains origin and quality to buyers who have never visited Campania. One template rarely fits all three, so the planning stage matters more than the visual style.</p>
+
+<h2>What a good Naples website includes</h2>
+<p>Whatever your sector, a strong site covers the same foundations:</p>
+<ul>
+<li><strong>Mobile-first layout.</strong> Most local and visitor traffic arrives on phones, so we design for small screens first. Our guide to <a href="/blog/mobile-website-design/">mobile website design</a> explains why.</li>
+<li><strong>Speed.</strong> Large photos of food, rooms and products are tempting, but they slow pages down. We compress and resize images and keep scripts lean. See our notes on <a href="/blog/website-speed-optimisation-uk/">website speed optimisation</a>.</li>
+<li><strong>Clear calls to action.</strong> Book a table, reserve a room, request a quote or add to basket. Each page should have one main action.</li>
+<li><strong>Language structure.</strong> If you run English and Italian versions, each needs its own URL and proper language tags so search engines show the right version.</li>
+<li><strong>Search basics.</strong> Clean page titles, descriptions, headings and structured data so Google understands who you are and where you trade.</li>
+<li><strong>Privacy and cookies.</strong> Italian and EU privacy rules apply to forms, analytics and cookies. We build consent tools in, but you should confirm the wording with your own adviser.</li>
+</ul>
+
+<h2>Website types we build for Naples businesses</h2>
+<p>The right build depends on what the site has to do. This table summarises the common options and our published prices.</p>
+<table>
+<thead><tr><th>Website type</th><th>Typical use in Naples</th><th>Price</th><th>Timeline</th></tr></thead>
+<tbody>
+<tr><td>Small business site</td><td>Restaurants, cafes, studios, professional firms, tour guides</td><td>£1,000 to £2,000</td><td>3 to 5 weeks</td></tr>
+<tr><td>Hospitality site with booking</td><td>B&amp;Bs, boutique hotels, guest houses, experiences</td><td>£1,000 to £2,000 plus booking tool fees</td><td>3 to 5 weeks</td></tr>
+<tr><td>E-commerce store</td><td>Food producers, ceramics, fashion, coffee, limoncello and gift brands</td><td>£1,500 to £3,500</td><td>5 to 12 weeks</td></tr>
+<tr><td>Ongoing care and growth</td><td>SEO, updates, ads and reporting after launch</td><td>From £350 a month</td><td>Results typically 3 to 6 months</td></tr>
+</tbody>
+</table>
+<p>All prices are in pounds. If you would prefer a quote in euros, we provide one on request. Third-party costs such as hosting, domains, paid themes, apps and booking software are paid separately. Full details are on our <a href="/pricing/">pricing page</a>, and our guide to <a href="/blog/website-design-cost-small-business-uk/">website design costs for small businesses</a> explains what drives the price up or down.</p>
+
+<h2>Hospitality and restaurant websites in Naples</h2>
+<p>Hospitality is one of the biggest website categories in the city. Visitors compare options on their phones, often while standing in the street, so the site has to answer the key questions in seconds: where you are, when you are open, what it costs and how to book.</p>
+<p>For restaurants and pizzerias, that means a fast menu page in text rather than a PDF, a map link, opening hours that are easy to update and a booking or call button that stays visible. For hotels and guest houses, it means room pages with good photos, clear cancellation terms and a booking engine that feels trustworthy. Direct bookings save commission, so the site should make booking direct at least as easy as using a third-party platform. Our guide to <a href="/blog/website-online-booking-systems/">online booking systems</a> compares the common approaches, and our <a href="/sectors/hospitality/">hospitality sector page</a> covers the wider marketing picture.</p>
+
+<h2>E-commerce for Neapolitan producers and brands</h2>
+<p>Naples has a long tradition of food, coffee, tailoring, ceramics and craft. Many producers now sell online to customers across Italy, Europe and further afield. An online store for these brands needs strong product pages, honest delivery information, clear returns terms and a checkout that supports the payment methods buyers expect.</p>
+<p>Shipping food and drink across borders brings extra rules on labelling, alcohol and customs. Those rules vary by destination, so we keep our notes general and recommend that you check official guidance or speak to your own adviser. On the website side, we focus on what we control: product information, structured data, page speed and a smooth checkout. We build on Shopify or WordPress with WooCommerce depending on your catalogue and how your team prefers to work.</p>
+
+<h2>How a remote web design project works</h2>
+<p>Working with a studio outside Italy is straightforward when the process is clear. Our projects follow five stages:</p>
+<ol>
+<li><strong>Discovery call.</strong> We agree goals, audiences, pages, languages and must-have features, and confirm the budget and timeline.</li>
+<li><strong>Structure and content plan.</strong> We map every page and list what copy and photos are needed. You or your translator provide Italian copy where needed.</li>
+<li><strong>Design.</strong> We share designs for the home page and key templates and refine them with your feedback.</li>
+<li><strong>Build on staging.</strong> We build the site on a private staging link so you can test it on your own phone before anything goes live.</li>
+<li><strong>Launch and handover.</strong> We set up redirects, analytics and search basics, then train your team to make everyday edits.</li>
+</ol>
+<p>Italy is one hour ahead of the UK, so our working days overlap for most of the day. Calls happen by video and feedback is collected in shared documents, which keeps a clear record of every decision.</p>
+
+<h2>Getting found in Naples search results</h2>
+<p>A beautiful site that nobody finds will not bring in customers. Search engine optimisation starts during the build: page structure, headings, internal links, image file names, alt text and fast loading all help. After launch, local visibility depends on your Google Business Profile, reviews, consistent business details across directories and useful content that answers real questions.</p>
+<p>If you are planning a new site to support a wider campaign, a focused <a href="/blog/landing-page-design-uk/">landing page</a> can be added for ads or seasonal offers. For businesses expanding across Italy, our guide to working with an <a href="/blog/seo-agency-turin/">SEO agency in Turin</a> shows how the same principles apply in northern markets.</p>
+
+<h2>How to choose a web designer in Naples</h2>
+<p>Whether you hire locally or remotely, ask these questions before you sign:</p>
+<ul>
+<li>Who owns the website, domain and content when the project ends?</li>
+<li>Which platform will the site use, and can my team edit it without help?</li>
+<li>How will Italian and English versions be handled?</li>
+<li>What is included in the price, and what costs extra?</li>
+<li>How will the site be tested on mobile before launch?</li>
+<li>What support is available after launch, and what does it cost?</li>
+</ul>
+<p>Clear answers to these questions matter more than a long portfolio. A good partner explains trade-offs in plain language and puts the scope in writing. If you would like to talk through your project, our <a href="/services/website-ecommerce-development/">website and ecommerce development service</a> page explains how we work.</p>
+
+<h2>Common mistakes on Naples business websites</h2>
+<p>The same problems appear again and again on sites across southern Italy:</p>
+<ul>
+<li>Menus and price lists uploaded as large PDFs that are hard to read on a phone.</li>
+<li>Automatic browser translation used instead of proper language versions.</li>
+<li>Opening hours, phone numbers and addresses that differ between the website and Google.</li>
+<li>Huge uncompressed photos that make pages slow on mobile data.</li>
+<li>Booking buttons that send visitors to a third-party site instead of a direct booking path.</li>
+<li>No analytics, so the owner cannot see which pages bring in enquiries.</li>
+</ul>
+<p>Fixing these issues often improves results more than a full redesign. If your current site has a solid structure, a focused refresh may be enough.</p>
+
+<h2>FAQs</h2>
+<h3>How much does web design in Naples cost?</h3>
+<p>A small business website from Prism Works Studio costs £1,000 to £2,000, and an e-commerce store costs £1,500 to £3,500. Euro quotes are available on request, and hosting, domains, apps and booking tools are paid separately.</p>
+<h3>Do you have an office in Naples?</h3>
+<p>No, we do not have an office in Naples or anywhere in Italy. Prism Works Studio is a UK-based studio that works remotely, running projects by video call, shared files and a private staging site.</p>
+<h3>Can you build a website in Italian?</h3>
+<p>Yes, we can build Italian and multilingual sites, but we write in English. Italian copy comes from your team or a translator, and we set up the language structure so each version is indexed correctly.</p>
+<h3>How long does a new website take?</h3>
+<p>A small website usually takes 3 to 5 weeks, and an e-commerce store takes 5 to 12 weeks. The main factor is how quickly copy, photos and feedback are ready.</p>
+<h3>Which platform is best for a Naples restaurant or hotel?</h3>
+<p>WordPress is usually the best choice for restaurants and hotels that need flexible pages and booking tools. Shopify suits businesses that mainly sell products online.</p>
+<h3>Will my new website rank on Google straight away?</h3>
+<p>No, new sites rarely rank straight away, and SEO results typically take 3 to 6 months. We build search foundations into every site, and ongoing SEO retainers start from £350 a month.</p>
+`,
+  },
+  {
+    slug: 'wordpress-agency-dayton',
+    seoTitle: 'WordPress Agency Dayton: Websites, Care and SEO',
+    title: 'WordPress Agency in Dayton: Building Sites That Are Fast, Secure and Easy to Run',
+    description: 'A WordPress agency in Dayton builds fast, secure websites your team can update and that rank on Google. See costs, timelines and how our remote work runs.',
+    date: '2026-12-06',
+    category: 'Guides',
+    related: ['/services/website-ecommerce-development/', '/sectors/b2b/', '/pricing/'],
+    body: `
+<p>A WordPress agency in Dayton designs, builds and looks after WordPress websites that load quickly, stay secure and are easy for your own team to update. The best WordPress work keeps the setup lean, plans pages around what customers search for and includes a clear routine for updates, backups and improvements after launch.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We have no office in Dayton or anywhere in the United States. We build sites through shared staging links, your own hosting and WordPress accounts, and video calls booked around Eastern Time. This guide explains what Dayton businesses should expect from a WordPress agency, what a site costs, how long it takes and how to keep it healthy.</p>
+
+<h2>Why Dayton businesses choose WordPress</h2>
+<p>Dayton sits in southwest Ohio along the Great Miami River and has a long history of engineering and invention, from early aviation to manufacturing. Today the region's economy includes aerospace and defence suppliers linked to Wright-Patterson Air Force Base, healthcare systems, universities, logistics firms and a wide base of local service businesses.</p>
+<p>Many of these organisations need websites that do more than look good. They need room for detailed service pages, case-style project pages, news, careers and resources. WordPress handles this well. It is flexible, widely supported and lets non-technical staff edit content without calling a developer for every change. It also gives you full ownership of your site and data, which matters for firms that want control over hosting and security.</p>
+
+<h2>What a WordPress agency in Dayton should handle</h2>
+<p>A WordPress project covers more than picking a theme. A capable agency should cover each of these areas and explain why each decision matters.</p>
+<ul>
+<li><strong>Planning:</strong> sitemap, page purposes and content needs based on how your customers search.</li>
+<li><strong>Design:</strong> a clean, accessible layout that reflects your brand and works on every screen size.</li>
+<li><strong>Build:</strong> a lightweight theme or block-based setup with only essential plugins.</li>
+<li><strong>Editing:</strong> reusable blocks and patterns so your team can add pages without breaking the design.</li>
+<li><strong>SEO foundations:</strong> clean URLs, titles, headings, structured data and redirects from any old site.</li>
+<li><strong>Security and hosting:</strong> sensible hosting, SSL, backups and a routine for updates.</li>
+</ul>
+<p>Our <a href="/services/website-ecommerce-development/">website and ecommerce development</a> service covers each of these. For a wider view of how we approach WordPress, see our guide to choosing a <a href="/blog/wordpress-agency-uk/">WordPress agency</a>.</p>
+
+<h2>WordPress agency Dayton: costs and timelines</h2>
+<p>We price in pounds sterling. Prices in US dollars are quoted on request. Full details are on our <a href="/pricing/">pricing page</a>.</p>
+<table>
+<thead><tr><th>Project</th><th>Typical cost</th><th>Typical timeline</th><th>Best for</th></tr></thead>
+<tbody>
+<tr><td>Small WordPress website</td><td>£1,000 to £2,000</td><td>3 to 5 weeks</td><td>Service businesses and professional firms</td></tr>
+<tr><td>WooCommerce or ecommerce site</td><td>£1,500 to £3,500</td><td>5 to 12 weeks</td><td>Businesses selling products online</td></tr>
+<tr><td>Growth retainer</td><td>£350 to £1,500 a month</td><td>Ongoing</td><td>SEO, content and ads after launch</td></tr>
+</tbody>
+</table>
+<p>The final cost depends on the number of pages, how much content needs writing or moving, any custom features and whether you need integrations with booking, CRM or other systems. We agree scope in writing before work starts, so there are no surprises.</p>
+
+<h2>Keeping WordPress lean and fast</h2>
+<p>Most slow WordPress sites share the same causes: heavy page builders, too many plugins, oversized images and cheap shared hosting. Each plugin adds code, and each one is another item to update and secure. We build with a small, well-supported set of plugins and lean on WordPress's own block editor wherever possible.</p>
+<p>Page builders can be useful, but they come with trade-offs in speed and long-term maintenance. Our guide to <a href="/blog/wordpress-page-builders-uk/">WordPress page builders</a> compares the main options. Hosting matters just as much. A good managed host handles server updates, caching and daily backups, and our article on <a href="/blog/wordpress-hosting-uk/">WordPress hosting</a> explains what to look for.</p>
+
+<h2>Security and ongoing care</h2>
+<p>WordPress is secure when it is looked after. Most problems come from outdated plugins, weak passwords and abandoned themes. A basic care routine should include regular core, theme and plugin updates, daily offsite backups, uptime monitoring, two-factor login for admin users and a quick check after each update to confirm nothing has broken.</p>
+<p>Our guide to <a href="/blog/wordpress-security-uk/">WordPress security</a> sets out the essentials. If your current site has not been updated for a long time, a plugin review is a sensible first step. We remove what you do not need, replace abandoned plugins and document what remains so your team knows what each one does.</p>
+
+<h2>SEO built into the build</h2>
+<p>A new site is the best time to fix search problems. We plan pages around real queries, so each main service has its own page with a clear heading, useful detail and internal links to related content. We set up structured data, XML sitemaps and clean URLs, and we map every old URL to its new home so rankings carry over.</p>
+<p>After launch, many Dayton firms continue with ongoing SEO to grow visibility in Google and AI answers. Our <a href="/services/seo-geo/">SEO and GEO service</a> covers technical work, content and local SEO for businesses serving Dayton, Kettering, Beavercreek, Centerville and the wider Miami Valley. If you are weighing local against wider reach, our post on <a href="/blog/local-seo-vs-national-seo/">local SEO versus national SEO</a> explains the difference.</p>
+
+<h2>Sites for B2B and industrial firms</h2>
+<p>Dayton has a strong base of manufacturers, engineering firms and defence suppliers. Their buyers often research for weeks before making contact, and they look for technical detail, capabilities, certifications the firm genuinely holds and clear routes to request a quote. A WordPress site for these firms should make capabilities easy to scan, give each product line or service its own page and keep contact forms short.</p>
+<p>We also make sure industrial sites are easy to update as capabilities change, with reusable layouts for capability pages and news. Our <a href="/sectors/b2b/">B2B sector page</a> explains how we approach marketing for firms that sell to other businesses.</p>
+
+<h2>Redesigning an existing WordPress site</h2>
+<p>Many Dayton businesses already run WordPress but find their site slow, dated or hard to edit. A redesign does not always mean starting from scratch. Sometimes the best route is to keep the content and URL structure, replace a heavy theme with a lighter one and clean up plugins. Other times a full rebuild is the better long-term choice.</p>
+<p>We start with a short review of speed, structure, content and search performance, then recommend the option that gives the best result for your budget. If you are unsure how long a new site might take, our guide to <a href="/blog/how-long-to-build-a-website-uk/">how long it takes to build a website</a> breaks down each stage.</p>
+
+<h2>Accessibility and usability</h2>
+<p>A website should work for everyone who visits it, including people using screen readers, keyboard navigation or larger text sizes. Accessible sites also tend to be easier for every visitor to use, and they give search engines clearer structure to understand. We build with sensible heading order, readable colour contrast, descriptive link text, labelled form fields and image alt text.</p>
+<p>Accessibility rules and expectations vary by sector, so we keep our advice general and recommend that organisations with specific obligations check official guidance or speak to their own adviser. Our job is to give you a solid, well-structured base that is easy to keep accessible as your team adds new content over time.</p>
+
+<h2>Working with a remote WordPress agency</h2>
+<p>We work entirely online. You keep ownership of your domain, hosting and WordPress install, and we work with admin access that you can remove at any time. Progress is shared on a staging site so you can review pages before they go live. Calls are booked around Eastern Time, and most feedback happens in writing so decisions are recorded.</p>
+<p>When you are ready, send us your current site address, your main services and what you want the new site to achieve. We will suggest a scope and timeline that fits.</p>
+
+<h2>FAQs</h2>
+<h3>What does a WordPress agency in Dayton do?</h3>
+<p>A WordPress agency in Dayton plans, designs, builds and maintains WordPress websites. That includes theme setup, page design, SEO foundations, hosting advice, security and ongoing updates.</p>
+<h3>How much does a WordPress website cost?</h3>
+<p>A small WordPress website from us costs £1,000 to £2,000, and an ecommerce site costs £1,500 to £3,500. US dollar pricing is quoted on request.</p>
+<h3>How long does a WordPress build take?</h3>
+<p>A small WordPress website usually takes 3 to 5 weeks. Larger or ecommerce sites take 5 to 12 weeks depending on content and features.</p>
+<h3>Do you have an office in Dayton?</h3>
+<p>No, we do not have an office in Dayton or the USA. Prism Works Studio is UK-based and works remotely, with calls booked around Eastern Time.</p>
+<h3>Will my team be able to update the site?</h3>
+<p>Yes, we build sites so your team can edit pages and add posts easily. We use reusable blocks and give a short walkthrough at handover.</p>
+<h3>Can you fix a slow WordPress site without a full rebuild?</h3>
+<p>Yes, many slow sites can be fixed by improving hosting, removing plugins and optimising images. We review the site first and recommend a rebuild only when it is the better long-term option.</p>
+`,
+  },
+  {
+    slug: 'wordpress-agency-dumfries',
+    seoTitle: 'WordPress Agency Dumfries: Builds, Fixes and Care Plans',
+    title: 'WordPress Agency in Dumfries: Reliable Websites for South West Scotland',
+    description: 'A WordPress agency in Dumfries builds fast, secure sites and fixes slow or hacked ones for Dumfries and Galloway firms. See costs, timelines and how we work.',
+    date: '2026-12-06',
+    category: 'Guides',
+    related: ['/services/website-ecommerce-development/', '/services/seo-geo/', '/pricing/'],
+    body: `
+<p>A WordPress agency in Dumfries builds, fixes and looks after WordPress websites for businesses across Dumfries and Galloway, from new sites and redesigns to speed improvements, security clean-ups and monthly care. The aim is a website that loads quickly, stays secure and is easy for your own team to update.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We do not have an office in Dumfries, but we run WordPress projects for businesses across the UK through video calls, shared documents and a private staging site. This guide explains what a Dumfries business should expect from a WordPress partner, what it costs and how to keep the site healthy after launch.</p>
+
+<h2>Why WordPress suits businesses in Dumfries and Galloway</h2>
+<p>Dumfries is the largest town in South West Scotland, sitting on the River Nith with links to Carlisle, Glasgow and the Galloway coast. The wider region is mostly rural, with farming, forestry, food and drink producers, tourism and outdoor activity providers, trades, professional firms and public and third-sector organisations. Towns such as Annan, Lockerbie, Castle Douglas, Kirkcudbright and Stranraer each have their own local economies.</p>
+<p>Many of these businesses need a website they can update often without calling a developer: events, seasonal opening hours, menus, job adverts, course dates and news. WordPress handles that well. It has a straightforward editor, a huge range of themes and plugins, and you keep full ownership of the site and its content.</p>
+<p>The downside is that WordPress is easy to set up badly. Heavy page builders, dozens of plugins and skipped updates lead to slow, fragile sites that attract hackers. A good agency keeps things lean and maintained.</p>
+
+<h2>What a WordPress agency in Dumfries should offer</h2>
+<p>Most businesses come to us for one of four reasons.</p>
+<table>
+<thead><tr><th>Need</th><th>What we do</th><th>Typical outcome</th></tr></thead>
+<tbody>
+<tr><td>New website</td><td>Plan, design and build a lean WordPress site</td><td>A fast site you can edit yourself</td></tr>
+<tr><td>Redesign</td><td>Rebuild on a modern theme, keeping URLs and rankings safe</td><td>Better design without losing search traffic</td></tr>
+<tr><td>Speed or bug fixes</td><td>Diagnose slow pages, broken forms and plugin conflicts</td><td>A stable, quicker site</td></tr>
+<tr><td>Security clean-up</td><td>Remove malware, close the gap that let it in, harden the site</td><td>A clean site with backups and monitoring</td></tr>
+</tbody>
+</table>
+<p>Our guide to <a href="/blog/wordpress-security-uk/">WordPress security</a> covers the basics every site owner should know, whoever builds the site.</p>
+
+<h2>How we build WordPress sites</h2>
+<p>We follow a few principles on every project.</p>
+<ul>
+<li><strong>Lean theme:</strong> a well-supported, lightweight theme or block-based setup, rather than a bloated multipurpose theme.</li>
+<li><strong>Few plugins:</strong> only what the site genuinely needs, each one chosen for quality and support.</li>
+<li><strong>Good hosting:</strong> UK or European hosting with daily backups, SSL and enough resources for your traffic.</li>
+<li><strong>Editable layouts:</strong> page patterns your team can reuse without breaking the design.</li>
+<li><strong>SEO built in:</strong> clean URLs, sensible headings, metadata and an XML sitemap from day one.</li>
+<li><strong>Privacy and accessibility:</strong> a cookie setup that respects UK GDPR and PECR, and accessible colours, text and forms.</li>
+</ul>
+<p>Hosting choice makes a real difference to speed and reliability. Our <a href="/blog/wordpress-hosting-uk/">WordPress hosting guide</a> explains what to look for.</p>
+
+<h2>How much does a WordPress agency in Dumfries cost?</h2>
+<p>We charge the same prices across the UK, because we work remotely without the overhead of a local office.</p>
+<table>
+<thead><tr><th>Project</th><th>Typical cost</th><th>Typical timeline</th></tr></thead>
+<tbody>
+<tr><td>Small WordPress website</td><td>£1,000 to £2,000</td><td>3 to 5 weeks</td></tr>
+<tr><td>WooCommerce or e-commerce site</td><td>£1,500 to £3,500</td><td>5 to 12 weeks</td></tr>
+<tr><td>Care, SEO and growth retainers</td><td>From £350 a month (Launch), £750 (Growth), £1,500 (Scale)</td><td>Ongoing</td></tr>
+</tbody>
+</table>
+<p>Hosting, domains and any premium plugin licences are usually extra. See our <a href="/pricing/">pricing page</a> for what each retainer includes, and our guide to <a href="/blog/wordpress-website-cost-uk/">WordPress website costs</a> for a full breakdown of running costs.</p>
+
+<h2>Our process for Dumfries WordPress projects</h2>
+<ol>
+<li><strong>Discovery call:</strong> we learn about your business, audience, goals and any existing site.</li>
+<li><strong>Plan:</strong> we agree the page structure, features, content and price.</li>
+<li><strong>Design:</strong> we design key pages on a staging site you can view on your own devices.</li>
+<li><strong>Build:</strong> we build the site, add content and set up forms, analytics and SEO basics.</li>
+<li><strong>Test:</strong> we check speed, mobile layouts, forms, accessibility and browser compatibility.</li>
+<li><strong>Launch:</strong> we move the site live, set up redirects from old URLs and submit it to Google.</li>
+<li><strong>Training:</strong> we show your team how to edit pages and posts safely.</li>
+</ol>
+<p>Most small sites launch within 3 to 5 weeks, provided content and feedback arrive on time. We do not offer photography or video production, so it helps to gather images early.</p>
+
+<h2>Getting your Dumfries WordPress site found</h2>
+<p>Local search matters for most businesses in the region. People search for trades, services, places to eat and places to stay, often adding a town name. To win those searches you need a well-structured site, a complete Google Business Profile and consistent details across directories.</p>
+<p>Visitor businesses along the Solway coast and in the Galloway Forest area also benefit from helpful guide content, such as walking routes, dark sky viewing tips or family days out, linking to booking pages. Our <a href="/blog/local-seo-agency-uk/">local SEO agency guide</a> explains what this involves, and our <a href="/services/seo-geo/">SEO and GEO service</a> covers both Google rankings and visibility in AI answers.</p>
+
+<h2>Keeping WordPress healthy after launch</h2>
+<p>WordPress needs regular care. Core, theme and plugin updates fix security holes and bugs. Backups need testing, not just running. Forms and checkouts should be checked after updates, and content should be refreshed as your business changes.</p>
+<p>Our care retainers handle updates, backups, uptime monitoring and small changes, combined with SEO work at higher tiers. Read our guide to <a href="/blog/website-maintenance-uk/">website maintenance</a> to see what good care involves. If your site is already slow, our guide to <a href="/blog/website-speed-optimisation-uk/">website speed optimisation</a> covers the most effective fixes.</p>
+
+<h2>Choosing a WordPress partner</h2>
+<p>Whether you pick a local or remote agency, ask a few direct questions: who builds the site, which theme and plugins they use and why, who owns the finished site and hosting, how updates are handled and what happens if something breaks. You should always have admin access to your own site and domain. Our <a href="/services/website-ecommerce-development/">website and e-commerce development</a> page sets out how we approach every build.</p>
+
+<h2>Redesigning without losing search traffic</h2>
+<p>Many Dumfries businesses already have a WordPress site that ranks for useful searches but looks dated or is hard to edit. A redesign can improve it, but a careless one can wipe out years of search visibility. The main risks are changed URLs without redirects, deleted pages that used to bring traffic, and new templates that drop headings or text Google relied on.</p>
+<p>We protect rankings by crawling the old site first, recording every URL and its performance, and mapping each one to its new home. Pages that bring traffic keep their content, or get better versions. After launch we check for errors and watch rankings and traffic closely for several weeks, fixing anything that slips.</p>
+<h2>WordPress for organisations with several editors</h2>
+<p>Charities, community groups, schools and larger firms in the region often have several people updating the site. WordPress handles this well with user roles, so you can let staff draft posts while a manager approves them. We set up roles, simple editing guides and reusable page patterns so the site stays consistent no matter who is publishing.</p>
+
+<h2>Common WordPress problems we fix</h2>
+<p>When businesses in the region come to us with an existing site, the same issues tend to appear. Pages take several seconds to load because of oversized images and a heavy page builder. Contact forms stop sending after an update, and nobody notices for weeks. Plugins have not been updated in years, leaving known security holes. The site was built by someone who has since moved on, and nobody has the admin login or hosting details.</p>
+<p>Most of these can be fixed without a full rebuild. We start with a short review, recover access where needed, update or replace risky plugins, fix forms and improve speed. If the site is beyond sensible repair, we explain why and quote for a rebuild instead.</p>
+
+<h2>FAQs</h2>
+<h3>How much does a WordPress agency in Dumfries cost?</h3>
+<p>A small WordPress website from Prism Works Studio costs £1,000 to £2,000, and e-commerce sites cost £1,500 to £3,500. Hosting, domains and premium plugin licences are usually extra.</p>
+<h3>Do you have an office in Dumfries?</h3>
+<p>No, we do not have an office in Dumfries. We are a UK-based studio that works remotely, using video calls, shared documents and a staging site you can review at any time.</p>
+<h3>Can you fix a hacked WordPress site?</h3>
+<p>Yes, we clean infected WordPress sites, close the weakness that let attackers in and add backups and monitoring. We then recommend a care plan to keep the site updated.</p>
+<h3>How long does a WordPress website take?</h3>
+<p>Most small WordPress websites take 3 to 5 weeks from discovery to launch. Larger sites and WooCommerce shops usually take 5 to 12 weeks.</p>
+<h3>Will I be able to update my WordPress site myself?</h3>
+<p>Yes, we build editable layouts and train your team to update pages and posts. You keep full admin access and ownership of the site.</p>
+<h3>Do you offer WordPress care plans?</h3>
+<p>Yes, our retainers start at £350 a month and cover updates, backups, monitoring and small changes. Higher tiers add SEO and content work.</p>
+`,
+  },
+  {
+    slug: 'youtube-ads-agency-montreal',
+    seoTitle: 'YouTube Ads Agency Montreal: Targeting, Bids and Reporting',
+    title: 'YouTube Ads Agency in Montreal: Campaigns Built for a Bilingual Market',
+    description: 'A YouTube Ads agency in Montreal plans targeting, bids and tracking so your existing videos reach buyers in English and French. See costs and how we work.',
+    date: '2026-12-06',
+    category: 'Paid Media',
+    related: ['/services/paid-media/', '/services/seo-geo/', '/pricing/'],
+    body: `
+<p>A YouTube Ads agency in Montreal plans, launches and manages video ad campaigns on YouTube so that your existing videos reach the right people in the city and across Quebec, in English, French or both. The job covers audience targeting, bidding, conversion tracking, testing and clear monthly reporting.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We have no office in Montreal, and we run campaigns for clients through video calls, shared dashboards and written plans. We do not film or edit video ourselves. You supply the videos, either made in-house or by a video producer you choose, and we focus on getting them in front of buyers at a sensible cost.</p>
+
+<h2>Why YouTube Ads suit Montreal businesses</h2>
+<p>Montreal is a large, creative and bilingual city with strong sectors in technology, gaming, aerospace, life sciences, education, tourism, food and retail. Many people here split their viewing between English and French content, and many watch YouTube on connected TVs as well as phones and laptops.</p>
+<p>That makes YouTube a useful channel for businesses that need to explain something before people buy. A software firm can show a product walkthrough. A clinic can explain a treatment in plain words. A restaurant group or hotel can show its space. A training provider can introduce a course. Video carries a lot of detail quickly, and YouTube lets you target by interest, intent, location and life stage.</p>
+<p>YouTube also sits inside Google Ads, so it shares conversion tracking and audiences with search campaigns. If you already run <a href="/blog/google-ads-agency-montreal/">Google Ads in Montreal</a>, YouTube can feed and support those campaigns rather than working in isolation.</p>
+
+<h2>What a YouTube Ads agency in Montreal does</h2>
+<p>Good YouTube management is more than uploading a video and picking a budget. A typical engagement with us covers the following work.</p>
+<ul>
+<li><strong>Goal setting:</strong> agreeing whether the campaign is for awareness, consideration, leads or sales, and what a good cost per result looks like.</li>
+<li><strong>Tracking:</strong> setting up or checking Google Ads conversions, Google Analytics 4 events and enhanced conversions where suitable, so results are measured properly.</li>
+<li><strong>Audience planning:</strong> building custom segments from search terms and websites, using your own customer lists where consent allows, and choosing sensible location settings.</li>
+<li><strong>Campaign structure:</strong> separating languages, goals and formats so each campaign is easy to read and control.</li>
+<li><strong>Creative guidance:</strong> giving written feedback on the hook, length, captions and calls to action in your videos, without editing them.</li>
+<li><strong>Optimisation:</strong> reviewing placements, bids, frequency and audiences every week and moving budget towards what works.</li>
+<li><strong>Reporting:</strong> a monthly summary in plain English of spend, views, clicks, conversions and next steps.</li>
+</ul>
+
+<h2>Running campaigns in English and French</h2>
+<p>Language is the first big decision in Montreal. In most cases we suggest separate English and French campaigns, each with its own videos, headlines and landing pages. This keeps reporting clean and lets you set budgets by language.</p>
+<p>Prism writes in English. French ad copy, captions and landing page text should come from your own team or a professional translator, and we will place them in the campaigns and check that everything matches. Quebec has its own rules on the use of French in commercial communication, so check the official guidance from the Office québécois de la langue française or speak to your own adviser. Compliance approval for your ads rests with you.</p>
+<p>Language targeting in Google Ads is based on signals such as the languages a viewer uses, so it is never perfect. Pairing language settings with matching custom segments and landing pages gives you the cleanest split between audiences.</p>
+
+<h2>YouTube ad formats compared</h2>
+<p>Each format has a different job. Most Montreal accounts use two or three of them together.</p>
+<table>
+<thead><tr><th>Format</th><th>Best for</th><th>What to watch</th></tr></thead>
+<tbody>
+<tr><td>Skippable in-stream</td><td>Leads and consideration</td><td>Strong first five seconds and a clear call to action</td></tr>
+<tr><td>Non-skippable in-stream</td><td>Short brand messages</td><td>Kept to about 15 seconds, so the message must be tight</td></tr>
+<tr><td>Bumper ads</td><td>Reach and reminders</td><td>Six seconds only; best alongside longer formats</td></tr>
+<tr><td>In-feed video ads</td><td>Viewers actively searching</td><td>Thumbnail and title do most of the work</td></tr>
+<tr><td>Shorts ads</td><td>Mobile, younger audiences</td><td>Vertical video and quick pacing</td></tr>
+<tr><td>Demand Gen campaigns</td><td>Leads and sales across Google feeds</td><td>Needs good conversion tracking and enough data</td></tr>
+</tbody>
+</table>
+
+<h2>Targeting Montreal audiences well</h2>
+<p>Location settings are a common source of waste. We usually target people located in or regularly in your chosen area, rather than people who have shown interest in it, unless you sell to visitors. For many businesses the right area is the Island of Montreal plus Laval, the South Shore and the North Shore, while others need the whole province or all of Canada.</p>
+<p>Custom segments are often the most useful audiences. We build them from the search terms your buyers use and from the kinds of websites they visit. Your own customer lists can work too, as long as they were collected with proper consent. Canada has federal privacy law and Quebec has its own privacy rules, so check the guidance from the Office of the Privacy Commissioner of Canada and the Commission d'accès à l'information du Québec, or ask your own adviser, before uploading any data.</p>
+<p>Remarketing to people who visited your site or watched your videos is usually the cheapest source of conversions. It pairs well with search campaigns and with <a href="/blog/meta-ads-agency-montreal/">Meta Ads in Montreal</a> if you run them.</p>
+
+<h2>Creative that works on YouTube</h2>
+<p>The video does most of the heavy lifting. Since we do not film or edit, our role is to give clear, practical feedback so your producer or in-house team can make videos that suit the platform. The patterns we look for are simple.</p>
+<ul>
+<li>Show the product, place or problem within the first few seconds.</li>
+<li>Name the audience early so the right people keep watching.</li>
+<li>Use captions, since many people watch with the sound off.</li>
+<li>End with one clear action, such as booking, calling or visiting a page.</li>
+<li>Prepare horizontal and vertical versions for in-stream and Shorts placements.</li>
+</ul>
+<p>Our <a href="/blog/website-video-guide/">guide to using video on your website</a> covers how to reuse the same videos on landing pages so the experience feels joined up.</p>
+
+<h2>Landing pages and tracking</h2>
+<p>A YouTube click usually lands on a web page, and that page decides whether you get the lead. It should load quickly on mobile, match the message and language of the ad, and make the next step obvious. If your site is slow or confusing, we may suggest fixes or a simple landing page before raising the budget. Our <a href="/services/website-ecommerce-development/">website and ecommerce development service</a> can help with that.</p>
+<p>Tracking needs to be set up before launch. We check that forms, calls, bookings or purchases are recorded as conversions and that values are passed where possible. Without that, Google's bidding has nothing to learn from.</p>
+
+<h2>Costs and budgets</h2>
+<p>There are two costs: our management fee and the ad spend you pay directly to Google. We use the same retainers for every market.</p>
+<table>
+<thead><tr><th>Plan</th><th>Monthly fee</th><th>Good fit</th></tr></thead>
+<tbody>
+<tr><td>Launch</td><td>£350 a month</td><td>One channel, simple campaigns, smaller budgets</td></tr>
+<tr><td>Growth</td><td>£750 a month</td><td>YouTube with search or social, regular testing</td></tr>
+<tr><td>Scale</td><td>£1,500 a month</td><td>Several channels, languages and larger budgets</td></tr>
+</tbody>
+</table>
+<p>These fees are in pounds sterling. Pricing in Canadian dollars is quoted on request. Ad spend is set by you and paid separately. Full details are on our <a href="/pricing/">pricing page</a>. Most paid campaigns show clear direction within the first month or two, while steady, reliable results typically take three to six months of testing and refinement.</p>
+
+<h2>How YouTube fits with other channels</h2>
+<p>YouTube rarely works best alone. Someone who sees your video may later search for your brand, so strong search ads and good organic rankings help you capture that demand. Our <a href="/blog/seo-agency-montreal/">SEO guide for Montreal</a> explains how organic search supports paid video. For short vertical video, <a href="/blog/tiktok-ads-agency-montreal/">TikTok Ads in Montreal</a> can reach a different audience with similar creative.</p>
+<p>If you are planning across the country, our <a href="/blog/youtube-ads-agency-canada/">YouTube Ads guide for Canada</a> covers national campaigns, and our <a href="/services/paid-media/">paid media service</a> explains how we manage several channels together.</p>
+
+<h2>How we work with Montreal clients</h2>
+<p>We work remotely and keep the process simple.</p>
+<ol>
+<li><strong>Discovery call:</strong> we learn about your goals, audiences, languages and current results.</li>
+<li><strong>Audit and plan:</strong> we review your Google Ads account, tracking and videos and write a short plan.</li>
+<li><strong>Setup:</strong> we fix tracking, build audiences and set up campaigns for your approval.</li>
+<li><strong>Launch and learn:</strong> we watch spend closely in the first weeks and adjust quickly.</li>
+<li><strong>Monthly review:</strong> we report results and agree the next tests on a video call.</li>
+</ol>
+<p>Time zones work in our favour. Our working day overlaps with the Montreal morning, so calls and updates are easy to schedule. You keep full ownership of your Google Ads account, YouTube channel and data at all times.</p>
+
+<h2>FAQs</h2>
+<h3>What does a YouTube Ads agency in Montreal do?</h3>
+<p>A YouTube Ads agency in Montreal plans, launches and manages video ad campaigns so your videos reach the right local buyers. That includes tracking, audience targeting, bidding, testing and monthly reporting, with separate English and French campaigns where needed.</p>
+<h3>Do you have an office in Montreal?</h3>
+<p>No, we do not have a Montreal office. Prism Works Studio is UK-based and works remotely, running projects through video calls, shared dashboards and written plans.</p>
+<h3>Can you make our YouTube videos?</h3>
+<p>No, we do not film or edit video. You supply the videos from your own team or a producer you choose, and we give written feedback on hooks, captions and calls to action before we run them.</p>
+<h3>Can you run YouTube Ads in French?</h3>
+<p>Yes, we can run French campaigns, but the French copy must come from your team or a translator. Prism writes in English, and we place and check the translated text in your campaigns.</p>
+<h3>How much should we spend on YouTube Ads in Montreal?</h3>
+<p>The right budget depends on your goals and audience size, so there is no single figure. We suggest starting with a budget you are comfortable testing for at least two to three months, and our management fees start at £350 a month on top of ad spend.</p>
+<h3>How long do YouTube Ads take to work?</h3>
+<p>Most campaigns show early signals within weeks, but reliable results typically take three to six months. That time is spent testing audiences, formats and videos and moving budget to what performs best.</p>
+`,
+  },
+  {
+    slug: 'youtube-ads-agency-ottawa',
+    seoTitle: 'YouTube Ads Agency Ottawa: Video Campaigns That Convert',
+    title: 'YouTube Ads Agency in Ottawa: Video Campaigns for the Capital Region',
+    description: 'A YouTube Ads agency in Ottawa targets your videos at local buyers, tracks leads and cuts wasted spend across Ottawa and Gatineau. See costs and our process.',
+    date: '2026-12-06',
+    category: 'Paid Media',
+    related: ['/services/paid-media/', '/sectors/b2b/', '/pricing/'],
+    body: `
+<p>A YouTube Ads agency in Ottawa sets up and manages video ad campaigns on YouTube so your existing videos reach buyers across Ottawa, Gatineau and the wider capital region. It handles targeting, bidding, conversion tracking, testing and reporting, so your budget goes to people likely to act.</p>
+<p>Prism Works Studio is a UK-based web design and digital marketing studio that works remotely. We have no office in Ottawa and run campaigns through video calls, shared dashboards and clear written plans. We do not film or edit video. Your videos come from your own team or a producer you choose, and our job is to put them in front of the right audience at a sensible cost.</p>
+
+<h2>Why YouTube Ads make sense in Ottawa</h2>
+<p>Ottawa has a distinctive economy. The federal government is a major employer, and around it sit consultancies, technology firms in areas such as Kanata, research bodies, associations, universities and colleges. There is also a large base of local services, from clinics and trades to restaurants, gyms and retailers serving a growing population.</p>
+<p>Many of these businesses sell something that needs explaining. A software company may need to show how its platform works. A training provider may want to introduce its instructors. A home services firm may want to show the quality of its work. Video does that well, and YouTube lets you reach people by what they search for, what they watch and where they live.</p>
+<p>Because YouTube runs inside Google Ads, it shares tracking and audiences with search. If you already run <a href="/blog/google-ads-agency-ottawa/">Google Ads in Ottawa</a>, YouTube can warm up audiences that later search for you by name.</p>
+
+<h2>What a YouTube Ads agency in Ottawa handles</h2>
+<p>Our work on a typical Ottawa account covers the full campaign, from tracking to reporting.</p>
+<ul>
+<li><strong>Measurement:</strong> setting up or fixing conversions in Google Ads and Google Analytics 4 so calls, forms, bookings and sales are counted.</li>
+<li><strong>Audiences:</strong> building custom segments from relevant search terms and websites, plus remarketing lists of site visitors and video viewers.</li>
+<li><strong>Location settings:</strong> choosing the right areas and making sure ads show to people actually in them.</li>
+<li><strong>Campaign build:</strong> picking formats and bidding strategies that match your goal.</li>
+<li><strong>Creative feedback:</strong> written notes on the opening seconds, captions, length and calls to action in your videos.</li>
+<li><strong>Optimisation:</strong> weekly checks on placements, frequency, costs and conversions, with budget moved towards what works.</li>
+<li><strong>Reporting:</strong> a plain-English monthly summary and a call to agree next steps.</li>
+</ul>
+
+<h2>Targeting the capital region</h2>
+<p>Ottawa sits on the border of Ontario and Quebec, so location targeting needs care. Some businesses serve only Ottawa, some serve Ottawa and Gatineau, and others sell across both provinces or the whole country. We set locations to match where you can actually deliver, and we usually target people located in those areas rather than people who merely show interest in them.</p>
+<p>The region is also bilingual. If you serve French-speaking customers, we normally suggest separate English and French campaigns with matching landing pages. Prism writes in English, so French copy and captions should come from your team or a translator. Quebec has its own language rules for commercial messages, so check the official guidance or ask your own adviser if you advertise into Gatineau. Approval of your ad wording rests with you.</p>
+<p>For businesses that sell to government or large organisations, YouTube is rarely the only channel. It works well alongside <a href="/blog/linkedin-ads-agency-ottawa/">LinkedIn Ads in Ottawa</a>, which targets by job title and employer, while YouTube builds familiarity with a wider audience. Our <a href="/sectors/b2b/">B2B marketing page</a> explains how we plan longer sales cycles.</p>
+
+<h2>Choosing YouTube ad formats</h2>
+<p>Each format suits a different goal. Most accounts combine a few of them.</p>
+<table>
+<thead><tr><th>Goal</th><th>Suggested format</th><th>Typical measure</th></tr></thead>
+<tbody>
+<tr><td>Build local awareness</td><td>Bumper and non-skippable in-stream ads</td><td>Reach and frequency</td></tr>
+<tr><td>Explain a service</td><td>Skippable in-stream ads</td><td>Views and site visits</td></tr>
+<tr><td>Capture active interest</td><td>In-feed video ads</td><td>Clicks and engaged views</td></tr>
+<tr><td>Generate leads or sales</td><td>Demand Gen and video action campaigns</td><td>Conversions and cost per lead</td></tr>
+<tr><td>Reach mobile viewers</td><td>Shorts placements</td><td>Views and clicks</td></tr>
+</tbody>
+</table>
+<p>If you are weighing up short vertical video, our comparison of <a href="/blog/youtube-ads-vs-tiktok-ads-uk/">YouTube Ads and TikTok Ads</a> explains where each platform fits, and our guide to <a href="/blog/tiktok-ads-agency-ottawa/">TikTok Ads in Ottawa</a> covers the local picture.</p>
+
+<h2>Videos that hold attention</h2>
+<p>Strong targeting cannot save a weak video. Since we do not make videos, we give practical feedback that your producer or team can act on.</p>
+<ul>
+<li>Open with the problem, product or result in the first five seconds.</li>
+<li>Call out the audience, for example "Ottawa homeowners" or "IT managers".</li>
+<li>Add captions for viewers watching on mute.</li>
+<li>Keep one message and one call to action per video.</li>
+<li>Provide horizontal and vertical versions where you can.</li>
+</ul>
+<p>Testing two or three versions of the opening is often more useful than testing many different videos. Small changes to the first few seconds can change how many people keep watching.</p>
+
+<h2>Landing pages, tracking and privacy</h2>
+<p>When someone clicks, the landing page has to finish the job. It should load quickly on mobile, repeat the promise made in the video, and make the next step clear. We check this before launch and suggest changes if needed.</p>
+<p>We also check that conversions are recorded accurately. Without reliable tracking, automated bidding cannot learn and reports become guesswork. If you plan to upload customer lists for targeting, make sure you have the right consent. Canada's federal privacy law and anti-spam rules apply to many marketing activities, so check the official guidance from the Office of the Privacy Commissioner of Canada or speak to your own adviser.</p>
+
+<h2>Costs for YouTube Ads management</h2>
+<p>You pay our management fee and, separately, the ad spend that Google charges you. Our retainers are the same in every market.</p>
+<table>
+<thead><tr><th>Plan</th><th>Fee</th><th>What it suits</th></tr></thead>
+<tbody>
+<tr><td>Launch</td><td>£350 a month</td><td>A focused YouTube campaign with a modest budget</td></tr>
+<tr><td>Growth</td><td>£750 a month</td><td>YouTube plus search or social, with regular tests</td></tr>
+<tr><td>Scale</td><td>£1,500 a month</td><td>Several channels, two languages or larger budgets</td></tr>
+</tbody>
+</table>
+<p>Fees are in pounds sterling, and Canadian dollar pricing is quoted on request. See our <a href="/pricing/">pricing page</a> for full details. Early signals often appear within weeks, but steady results from paid campaigns typically take three to six months of testing.</p>
+
+<h2>Joining YouTube up with other channels</h2>
+<p>YouTube works best as part of a wider plan. People who watch your video may search for you later, so good organic rankings matter too. Our <a href="/blog/seo-agency-ottawa/">SEO guide for Ottawa</a> covers that side. For social reach and remarketing, <a href="/blog/meta-ads-agency-ottawa/">Meta Ads in Ottawa</a> can reuse the same videos in Facebook and Instagram placements.</p>
+<p>Planning beyond the capital? Our <a href="/blog/youtube-ads-agency-canada/">YouTube Ads guide for Canada</a> covers national campaigns, and our <a href="/services/paid-media/">paid media service</a> explains how we manage multiple channels in one plan.</p>
+
+<h2>Common mistakes we fix</h2>
+<p>When we review YouTube accounts, the same problems come up again and again. Fixing them is often the quickest way to cut wasted spend.</p>
+<ul>
+<li><strong>Loose location settings:</strong> ads showing to people outside the capital region because the default "presence or interest" option was left on.</li>
+<li><strong>No conversion tracking:</strong> campaigns judged on views alone, with no link to leads or sales.</li>
+<li><strong>Mobile app placements:</strong> budget drifting to low-quality placements that rarely convert, which we review and exclude where it makes sense.</li>
+<li><strong>One video for everything:</strong> the same long video used for awareness, remarketing and Shorts, when each needs a different cut.</li>
+<li><strong>Too many small campaigns:</strong> budgets split so thinly that no campaign gathers enough data to learn.</li>
+</ul>
+<p>We explain any changes before we make them, so you always know why the account looks the way it does.</p>
+
+<h2>Our process</h2>
+<ol>
+<li><strong>Introductory call:</strong> we discuss your goals, audience, regions and current results.</li>
+<li><strong>Account review:</strong> we look at your Google Ads setup, tracking, videos and landing pages.</li>
+<li><strong>Plan:</strong> we write a short plan with structure, audiences, budgets and tests.</li>
+<li><strong>Build and launch:</strong> campaigns go live after your approval.</li>
+<li><strong>Improve:</strong> we optimise weekly and report monthly on a video call.</li>
+</ol>
+<p>Our working day overlaps with the Ottawa morning, which makes calls easy to book. You keep ownership of your ad account, channel and data throughout.</p>
+
+<h2>FAQs</h2>
+<h3>What does a YouTube Ads agency in Ottawa do?</h3>
+<p>A YouTube Ads agency in Ottawa sets up and manages video campaigns that reach local buyers. That covers tracking, targeting, bidding, testing and monthly reporting across Ottawa, Gatineau or wider areas.</p>
+<h3>Are you based in Ottawa?</h3>
+<p>No, we are not based in Ottawa. Prism Works Studio is a UK-based studio that works remotely and has no local office.</p>
+<h3>Do you produce the videos for our ads?</h3>
+<p>No, we do not film or edit video. You provide the videos, and we give written feedback on hooks, captions and calls to action so they suit YouTube.</p>
+<h3>Can YouTube Ads work for B2B firms in Ottawa?</h3>
+<p>Yes, YouTube Ads can work well for B2B firms when targeting uses intent-based custom segments. They are usually most effective alongside LinkedIn and search ads in a longer sales cycle.</p>
+<h3>How much does YouTube Ads management cost?</h3>
+<p>Our management fees are £350, £750 or £1,500 a month depending on scope. Ad spend is paid separately to Google, and Canadian dollar pricing is quoted on request.</p>
+<h3>Can you target both Ottawa and Gatineau?</h3>
+<p>Yes, we can target Ottawa, Gatineau or both. We usually suggest separate English and French campaigns, with French copy supplied by your team or a translator.</p>
+`,
+  },
 ];
